@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">NoJobEngine<span id="projectnumber">&#160;2.0.7</span>
+   <div id="projectname">NoJobEngine<span id="projectnumber">&#160;2.4</span>
    </div>
   </td>
  </tr>
@@ -112,25 +112,26 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('_nav_mesh_voxe
   <div class="headertitle"><div class="title">NavMeshVoxelizer.h</div></div>
 </div><!--header-->
 <div class="contents">
-<a href="_nav_mesh_voxelizer_8h.html">Go to the documentation of this file.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span></div>
-<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="preprocessor">#include &quot;<a class="code" href="_nav_mesh_generator_8h.html">Engine/AI/Navigation/NavMeshGenerator.h</a>&quot;</span></div>
-<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespace_no_job.html">NoJob</a> {</div>
-<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="keyword">class </span><a class="code hl_class" href="class_no_job_1_1_scene.html">Scene</a>;</div>
-<div class="foldopen" id="foldopen00005" data-start="{" data-end="};">
-<div class="line"><a id="l00005" name="l00005"></a><span class="lineno"><a class="line" href="class_no_job_1_1_nav_mesh_voxelizer.html">    5</a></span><span class="keyword">class </span><a class="code hl_class" href="class_no_job_1_1_nav_mesh_voxelizer.html">NavMeshVoxelizer</a> {</div>
-<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="keyword">public</span>:</div>
-<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span>    <span class="keyword">static</span> <a class="code hl_struct" href="struct_no_job_1_1_nav_mesh_source_geometry.html">NavMeshSourceGeometry</a> <a class="code hl_function" href="class_no_job_1_1_nav_mesh_voxelizer.html#a022aea23019e372843a92091e7096d26">Rasterize</a>(<a class="code hl_class" href="class_no_job_1_1_scene.html">Scene</a>&amp; scene, <span class="keyword">const</span> <a class="code hl_struct" href="struct_no_job_1_1_nav_mesh_source_geometry.html">NavMeshSourceGeometry</a>&amp; source,</div>
-<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span>                                           <span class="keywordtype">float</span> cellSize, <span class="keywordtype">float</span> agentRadius, <span class="keywordtype">float</span> agentHeight,</div>
-<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span>                                           <span class="keywordtype">float</span> maxSlopeAngle);</div>
-<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span>};</div>
+<a href="_nav_mesh_voxelizer_8h.html">Go to the documentation of this file.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &quot;<a class="code" href="_nav_mesh_generator_8h.html">Engine/AI/Navigation/NavMeshGenerator.h</a>&quot;</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespace_no_job.html">NoJob</a> {</div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="keyword">class </span><a class="code hl_class" href="class_no_job_1_1_scene.html">Scene</a>;</div>
+<div class="foldopen" id="foldopen00010" data-start="{" data-end="};">
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno"><a class="line" href="class_no_job_1_1_nav_mesh_voxelizer.html">   10</a></span><span class="keyword">class </span><a class="code hl_class" href="class_no_job_1_1_nav_mesh_voxelizer.html">NavMeshVoxelizer</a> {</div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span>    <span class="keyword">static</span> <a class="code hl_struct" href="struct_no_job_1_1_nav_mesh_source_geometry.html">NavMeshSourceGeometry</a> <a class="code hl_function" href="class_no_job_1_1_nav_mesh_voxelizer.html#a022aea23019e372843a92091e7096d26">Rasterize</a>(<a class="code hl_class" href="class_no_job_1_1_scene.html">Scene</a>&amp; scene, <span class="keyword">const</span> <a class="code hl_struct" href="struct_no_job_1_1_nav_mesh_source_geometry.html">NavMeshSourceGeometry</a>&amp; source,</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span>                                           <span class="keywordtype">float</span> cellSize, <span class="keywordtype">float</span> agentRadius, <span class="keywordtype">float</span> agentHeight,</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span>                                           <span class="keywordtype">float</span> maxSlopeAngle);</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>};</div>
 </div>
-<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span>}</div>
-<div class="ttc" id="a_nav_mesh_generator_8h_html"><div class="ttname"><a href="_nav_mesh_generator_8h.html">NavMeshGenerator.h</a></div></div>
-<div class="ttc" id="aclass_no_job_1_1_nav_mesh_voxelizer_html"><div class="ttname"><a href="class_no_job_1_1_nav_mesh_voxelizer.html">NoJob::NavMeshVoxelizer</a></div><div class="ttdef"><b>Definition</b> <a href="#l00005">NavMeshVoxelizer.h:5</a></div></div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>}</div>
+<div class="ttc" id="a_nav_mesh_generator_8h_html"><div class="ttname"><a href="_nav_mesh_generator_8h.html">NavMeshGenerator.h</a></div><div class="ttdoc">NavMeshGenerator declarations for the Navigation subsystem.</div></div>
+<div class="ttc" id="aclass_no_job_1_1_nav_mesh_voxelizer_html"><div class="ttname"><a href="class_no_job_1_1_nav_mesh_voxelizer.html">NoJob::NavMeshVoxelizer</a></div><div class="ttdef"><b>Definition</b> <a href="#l00010">NavMeshVoxelizer.h:10</a></div></div>
 <div class="ttc" id="aclass_no_job_1_1_nav_mesh_voxelizer_html_a022aea23019e372843a92091e7096d26"><div class="ttname"><a href="class_no_job_1_1_nav_mesh_voxelizer.html#a022aea23019e372843a92091e7096d26">NoJob::NavMeshVoxelizer::Rasterize</a></div><div class="ttdeci">static NavMeshSourceGeometry Rasterize(Scene &amp;scene, const NavMeshSourceGeometry &amp;source, float cellSize, float agentRadius, float agentHeight, float maxSlopeAngle)</div><div class="ttdef"><b>Definition</b> <a href="_nav_mesh_voxelizer_8cpp_source.html#l00024">NavMeshVoxelizer.cpp:24</a></div></div>
-<div class="ttc" id="aclass_no_job_1_1_scene_html"><div class="ttname"><a href="class_no_job_1_1_scene.html">NoJob::Scene</a></div><div class="ttdef"><b>Definition</b> <a href="_scene_8h_source.html#l00025">Scene.h:26</a></div></div>
-<div class="ttc" id="anamespace_no_job_html"><div class="ttname"><a href="namespace_no_job.html">NoJob</a></div><div class="ttdef"><b>Definition</b> <a href="_b_t_action_node_8h_source.html#l00008">BTActionNode.h:8</a></div></div>
-<div class="ttc" id="astruct_no_job_1_1_nav_mesh_source_geometry_html"><div class="ttname"><a href="struct_no_job_1_1_nav_mesh_source_geometry.html">NoJob::NavMeshSourceGeometry</a></div><div class="ttdef"><b>Definition</b> <a href="_nav_mesh_generator_8h_source.html#l00026">NavMeshGenerator.h:27</a></div></div>
+<div class="ttc" id="aclass_no_job_1_1_scene_html"><div class="ttname"><a href="class_no_job_1_1_scene.html">NoJob::Scene</a></div><div class="ttdef"><b>Definition</b> <a href="_scene_8h_source.html#l00030">Scene.h:31</a></div></div>
+<div class="ttc" id="anamespace_no_job_html"><div class="ttname"><a href="namespace_no_job.html">NoJob</a></div><div class="ttdef"><b>Definition</b> <a href="_b_t_action_node_8h_source.html#l00013">BTActionNode.h:13</a></div></div>
+<div class="ttc" id="astruct_no_job_1_1_nav_mesh_source_geometry_html"><div class="ttname"><a href="struct_no_job_1_1_nav_mesh_source_geometry.html">NoJob::NavMeshSourceGeometry</a></div><div class="ttdef"><b>Definition</b> <a href="_nav_mesh_generator_8h_source.html#l00031">NavMeshGenerator.h:32</a></div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 </div><!-- container -->

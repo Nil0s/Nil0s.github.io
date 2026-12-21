@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">NoJobEngine<span id="projectnumber">&#160;2.0.7</span>
+   <div id="projectname">NoJobEngine<span id="projectnumber">&#160;2.4</span>
    </div>
   </td>
  </tr>
@@ -112,40 +112,41 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('_audio_engine_
   <div class="headertitle"><div class="title">AudioEngine.h</div></div>
 </div><!--header-->
 <div class="contents">
-<a href="_audio_engine_8h.html">Go to the documentation of this file.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span></div>
-<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="preprocessor">#include &lt;cstdint&gt;</span></div>
-<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &lt;string&gt;</span></div>
-<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &lt;glm/glm.hpp&gt;</span></div>
-<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span> </div>
-<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespace_no_job.html">NoJob</a></div>
-<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span>{</div>
-<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span>    <span class="keyword">struct </span><a class="code hl_struct" href="struct_no_job_1_1_audio_source_component.html">AudioSourceComponent</a>;</div>
-<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span> </div>
-<div class="foldopen" id="foldopen00010" data-start="{" data-end="};">
-<div class="line"><a id="l00010" name="l00010"></a><span class="lineno"><a class="line" href="class_no_job_1_1_audio_engine.html">   10</a></span>    <span class="keyword">class </span><a class="code hl_class" href="class_no_job_1_1_audio_engine.html">AudioEngine</a></div>
-<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span>    {</div>
-<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span>    <span class="keyword">public</span>:</div>
-<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span>        <span class="keyword">static</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="class_no_job_1_1_audio_engine.html#a28ef247610ac6fdfff3857ceb55b8827">Init</a>();</div>
-<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span>        <span class="keyword">static</span> <span class="keywordtype">void</span> <a class="code hl_function" href="class_no_job_1_1_audio_engine.html#a97815632b32609096eb7fd951b6deee2">Shutdown</a>();</div>
-<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>        <span class="keyword">static</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="class_no_job_1_1_audio_engine.html#abb2dc8d12f0129b522c6671790c9a9c8">IsInitialized</a>();</div>
-<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span> </div>
-<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>        <span class="keyword">static</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="class_no_job_1_1_audio_engine.html#a4173896a040cc98992cb3b9e419160f0">Play</a>(std::uint32_t entityHandle, <span class="keyword">const</span> <a class="code hl_struct" href="struct_no_job_1_1_audio_source_component.html">AudioSourceComponent</a>&amp; source,</div>
-<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>                         <span class="keyword">const</span> glm::vec3&amp; position = glm::vec3(0.0f));</div>
-<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>        <span class="keyword">static</span> <span class="keywordtype">void</span> <a class="code hl_function" href="class_no_job_1_1_audio_engine.html#a52ea39119061ec41e405566e01704559">Stop</a>(std::uint32_t entityHandle);</div>
-<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>        <span class="keyword">static</span> <span class="keywordtype">void</span> <a class="code hl_function" href="class_no_job_1_1_audio_engine.html#a5bdad36b8cf4dd22e43b8ccf7145c13b">StopAll</a>();</div>
-<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>        <span class="keyword">static</span> <span class="keywordtype">void</span> <a class="code hl_function" href="class_no_job_1_1_audio_engine.html#adce60579c21e17ee51c5c2c6e38e0e2a">Update</a>(std::uint32_t entityHandle, <span class="keyword">const</span> <a class="code hl_struct" href="struct_no_job_1_1_audio_source_component.html">AudioSourceComponent</a>&amp; source,</div>
-<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>                           <span class="keyword">const</span> glm::vec3&amp; position = glm::vec3(0.0f),</div>
-<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>                           <span class="keyword">const</span> glm::vec3&amp; velocity = glm::vec3(0.0f));</div>
-<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>        <span class="keyword">static</span> <span class="keywordtype">void</span> <a class="code hl_function" href="class_no_job_1_1_audio_engine.html#a69b428370cb78a545bd46f74f8e1ae94">SetListener</a>(<span class="keyword">const</span> glm::vec3&amp; position,</div>
-<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>                                <span class="keyword">const</span> glm::vec3&amp; forward,</div>
-<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>                                <span class="keyword">const</span> glm::vec3&amp; up,</div>
-<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>                                <span class="keyword">const</span> glm::vec3&amp; velocity = glm::vec3(0.0f));</div>
-<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>        <span class="keyword">static</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="class_no_job_1_1_audio_engine.html#a0cb93b8e9425f9ac6aa6d782eb02f1b9">IsPlaying</a>(std::uint32_t entityHandle);</div>
-<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>        <span class="keyword">static</span> <span class="keyword">const</span> std::string&amp; <a class="code hl_function" href="class_no_job_1_1_audio_engine.html#a6d54e150972295bdbd945e63c79205d3">GetLastError</a>();</div>
-<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>    };</div>
+<a href="_audio_engine_8h.html">Go to the documentation of this file.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &lt;cstdint&gt;</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#include &lt;string&gt;</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#include &lt;glm/glm.hpp&gt;</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span> </div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespace_no_job.html">NoJob</a></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span>{</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span>    <span class="keyword">struct </span><a class="code hl_struct" href="struct_no_job_1_1_audio_source_component.html">AudioSourceComponent</a>;</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span> </div>
+<div class="foldopen" id="foldopen00015" data-start="{" data-end="};">
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno"><a class="line" href="class_no_job_1_1_audio_engine.html">   15</a></span>    <span class="keyword">class </span><a class="code hl_class" href="class_no_job_1_1_audio_engine.html">AudioEngine</a></div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>    {</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>    <span class="keyword">public</span>:</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>        <span class="keyword">static</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="class_no_job_1_1_audio_engine.html#a28ef247610ac6fdfff3857ceb55b8827">Init</a>();</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>        <span class="keyword">static</span> <span class="keywordtype">void</span> <a class="code hl_function" href="class_no_job_1_1_audio_engine.html#a97815632b32609096eb7fd951b6deee2">Shutdown</a>();</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>        <span class="keyword">static</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="class_no_job_1_1_audio_engine.html#abb2dc8d12f0129b522c6671790c9a9c8">IsInitialized</a>();</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span> </div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>        <span class="keyword">static</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="class_no_job_1_1_audio_engine.html#a4173896a040cc98992cb3b9e419160f0">Play</a>(std::uint32_t entityHandle, <span class="keyword">const</span> <a class="code hl_struct" href="struct_no_job_1_1_audio_source_component.html">AudioSourceComponent</a>&amp; source,</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>                         <span class="keyword">const</span> glm::vec3&amp; position = glm::vec3(0.0f));</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>        <span class="keyword">static</span> <span class="keywordtype">void</span> <a class="code hl_function" href="class_no_job_1_1_audio_engine.html#a52ea39119061ec41e405566e01704559">Stop</a>(std::uint32_t entityHandle);</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>        <span class="keyword">static</span> <span class="keywordtype">void</span> <a class="code hl_function" href="class_no_job_1_1_audio_engine.html#a5bdad36b8cf4dd22e43b8ccf7145c13b">StopAll</a>();</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>        <span class="keyword">static</span> <span class="keywordtype">void</span> <a class="code hl_function" href="class_no_job_1_1_audio_engine.html#adce60579c21e17ee51c5c2c6e38e0e2a">Update</a>(std::uint32_t entityHandle, <span class="keyword">const</span> <a class="code hl_struct" href="struct_no_job_1_1_audio_source_component.html">AudioSourceComponent</a>&amp; source,</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>                           <span class="keyword">const</span> glm::vec3&amp; position = glm::vec3(0.0f),</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>                           <span class="keyword">const</span> glm::vec3&amp; velocity = glm::vec3(0.0f));</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>        <span class="keyword">static</span> <span class="keywordtype">void</span> <a class="code hl_function" href="class_no_job_1_1_audio_engine.html#a69b428370cb78a545bd46f74f8e1ae94">SetListener</a>(<span class="keyword">const</span> glm::vec3&amp; position,</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>                                <span class="keyword">const</span> glm::vec3&amp; forward,</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>                                <span class="keyword">const</span> glm::vec3&amp; up,</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>                                <span class="keyword">const</span> glm::vec3&amp; velocity = glm::vec3(0.0f));</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>        <span class="keyword">static</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="class_no_job_1_1_audio_engine.html#a0cb93b8e9425f9ac6aa6d782eb02f1b9">IsPlaying</a>(std::uint32_t entityHandle);</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>        <span class="keyword">static</span> <span class="keyword">const</span> std::string&amp; <a class="code hl_function" href="class_no_job_1_1_audio_engine.html#a6d54e150972295bdbd945e63c79205d3">GetLastError</a>();</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>    };</div>
 </div>
-<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>}</div>
-<div class="ttc" id="aclass_no_job_1_1_audio_engine_html"><div class="ttname"><a href="class_no_job_1_1_audio_engine.html">NoJob::AudioEngine</a></div><div class="ttdef"><b>Definition</b> <a href="#l00010">AudioEngine.h:11</a></div></div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>}</div>
+<div class="ttc" id="aclass_no_job_1_1_audio_engine_html"><div class="ttname"><a href="class_no_job_1_1_audio_engine.html">NoJob::AudioEngine</a></div><div class="ttdef"><b>Definition</b> <a href="#l00015">AudioEngine.h:16</a></div></div>
 <div class="ttc" id="aclass_no_job_1_1_audio_engine_html_a0cb93b8e9425f9ac6aa6d782eb02f1b9"><div class="ttname"><a href="class_no_job_1_1_audio_engine.html#a0cb93b8e9425f9ac6aa6d782eb02f1b9">NoJob::AudioEngine::IsPlaying</a></div><div class="ttdeci">static bool IsPlaying(std::uint32_t entityHandle)</div><div class="ttdef"><b>Definition</b> <a href="_audio_engine_8cpp_source.html#l00153">AudioEngine.cpp:153</a></div></div>
 <div class="ttc" id="aclass_no_job_1_1_audio_engine_html_a28ef247610ac6fdfff3857ceb55b8827"><div class="ttname"><a href="class_no_job_1_1_audio_engine.html#a28ef247610ac6fdfff3857ceb55b8827">NoJob::AudioEngine::Init</a></div><div class="ttdeci">static bool Init()</div><div class="ttdef"><b>Definition</b> <a href="_audio_engine_8cpp_source.html#l00033">AudioEngine.cpp:33</a></div></div>
 <div class="ttc" id="aclass_no_job_1_1_audio_engine_html_a4173896a040cc98992cb3b9e419160f0"><div class="ttname"><a href="class_no_job_1_1_audio_engine.html#a4173896a040cc98992cb3b9e419160f0">NoJob::AudioEngine::Play</a></div><div class="ttdeci">static bool Play(std::uint32_t entityHandle, const AudioSourceComponent &amp;source, const glm::vec3 &amp;position=glm::vec3(0.0f))</div><div class="ttdef"><b>Definition</b> <a href="_audio_engine_8cpp_source.html#l00056">AudioEngine.cpp:56</a></div></div>
@@ -156,8 +157,8 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('_audio_engine_
 <div class="ttc" id="aclass_no_job_1_1_audio_engine_html_a97815632b32609096eb7fd951b6deee2"><div class="ttname"><a href="class_no_job_1_1_audio_engine.html#a97815632b32609096eb7fd951b6deee2">NoJob::AudioEngine::Shutdown</a></div><div class="ttdeci">static void Shutdown()</div><div class="ttdef"><b>Definition</b> <a href="_audio_engine_8cpp_source.html#l00047">AudioEngine.cpp:47</a></div></div>
 <div class="ttc" id="aclass_no_job_1_1_audio_engine_html_abb2dc8d12f0129b522c6671790c9a9c8"><div class="ttname"><a href="class_no_job_1_1_audio_engine.html#abb2dc8d12f0129b522c6671790c9a9c8">NoJob::AudioEngine::IsInitialized</a></div><div class="ttdeci">static bool IsInitialized()</div><div class="ttdef"><b>Definition</b> <a href="_audio_engine_8cpp_source.html#l00054">AudioEngine.cpp:54</a></div></div>
 <div class="ttc" id="aclass_no_job_1_1_audio_engine_html_adce60579c21e17ee51c5c2c6e38e0e2a"><div class="ttname"><a href="class_no_job_1_1_audio_engine.html#adce60579c21e17ee51c5c2c6e38e0e2a">NoJob::AudioEngine::Update</a></div><div class="ttdeci">static void Update(std::uint32_t entityHandle, const AudioSourceComponent &amp;source, const glm::vec3 &amp;position=glm::vec3(0.0f), const glm::vec3 &amp;velocity=glm::vec3(0.0f))</div><div class="ttdef"><b>Definition</b> <a href="_audio_engine_8cpp_source.html#l00114">AudioEngine.cpp:114</a></div></div>
-<div class="ttc" id="anamespace_no_job_html"><div class="ttname"><a href="namespace_no_job.html">NoJob</a></div><div class="ttdef"><b>Definition</b> <a href="_b_t_action_node_8h_source.html#l00008">BTActionNode.h:8</a></div></div>
-<div class="ttc" id="astruct_no_job_1_1_audio_source_component_html"><div class="ttname"><a href="struct_no_job_1_1_audio_source_component.html">NoJob::AudioSourceComponent</a></div><div class="ttdef"><b>Definition</b> <a href="_components_8h_source.html#l00136">Components.h:137</a></div></div>
+<div class="ttc" id="anamespace_no_job_html"><div class="ttname"><a href="namespace_no_job.html">NoJob</a></div><div class="ttdef"><b>Definition</b> <a href="_b_t_action_node_8h_source.html#l00013">BTActionNode.h:13</a></div></div>
+<div class="ttc" id="astruct_no_job_1_1_audio_source_component_html"><div class="ttname"><a href="struct_no_job_1_1_audio_source_component.html">NoJob::AudioSourceComponent</a></div><div class="ttdef"><b>Definition</b> <a href="_components_8h_source.html#l00141">Components.h:142</a></div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 </div><!-- container -->

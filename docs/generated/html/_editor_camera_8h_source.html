@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">NoJobEngine<span id="projectnumber">&#160;2.1.0</span>
+   <div id="projectname">NoJobEngine<span id="projectnumber">&#160;2.4</span>
    </div>
   </td>
  </tr>
@@ -137,53 +137,55 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('_editor_camera
 <div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>            <span class="keywordtype">bool</span> viewportHovered);</div>
 <div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span> </div>
 <div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>        <span class="keywordtype">void</span> <a class="code hl_function" href="class_no_job_1_1_editor_camera.html#af4d532bfea25fc6704aeb01e64380b96">SetViewportSize</a>(<span class="keywordtype">float</span> width, <span class="keywordtype">float</span> height);</div>
-<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span> </div>
-<div class="line"><a id="l00030" name="l00030"></a><span class="lineno"><a class="line" href="class_no_job_1_1_editor_camera.html#a530a48a004723bcccdc67b792cf8e4d8">   30</a></span>        <span class="keyword">const</span> glm::mat4&amp; <a class="code hl_function" href="class_no_job_1_1_editor_camera.html#a530a48a004723bcccdc67b792cf8e4d8">GetViewMatrix</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> m_ViewMatrix; }</div>
-<div class="line"><a id="l00031" name="l00031"></a><span class="lineno"><a class="line" href="class_no_job_1_1_editor_camera.html#a6b9378194d558abdb0cef4b3ac7eb586">   31</a></span>        <span class="keyword">const</span> glm::mat4&amp; <a class="code hl_function" href="class_no_job_1_1_editor_camera.html#a6b9378194d558abdb0cef4b3ac7eb586">GetProjectionMatrix</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> m_ProjectionMatrix; }</div>
-<div class="foldopen" id="foldopen00032" data-start="{" data-end="}">
-<div class="line"><a id="l00032" name="l00032"></a><span class="lineno"><a class="line" href="class_no_job_1_1_editor_camera.html#afe9467586f479a3f78651d743a823a14">   32</a></span>        glm::mat4 <a class="code hl_function" href="class_no_job_1_1_editor_camera.html#afe9467586f479a3f78651d743a823a14">GetViewProjection</a>()<span class="keyword"> const</span></div>
-<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span><span class="keyword">        </span>{</div>
-<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>            <span class="keywordflow">return</span> m_ProjectionMatrix * m_ViewMatrix;</div>
-<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>        }</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>        <span class="keywordtype">void</span> <a class="code hl_function" href="class_no_job_1_1_editor_camera.html#a6177568a6e20e2435b9ba04d6f1a033f">SetPose</a>(<span class="keyword">const</span> glm::vec3&amp; position,<span class="keyword">const</span> glm::vec3&amp; forward);</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span> </div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno"><a class="line" href="class_no_job_1_1_editor_camera.html#a530a48a004723bcccdc67b792cf8e4d8">   32</a></span>        <span class="keyword">const</span> glm::mat4&amp; <a class="code hl_function" href="class_no_job_1_1_editor_camera.html#a530a48a004723bcccdc67b792cf8e4d8">GetViewMatrix</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> m_ViewMatrix; }</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno"><a class="line" href="class_no_job_1_1_editor_camera.html#a6b9378194d558abdb0cef4b3ac7eb586">   33</a></span>        <span class="keyword">const</span> glm::mat4&amp; <a class="code hl_function" href="class_no_job_1_1_editor_camera.html#a6b9378194d558abdb0cef4b3ac7eb586">GetProjectionMatrix</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> m_ProjectionMatrix; }</div>
+<div class="foldopen" id="foldopen00034" data-start="{" data-end="}">
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno"><a class="line" href="class_no_job_1_1_editor_camera.html#afe9467586f479a3f78651d743a823a14">   34</a></span>        glm::mat4 <a class="code hl_function" href="class_no_job_1_1_editor_camera.html#afe9467586f479a3f78651d743a823a14">GetViewProjection</a>()<span class="keyword"> const</span></div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span><span class="keyword">        </span>{</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>            <span class="keywordflow">return</span> m_ProjectionMatrix * m_ViewMatrix;</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>        }</div>
 </div>
-<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span> </div>
-<div class="line"><a id="l00037" name="l00037"></a><span class="lineno"><a class="line" href="class_no_job_1_1_editor_camera.html#a6ec59c344b451c368b85595f001d1278">   37</a></span>        <span class="keyword">const</span> glm::vec3&amp; <a class="code hl_function" href="class_no_job_1_1_editor_camera.html#a6ec59c344b451c368b85595f001d1278">GetPosition</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> m_Position; }</div>
 <div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span> </div>
-<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>    <span class="keyword">private</span>:</div>
-<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>        <span class="keywordtype">void</span> RecalculateView();</div>
-<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>        <span class="keywordtype">void</span> RecalculateProjection();</div>
-<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span> </div>
-<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>        glm::vec3 GetForwardDirection() <span class="keyword">const</span>;</div>
-<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>        glm::vec3 GetRightDirection() <span class="keyword">const</span>;</div>
-<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span> </div>
-<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>        <span class="keywordtype">float</span> m_FOV = 45.0f;</div>
-<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>        <span class="keywordtype">float</span> m_AspectRatio = 16.0f / 9.0f;</div>
-<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>        <span class="keywordtype">float</span> m_NearClip = 0.1f;</div>
-<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>        <span class="keywordtype">float</span> m_FarClip = 1000.0f;</div>
-<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span> </div>
-<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>        glm::vec3 m_Position{ 0.0f, 1.5f, 5.0f };</div>
-<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>        <span class="keywordtype">float</span> m_Yaw = -90.0f;</div>
-<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>        <span class="keywordtype">float</span> m_Pitch = -12.0f;</div>
-<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span> </div>
-<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>        <span class="keywordtype">float</span> m_MoveSpeed = 4.0f;</div>
-<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>        <span class="keywordtype">float</span> m_MouseSensitivity = 0.12f;</div>
-<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span> </div>
-<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>        <span class="keywordtype">bool</span> m_WasLooking = <span class="keyword">false</span>;</div>
-<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>        <span class="keywordtype">double</span> m_LastMouseX = 0.0;</div>
-<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>        <span class="keywordtype">double</span> m_LastMouseY = 0.0;</div>
-<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span> </div>
-<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>        glm::mat4 m_ViewMatrix{ 1.0f };</div>
-<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>        glm::mat4 m_ProjectionMatrix{ 1.0f };</div>
-<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>    };</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno"><a class="line" href="class_no_job_1_1_editor_camera.html#a6ec59c344b451c368b85595f001d1278">   39</a></span>        <span class="keyword">const</span> glm::vec3&amp; <a class="code hl_function" href="class_no_job_1_1_editor_camera.html#a6ec59c344b451c368b85595f001d1278">GetPosition</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> m_Position; }</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span> </div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>    <span class="keyword">private</span>:</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>        <span class="keywordtype">void</span> RecalculateView();</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>        <span class="keywordtype">void</span> RecalculateProjection();</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span> </div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>        glm::vec3 GetForwardDirection() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>        glm::vec3 GetRightDirection() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span> </div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>        <span class="keywordtype">float</span> m_FOV = 45.0f;</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>        <span class="keywordtype">float</span> m_AspectRatio = 16.0f / 9.0f;</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>        <span class="keywordtype">float</span> m_NearClip = 0.1f;</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>        <span class="keywordtype">float</span> m_FarClip = 1000.0f;</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span> </div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>        glm::vec3 m_Position{ 0.0f, 1.5f, 5.0f };</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>        <span class="keywordtype">float</span> m_Yaw = -90.0f;</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>        <span class="keywordtype">float</span> m_Pitch = -12.0f;</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span> </div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>        <span class="keywordtype">float</span> m_MoveSpeed = 4.0f;</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>        <span class="keywordtype">float</span> m_MouseSensitivity = 0.12f;</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span> </div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>        <span class="keywordtype">bool</span> m_WasLooking = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>        <span class="keywordtype">double</span> m_LastMouseX = 0.0;</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>        <span class="keywordtype">double</span> m_LastMouseY = 0.0;</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span> </div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>        glm::mat4 m_ViewMatrix{ 1.0f };</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>        glm::mat4 m_ProjectionMatrix{ 1.0f };</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>    };</div>
 </div>
-<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>}</div>
-<div class="ttc" id="aclass_no_job_1_1_editor_camera_html_a530a48a004723bcccdc67b792cf8e4d8"><div class="ttname"><a href="class_no_job_1_1_editor_camera.html#a530a48a004723bcccdc67b792cf8e4d8">NoJob::EditorCamera::GetViewMatrix</a></div><div class="ttdeci">const glm::mat4 &amp; GetViewMatrix() const</div><div class="ttdef"><b>Definition</b> <a href="#l00030">EditorCamera.h:30</a></div></div>
-<div class="ttc" id="aclass_no_job_1_1_editor_camera_html_a6b9378194d558abdb0cef4b3ac7eb586"><div class="ttname"><a href="class_no_job_1_1_editor_camera.html#a6b9378194d558abdb0cef4b3ac7eb586">NoJob::EditorCamera::GetProjectionMatrix</a></div><div class="ttdeci">const glm::mat4 &amp; GetProjectionMatrix() const</div><div class="ttdef"><b>Definition</b> <a href="#l00031">EditorCamera.h:31</a></div></div>
-<div class="ttc" id="aclass_no_job_1_1_editor_camera_html_a6ec59c344b451c368b85595f001d1278"><div class="ttname"><a href="class_no_job_1_1_editor_camera.html#a6ec59c344b451c368b85595f001d1278">NoJob::EditorCamera::GetPosition</a></div><div class="ttdeci">const glm::vec3 &amp; GetPosition() const</div><div class="ttdef"><b>Definition</b> <a href="#l00037">EditorCamera.h:37</a></div></div>
-<div class="ttc" id="aclass_no_job_1_1_editor_camera_html_a7af45e4876de5a7d6fa008ef155c2731"><div class="ttname"><a href="class_no_job_1_1_editor_camera.html#a7af45e4876de5a7d6fa008ef155c2731">NoJob::EditorCamera::EditorCamera</a></div><div class="ttdeci">EditorCamera(float fovDegrees=45.0f, float aspectRatio=16.0f/9.0f, float nearClip=0.1f, float farClip=1000.0f)</div><div class="ttdef"><b>Definition</b> <a href="_editor_camera_8cpp_source.html#l00011">EditorCamera.cpp:11</a></div></div>
-<div class="ttc" id="aclass_no_job_1_1_editor_camera_html_a8362264e73841c1d6b6ecfae05f57d02"><div class="ttname"><a href="class_no_job_1_1_editor_camera.html#a8362264e73841c1d6b6ecfae05f57d02">NoJob::EditorCamera::OnUpdate</a></div><div class="ttdeci">void OnUpdate(GLFWwindow *window, float deltaTime, bool viewportHovered)</div><div class="ttdef"><b>Definition</b> <a href="_editor_camera_8cpp_source.html#l00025">EditorCamera.cpp:25</a></div></div>
-<div class="ttc" id="aclass_no_job_1_1_editor_camera_html_af4d532bfea25fc6704aeb01e64380b96"><div class="ttname"><a href="class_no_job_1_1_editor_camera.html#af4d532bfea25fc6704aeb01e64380b96">NoJob::EditorCamera::SetViewportSize</a></div><div class="ttdeci">void SetViewportSize(float width, float height)</div><div class="ttdef"><b>Definition</b> <a href="_editor_camera_8cpp_source.html#l00095">EditorCamera.cpp:95</a></div></div>
-<div class="ttc" id="aclass_no_job_1_1_editor_camera_html_afe9467586f479a3f78651d743a823a14"><div class="ttname"><a href="class_no_job_1_1_editor_camera.html#afe9467586f479a3f78651d743a823a14">NoJob::EditorCamera::GetViewProjection</a></div><div class="ttdeci">glm::mat4 GetViewProjection() const</div><div class="ttdef"><b>Definition</b> <a href="#l00032">EditorCamera.h:32</a></div></div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>}</div>
+<div class="ttc" id="aclass_no_job_1_1_editor_camera_html_a530a48a004723bcccdc67b792cf8e4d8"><div class="ttname"><a href="class_no_job_1_1_editor_camera.html#a530a48a004723bcccdc67b792cf8e4d8">NoJob::EditorCamera::GetViewMatrix</a></div><div class="ttdeci">const glm::mat4 &amp; GetViewMatrix() const</div><div class="ttdef"><b>Definition</b> <a href="#l00032">EditorCamera.h:32</a></div></div>
+<div class="ttc" id="aclass_no_job_1_1_editor_camera_html_a6177568a6e20e2435b9ba04d6f1a033f"><div class="ttname"><a href="class_no_job_1_1_editor_camera.html#a6177568a6e20e2435b9ba04d6f1a033f">NoJob::EditorCamera::SetPose</a></div><div class="ttdeci">void SetPose(const glm::vec3 &amp;position, const glm::vec3 &amp;forward)</div><div class="ttdoc">Frame a loaded example using its primary camera&#39;s world-space pose.</div><div class="ttdef"><b>Definition</b> <a href="_editor_camera_8cpp_source.html#l00011">EditorCamera.cpp:11</a></div></div>
+<div class="ttc" id="aclass_no_job_1_1_editor_camera_html_a6b9378194d558abdb0cef4b3ac7eb586"><div class="ttname"><a href="class_no_job_1_1_editor_camera.html#a6b9378194d558abdb0cef4b3ac7eb586">NoJob::EditorCamera::GetProjectionMatrix</a></div><div class="ttdeci">const glm::mat4 &amp; GetProjectionMatrix() const</div><div class="ttdef"><b>Definition</b> <a href="#l00033">EditorCamera.h:33</a></div></div>
+<div class="ttc" id="aclass_no_job_1_1_editor_camera_html_a6ec59c344b451c368b85595f001d1278"><div class="ttname"><a href="class_no_job_1_1_editor_camera.html#a6ec59c344b451c368b85595f001d1278">NoJob::EditorCamera::GetPosition</a></div><div class="ttdeci">const glm::vec3 &amp; GetPosition() const</div><div class="ttdef"><b>Definition</b> <a href="#l00039">EditorCamera.h:39</a></div></div>
+<div class="ttc" id="aclass_no_job_1_1_editor_camera_html_a7af45e4876de5a7d6fa008ef155c2731"><div class="ttname"><a href="class_no_job_1_1_editor_camera.html#a7af45e4876de5a7d6fa008ef155c2731">NoJob::EditorCamera::EditorCamera</a></div><div class="ttdeci">EditorCamera(float fovDegrees=45.0f, float aspectRatio=16.0f/9.0f, float nearClip=0.1f, float farClip=1000.0f)</div><div class="ttdef"><b>Definition</b> <a href="_editor_camera_8cpp_source.html#l00020">EditorCamera.cpp:20</a></div></div>
+<div class="ttc" id="aclass_no_job_1_1_editor_camera_html_a8362264e73841c1d6b6ecfae05f57d02"><div class="ttname"><a href="class_no_job_1_1_editor_camera.html#a8362264e73841c1d6b6ecfae05f57d02">NoJob::EditorCamera::OnUpdate</a></div><div class="ttdeci">void OnUpdate(GLFWwindow *window, float deltaTime, bool viewportHovered)</div><div class="ttdef"><b>Definition</b> <a href="_editor_camera_8cpp_source.html#l00034">EditorCamera.cpp:34</a></div></div>
+<div class="ttc" id="aclass_no_job_1_1_editor_camera_html_af4d532bfea25fc6704aeb01e64380b96"><div class="ttname"><a href="class_no_job_1_1_editor_camera.html#af4d532bfea25fc6704aeb01e64380b96">NoJob::EditorCamera::SetViewportSize</a></div><div class="ttdeci">void SetViewportSize(float width, float height)</div><div class="ttdef"><b>Definition</b> <a href="_editor_camera_8cpp_source.html#l00104">EditorCamera.cpp:104</a></div></div>
+<div class="ttc" id="aclass_no_job_1_1_editor_camera_html_afe9467586f479a3f78651d743a823a14"><div class="ttname"><a href="class_no_job_1_1_editor_camera.html#afe9467586f479a3f78651d743a823a14">NoJob::EditorCamera::GetViewProjection</a></div><div class="ttdeci">glm::mat4 GetViewProjection() const</div><div class="ttdef"><b>Definition</b> <a href="#l00034">EditorCamera.h:34</a></div></div>
 <div class="ttc" id="anamespace_no_job_html"><div class="ttname"><a href="namespace_no_job.html">NoJob</a></div><div class="ttdef"><b>Definition</b> <a href="_b_t_action_node_8h_source.html#l00013">BTActionNode.h:13</a></div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->

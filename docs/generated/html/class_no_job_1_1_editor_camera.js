@@ -6,5 +6,6 @@ var class_no_job_1_1_editor_camera =
     [ "GetViewMatrix", "class_no_job_1_1_editor_camera.html#a530a48a004723bcccdc67b792cf8e4d8", null ],
     [ "GetViewProjection", "class_no_job_1_1_editor_camera.html#afe9467586f479a3f78651d743a823a14", null ],
     [ "OnUpdate", "class_no_job_1_1_editor_camera.html#a8362264e73841c1d6b6ecfae05f57d02", null ],
+    [ "SetPose", "class_no_job_1_1_editor_camera.html#a6177568a6e20e2435b9ba04d6f1a033f", null ],
     [ "SetViewportSize", "class_no_job_1_1_editor_camera.html#af4d532bfea25fc6704aeb01e64380b96", null ]
 ];

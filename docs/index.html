@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">NoJobEngine<span id="projectnumber">&#160;2.0.7</span>
+   <div id="projectname">NoJobEngine<span id="projectnumber">&#160;2.4</span>
    </div>
   </td>
  </tr>
@@ -113,6 +113,17 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('index.html',''
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><p>NoJobEngine is a native C++ game engine with an editor, native gameplay scripts, behavior trees, navigation, perception and neural network inference/training.</p>
+<h1 class="doxsection"><a class="anchor" id="alpha"></a>
+Windows Alpha 0.2</h1>
+<p><a href="https://github.com/Nil0s/NJE-Releases/releases/download/alpha-0.2/NJE_Alpha_0.2_Setup.exe">Download the Windows x64 installer</a> or read the <a href="https://github.com/Nil0s/NJE-Releases/releases/tag/alpha-0.2">release notes and SHA-256</a>. Alpha 0.2 ships engine v2.4 (build 2.4.0.7) with nine examples. Choose <b>Examples → RL curriculum learning</b> and press <b>Play</b> to compare the orange baseline and the trained blue runner on the same course.</p>
+<h1 class="doxsection"><a class="anchor" id="training"></a>
+Reinforcement learning in v2.4</h1>
+<p>Open the Reinforcement Learning window to train a policy. Use the AI Debugger to inspect progress and compare agents during Play.</p>
+<ul>
+<li><b>Parallel training</b> — <a class="el" href="class_no_job_1_1_parallel_panel.html">NoJob::ParallelPanel</a> runs independent tracking environments with one learner. Open <span class="tt">RLParallelTrainingDemo.nojobscene</span> to replay the shared policy.</li>
+<li><b>Team training</b> — <a class="el" href="class_no_job_1_1_team_panel.html">NoJob::TeamPanel</a> supports self-play, team policies and individual policies. <a class="el" href="class_no_job_1_1_r_l_team_race.html">NoJob::RLTeamRace</a> drives both teams in <span class="tt">RLTeamRaceDemo.nojobscene</span>.</li>
+<li><b>Curriculum learning</b> — <a class="el" href="struct_no_job_1_1_r_l_1_1_curriculum.html" title="A generation boundary is a complete checkpoint. Exploration and course streams are derived from gener...">NoJob::RL::Curriculum</a> adjusts difficulty between generations. Use <a class="el" href="class_no_job_1_1_curriculum_panel.html" title="Run adaptive training off the UI thread and compare completed generations.">NoJob::CurriculumPanel</a> to resume a run or compare validation scores. Open <span class="tt">RLCurriculumDemo.nojobscene</span> to compare the orange baseline and blue trained policy on identical courses. <a class="el" href="class_no_job_1_1_r_l_curriculum_race.html" title="Compare two frozen policies on matching courses during Play.">NoJob::RLCurriculumRace</a> loads both policies at Play startup.</li>
+</ul>
 <h1 class="doxsection"><a class="anchor" id="architecture"></a>
 Architecture</h1>
 <ul>
@@ -135,7 +146,7 @@ Neural gameplay workflow</h1>
 <p>Behavior Trees remain independent of neural models; neural nodes are optional.</p>
 <h1 class="doxsection"><a class="anchor" id="notes"></a>
 Build and compatibility notes</h1>
-<p>This reference documents the supplied Engine and Editor sources. The supplied archive does not include the top-level build configuration or project assets. Generate documentation from the repository root using <span class="tt">doxygen docs/Doxyfile</span>. </p>
+<p>This reference covers the engine, editor and reinforcement learning demo scripts. Generate documentation from the repository root using <span class="tt">doxygen docs/Doxyfile</span>. </p>
 </div></div><!-- PageDoc -->
 <a href="doxygen_crawl.html"></a>
 </div><!-- contents -->

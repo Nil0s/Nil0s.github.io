@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['workflow_0',['Neural gameplay workflow',['../index.html#neuralworkflow',1,'']]]
+  ['gameplay_20workflow_0',['Neural gameplay workflow',['../index.html#neuralworkflow',1,'']]]
 ];

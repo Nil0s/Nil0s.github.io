@@ -4,6 +4,28 @@
 NoJobEngine is a native C++ game engine with an editor, native gameplay scripts,
 behavior trees, navigation, perception and neural network inference/training.
 
+@section alpha Windows Alpha 0.2
+
+<a href="https://github.com/Nil0s/NJE-Releases/releases/download/alpha-0.2/NJE_Alpha_0.2_Setup.exe">Download the Windows x64 installer</a>
+or read the <a href="https://github.com/Nil0s/NJE-Releases/releases/tag/alpha-0.2">release notes and SHA-256</a>.
+Alpha 0.2 ships engine v2.4 (build 2.4.0.7) with nine examples.
+Choose **Examples → RL curriculum learning** and press **Play** to compare
+the orange baseline and the trained blue runner on the same course.
+
+@section training Reinforcement learning in v2.4
+
+Open the Reinforcement Learning window to train a policy. Use the AI Debugger
+to inspect progress and compare agents during Play.
+
+- **Parallel training** — NoJob::ParallelPanel runs independent tracking environments
+  with one learner. Open `RLParallelTrainingDemo.nojobscene` to replay the shared policy.
+- **Team training** — NoJob::TeamPanel supports self-play, team policies and individual
+  policies. NoJob::RLTeamRace drives both teams in `RLTeamRaceDemo.nojobscene`.
+- **Curriculum learning** — NoJob::RL::Curriculum adjusts difficulty between generations.
+  Use NoJob::CurriculumPanel to resume a run or compare validation scores.
+  Open `RLCurriculumDemo.nojobscene` to compare the orange baseline and blue trained
+  policy on identical courses. NoJob::RLCurriculumRace loads both policies at Play startup.
+
 @section architecture Architecture
 
 - **Engine/Scene**: scene lifetime, entities, components and native script API.
@@ -25,7 +47,25 @@ Behavior Trees remain independent of neural models; neural nodes are optional.
 
 @section notes Build and compatibility notes
 
-This reference documents the supplied Engine and Editor sources. The supplied
-archive does not include the top-level build configuration or project assets.
+This reference covers the engine, editor and reinforcement learning demo scripts.
 Generate documentation from the repository root using `doxygen docs/Doxyfile`.
 */
+
+/** @defgroup Animation Animation */
+/** @defgroup Asset Asset management */
+/** @defgroup Assets Editor asset tools */
+/** @defgroup Audio Audio */
+/** @defgroup BehaviorTree Behavior trees */
+/** @defgroup Build Build and export */
+/** @defgroup Core Engine core */
+/** @defgroup Editor Editor */
+/** @defgroup Navigation Navigation */
+/** @defgroup Neural Neural networks */
+/** @defgroup OpenGL OpenGL backend */
+/** @defgroup Panels Editor panels */
+/** @defgroup Perception Perception */
+/** @defgroup Physics Physics */
+/** @defgroup ReinforcementLearning Reinforcement learning */
+/** @defgroup Renderer Rendering */
+/** @defgroup Scene Scenes and entities */
+/** @defgroup Scripting Native scripting */

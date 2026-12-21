@@ -5,6 +5,7 @@ var class_no_job_1_1_neural_editor_panel =
     [ "NeuralEditorPanel", "class_no_job_1_1_neural_editor_panel.html#a11db500eaa09399ae4583cf8c83bc02e", null ],
     [ "Draw", "class_no_job_1_1_neural_editor_panel.html#a9ff06fe41e3c8b5fab9482d6fe89eead", null ],
     [ "IsOpen", "class_no_job_1_1_neural_editor_panel.html#a00ab2ba3235cff4d02f9368b18113cef", null ],
+    [ "IsRunning", "class_no_job_1_1_neural_editor_panel.html#a27d9daec39f93322c0fbe8e7d633eda6", null ],
     [ "operator=", "class_no_job_1_1_neural_editor_panel.html#a0372eaecfc0ac96693930edabe20e185", null ],
     [ "SetOpen", "class_no_job_1_1_neural_editor_panel.html#a4e69c1fea866c1bb20eee97fb73dce25", null ]
 ];

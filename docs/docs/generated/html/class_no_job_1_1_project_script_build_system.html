@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">NoJobEngine<span id="projectnumber">&#160;2.0.7</span>
+   <div id="projectname">NoJobEngine<span id="projectnumber">&#160;2.4</span>
    </div>
   </td>
  </tr>
@@ -113,6 +113,9 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('class_no_job_1
 </div><!--header-->
 <div class="contents">
 
+<p>Manages asynchronous compilation and reload signaling for project scripts.  
+ <a href="#details">More...</a></p>
+
 <p><code>#include &lt;<a class="el" href="_project_script_build_system_8h_source.html">ProjectScriptBuildSystem.h</a>&gt;</code></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-types" class="groupheader"><a id="pub-types" name="pub-types"></a>
@@ -123,13 +126,16 @@ Public Types</h2></td></tr>
 Static Public Member Functions</h2></td></tr>
 <tr class="memitem:a6d336e16a4ce50c7a03c1ac9ccaae115" id="r_a6d336e16a4ce50c7a03c1ac9ccaae115"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a6d336e16a4ce50c7a03c1ac9ccaae115">SetLogger</a> (<a class="el" href="#a09b9e10eff03e0319d389ae9c00c0d31">LogFunction</a> logger)</td></tr>
 <tr class="memitem:ad308081742d3a1e64638f69e8ab332d2" id="r_ad308081742d3a1e64638f69e8ab332d2"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#ad308081742d3a1e64638f69e8ab332d2">Start</a> (const std::filesystem::path &amp;projectRoot)</td></tr>
+<tr class="memdesc:ad308081742d3a1e64638f69e8ab332d2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Starts compilation for the specified project root.  <br /></td></tr>
 <tr class="memitem:a83bdcc0c97ebdd208c836a38db5a66ac" id="r_a83bdcc0c97ebdd208c836a38db5a66ac"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#a83bdcc0c97ebdd208c836a38db5a66ac">IsRunning</a> ()</td></tr>
 <tr class="memitem:afb2f79255f15a1006fb46b57838ec278" id="r_afb2f79255f15a1006fb46b57838ec278"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#afb2f79255f15a1006fb46b57838ec278">ConsumeReloadPending</a> ()</td></tr>
+<tr class="memdesc:afb2f79255f15a1006fb46b57838ec278"><td class="mdescLeft">&#160;</td><td class="mdescRight">Consumes the pending reload notification after compilation.  <br /></td></tr>
 <tr class="memitem:ad242563eb513cd6c86fa070a9997a5ca" id="r_ad242563eb513cd6c86fa070a9997a5ca"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#ad242563eb513cd6c86fa070a9997a5ca">Shutdown</a> ()</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock">
-<p class="definition">Definition at line <a class="el" href="_project_script_build_system_8h_source.html#l00008">8</a> of file <a class="el" href="_project_script_build_system_8h_source.html">ProjectScriptBuildSystem.h</a>.</p>
+<div class="textblock"><p>Manages asynchronous compilation and reload signaling for project scripts. </p>
+
+<p class="definition">Definition at line <a class="el" href="_project_script_build_system_8h_source.html#l00014">14</a> of file <a class="el" href="_project_script_build_system_8h_source.html">ProjectScriptBuildSystem.h</a>.</p>
 </div><a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Member Typedef Documentation</h2>
 <a id="a09b9e10eff03e0319d389ae9c00c0d31" name="a09b9e10eff03e0319d389ae9c00c0d31"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a09b9e10eff03e0319d389ae9c00c0d31">&#9670;&#160;</a></span>LogFunction</h2>
@@ -143,7 +149,7 @@ Static Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_project_script_build_system_8h_source.html#l00011">11</a> of file <a class="el" href="_project_script_build_system_8h_source.html">ProjectScriptBuildSystem.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_project_script_build_system_8h_source.html#l00017">17</a> of file <a class="el" href="_project_script_build_system_8h_source.html">ProjectScriptBuildSystem.h</a>.</p>
 
 </div>
 </div>
@@ -171,9 +177,11 @@ Static Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
+<p>Consumes the pending reload notification after compilation. </p>
+
 <p class="definition">Definition at line <a class="el" href="_project_script_build_system_8cpp_source.html#l00198">198</a> of file <a class="el" href="_project_script_build_system_8cpp_source.html">ProjectScriptBuildSystem.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_editor_layer_8cpp_source.html#l01294">NoJob::EditorLayer::Draw()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_editor_layer_8cpp_source.html#l01265">NoJob::EditorLayer::Draw()</a>.</p>
 
 </div>
 </div>
@@ -202,6 +210,8 @@ Static Public Member Functions</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="_project_script_build_system_8cpp_source.html#l00197">197</a> of file <a class="el" href="_project_script_build_system_8cpp_source.html">ProjectScriptBuildSystem.cpp</a>.</p>
 
+<p class="reference">Referenced by <a class="el" href="_editor_layer_8cpp_source.html#l01265">NoJob::EditorLayer::Draw()</a>.</p>
+
 </div>
 </div>
 <a id="a6d336e16a4ce50c7a03c1ac9ccaae115" name="a6d336e16a4ce50c7a03c1ac9ccaae115"></a>
@@ -229,7 +239,7 @@ Static Public Member Functions</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="_project_script_build_system_8cpp_source.html#l00150">150</a> of file <a class="el" href="_project_script_build_system_8cpp_source.html">ProjectScriptBuildSystem.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_editor_layer_8cpp_source.html#l01174">NoJob::EditorLayer::Init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_editor_layer_8cpp_source.html#l01133">NoJob::EditorLayer::Init()</a>.</p>
 
 </div>
 </div>
@@ -258,7 +268,7 @@ Static Public Member Functions</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="_project_script_build_system_8cpp_source.html#l00200">200</a> of file <a class="el" href="_project_script_build_system_8cpp_source.html">ProjectScriptBuildSystem.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="main_8cpp_source.html#l00042">main()</a>, and <a class="el" href="_editor_layer_8cpp_source.html#l01223">NoJob::EditorLayer::Shutdown()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="main_8cpp_source.html#l00061">main()</a>, and <a class="el" href="_editor_layer_8cpp_source.html#l01193">NoJob::EditorLayer::Shutdown()</a>.</p>
 
 </div>
 </div>
@@ -284,6 +294,9 @@ Static Public Member Functions</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>Starts compilation for the specified project root. </p>
+<dl class="section return"><dt>Returns</dt><dd>True when the build was successfully started. </dd></dl>
 
 <p class="definition">Definition at line <a class="el" href="_project_script_build_system_8cpp_source.html#l00152">152</a> of file <a class="el" href="_project_script_build_system_8cpp_source.html">ProjectScriptBuildSystem.cpp</a>.</p>
 

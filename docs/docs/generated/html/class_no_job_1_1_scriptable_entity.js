@@ -12,6 +12,7 @@ var class_no_job_1_1_scriptable_entity =
     [ "GetEntity", "class_no_job_1_1_scriptable_entity.html#a0ef277bcb8956bb6ef74135a9f83b252", null ],
     [ "GetFloat", "class_no_job_1_1_scriptable_entity.html#a75993d6cef4ef6178ff7609cc11c80a2", null ],
     [ "GetInt", "class_no_job_1_1_scriptable_entity.html#a63c86275565feb1e60852aab783df67c", null ],
+    [ "GetNeuralDebugSnapshot", "class_no_job_1_1_scriptable_entity.html#af451ae529f38a2efc467da8319c93970", null ],
     [ "GetVec3", "class_no_job_1_1_scriptable_entity.html#a6f69b8b420b5da781ea55c968fc078dd", null ],
     [ "HasComponent", "class_no_job_1_1_scriptable_entity.html#aef10dd95697a7f1091e201e5cad57a48", null ],
     [ "OnCreate", "class_no_job_1_1_scriptable_entity.html#a8c2f9e5694315e6a74bc509d70ed02ce", null ],

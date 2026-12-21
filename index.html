@@ -91,23 +91,23 @@
       <div class="featured-number">03</div>
     <div class="engine-intro">
       <div>
-        <p class="eyebrow">Custom Game Engine · V2.1 Native Reinforcement Learning</p>
+        <p class="eyebrow">Custom Game Engine · V2.4 Curriculum Learning</p>
         <h2>NoJobEngine.</h2>
       </div>
       <div class="engine-copy">
         <p>A custom C++20 game engine and editor built from scratch as the foundation for experimenting with <strong>native, visual and inspectable Game AI</strong>.</p>
-        <p>The engine foundation includes a layered OpenGL renderer, PBR and post-processing, scenes and serialization, GUID-based assets, prefabs, model importing, skeletal animation and GPU skinning, Jolt physics, audio and VFX, native C++ scripting with hot reload, and standalone builds. V1.8 introduced native C++ navigation, perception and autonomous gameplay AI. V1.9 added a visual Behavior Tree Editor, reusable decision assets and native execution integrated with agents. V2.0 extended the engine with native C++ neural networks, training, model assets, inference, and neural gameplay integration with debugging tools. V2.1 introduces native reinforcement learning with discrete-action environments, Double DQN, replay-based training, and dedicated training and evaluation workflows.</p>
-        <div class="planner-tags"><span>C++20</span><span>Reinforcement Learning</span><span>Double DQN</span><span>Neural Networks</span><span>Native Training</span><span>Behavior Trees</span><span>Visual AI Editor</span><span>Native Scripting</span><span>NavMesh</span><span>AI Perception</span><span>AI Debugger</span></div>
-        <div class="engine-status"><strong>V2.1 — Native Reinforcement Learning.</strong> Discrete-action learning environments, Double DQN, experience replay, training telemetry and evaluation utilities build on the V2.0 neural network foundation. The engine also includes a reinforcement learning editor panel and native training workflows. <strong>Technical API documentation is available through Doxygen.</strong></div>
-        <div class="engine-links"><a class="engine-github" href="https://github.com/Nil0s/NoJobEngine" target="_blank" rel="noopener">Explore NoJobEngine on GitHub ↗</a><a class="engine-docs" href="docs/index.html" target="_blank" rel="noopener" aria-label="Open NoJobEngine API documentation">Explore Technical Documentation ↗</a></div>
+        <p>I built the renderer, scene system, physics integration and C++ scripting tools so I could follow an agent from training to its decisions in a running game. The editor combines navigation, perception and visual Behavior Trees with neural policies and a live AI Debugger.</p>
+        <div class="planner-tags"><span>C++20</span><span>OpenGL</span><span>Double DQN</span><span>Parallel Training</span><span>Multi-Agent RL</span><span>Curriculum Learning</span><span>Behavior Trees</span><span>AI Debugger</span></div>
+        <div class="engine-status"><strong>V2.4 · Curriculum learning</strong><br>Agents start on open lanes and progress to moving gates and targets. I tested the trained policy on 512 unseen courses at the highest difficulty. It reached the finish pad on all 512, compared with 16 for the untrained baseline.</div>
+        <div class="engine-links"><a class="engine-github" href="https://github.com/Nil0s/NoJobEngine" target="_blank" rel="noopener">Explore NoJobEngine on GitHub ↗</a><a class="engine-docs" href="docs/index.html" target="_blank" rel="noopener" aria-label="Open NoJobEngine API documentation">Browse the V2.4 API ↗</a></div>
       </div>
     </div>
-    <div class="engine-video-wrap">
-      <video class="engine-video" controls preload="metadata" playsinline poster="assets/videos/nojobengine-v21-poster.jpg">
+    <figure class="engine-video-wrap">
+      <video aria-label="NoJobEngine V2.1 reinforcement learning demo" class="engine-video" controls preload="metadata" playsinline poster="assets/videos/nojobengine-v21-poster.jpg">
         <source src="assets/videos/nojobengine-v21.mp4" type="video/mp4">
         Your browser does not support HTML5 video.
       </video>
-    </div>
+      <figcaption style="padding:12px 18px;color:#e5e7eb;font-size:14px">V2.1 archive · Native reinforcement learning and policy evaluation</figcaption></figure>
   </section>
 
 
@@ -115,21 +115,21 @@
       <div class="nje-releases-heading">
         <p class="eyebrow">Public builds · Windows x64</p>
         <h2 id="nje-releases-title">NJE Releases<span class="nje-release-dot">.</span></h2>
-        <p>From engine development to something you can install and explore. NJE Engine Alpha 0.1 is now available for Windows.</p>
+        <p>Try NoJobEngine V2.4 on Windows. The installer includes nine playable examples and thirteen saved models.</p>
       </div>
       <div class="nje-release-card">
         <div class="nje-release-info">
-          <span class="nje-release-label">FIRST PUBLIC RELEASE</span>
-          <h3>NJE Engine <span>Alpha 0.1</span></h3>
-          <p>Start with a clean scene, camera, lights and editor grid. Create a new scene with Ctrl+N, or explore the bundled AI examples and independent training tools.</p>
-          <div class="nje-release-tags"><span>Alpha 0.1</span><span>Windows x64</span><span>Early Access</span></div>
+          <span class="nje-release-label">WINDOWS RELEASE · BUILD 2.4.0.7</span>
+          <h3>NJE <span>Alpha 0.2</span></h3>
+          <p>Choose <strong>Examples → RL curriculum learning</strong> and press <strong>Play</strong>. Compare the orange baseline with the trained blue runner, then try team races and parallel training.</p>
+          <div class="nje-release-tags"><span>Windows 10/11 x64</span><span>OpenGL 4.6</span><span>Native C++</span></div>
         </div>
         <div class="nje-release-actions">
-          <a class="nje-release-download" href="https://nil0s.github.io/NJE-Releases/" target="_blank" rel="noopener noreferrer">Download Alpha 0.1 ↗</a>
-          <a class="nje-release-repository" href="https://github.com/Nil0s/NJE-Releases" target="_blank" rel="noopener noreferrer">Release repository ↗</a>
+          <a class="nje-release-download" href="https://github.com/Nil0s/NJE-Releases/releases/download/alpha-0.2/NJE_Alpha_0.2_Setup.exe">Download Alpha 0.2 ↓</a>
+          <a class="nje-release-repository" href="https://github.com/Nil0s/NJE-Releases/releases/tag/alpha-0.2" target="_blank" rel="noopener noreferrer">Release notes &amp; SHA-256 ↗</a>
         </div>
       </div>
-      <p class="nje-release-note">Public downloads follow Alpha 0.x numbering, starting with Alpha 0.1. V2.x identifies engine development milestones. Both tracks continue in parallel.</p>
+      <p class="nje-release-note">Already using Alpha 0.1? Save your work and choose <strong>Help → Check for updates</strong> in NJE.</p>
     </section>
 
 

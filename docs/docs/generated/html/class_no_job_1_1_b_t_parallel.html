@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">NoJobEngine<span id="projectnumber">&#160;2.0.7</span>
+   <div id="projectname">NoJobEngine<span id="projectnumber">&#160;2.4</span>
    </div>
   </td>
  </tr>
@@ -120,7 +120,7 @@ Inheritance diagram for NoJob::BTParallel:</div>
  <div class="center">
   <img src="class_no_job_1_1_b_t_parallel.png" usemap="#NoJob_3A_3ABTParallel_map" alt=""/>
   <map id="NoJob_3A_3ABTParallel_map" name="NoJob_3A_3ABTParallel_map">
-<area href="class_no_job_1_1_b_t_node.html" alt="NoJob::BTNode" shape="rect" coords="0,0,113,24"/>
+<area href="class_no_job_1_1_b_t_node.html" title="Base class for behavior tree nodes with stable node identifiers." alt="NoJob::BTNode" shape="rect" coords="0,0,113,24"/>
   </map>
 </div></div>
 <table class="memberdecls">
@@ -129,6 +129,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a0ead5aaaa6137bb107b25d4ed4813690" id="r_a0ead5aaaa6137bb107b25d4ed4813690"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a0ead5aaaa6137bb107b25d4ed4813690">BTParallel</a> (<a class="el" href="namespace_no_job.html#a7db160c6475e6a77292c5e268c5c7b1f">BTNodeID</a> id, std::unique_ptr&lt; <a class="el" href="class_no_job_1_1_b_t_node.html#a38d11ad9f736a2b3a4d5500cb2d4efc3">BTNode</a> &gt; mainTask, std::unique_ptr&lt; <a class="el" href="class_no_job_1_1_b_t_node.html#a38d11ad9f736a2b3a4d5500cb2d4efc3">BTNode</a> &gt; background)</td></tr>
 <tr class="memitem:a36adb3975345611fcbaa89323d0c43bd" id="r_a36adb3975345611fcbaa89323d0c43bd"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#a36adb3975345611fcbaa89323d0c43bd">DebugLabel</a> () const override</td></tr>
 <tr class="memitem:a46ced0fb2480b7149c529db16bf4c8fb" id="r_a46ced0fb2480b7149c529db16bf4c8fb"><td class="memItemLeft"><a class="el" href="namespace_no_job.html#abccb5e59de4dfc058b2f1ac343a5cecc">BTStatus</a>&#160;</td><td class="memItemRight"><a class="el" href="#a46ced0fb2480b7149c529db16bf4c8fb">Tick</a> (<a class="el" href="class_no_job_1_1_b_t_context.html">BTContext</a> &amp;ctx, float dt) const override</td></tr>
+<tr class="memdesc:a46ced0fb2480b7149c529db16bf4c8fb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Evaluates this node for one update.  <br /></td></tr>
 <tr class="memitem:a9dd9ba89976b37efad41a264296f3914" id="r_a9dd9ba89976b37efad41a264296f3914"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a9dd9ba89976b37efad41a264296f3914">Reset</a> (<a class="el" href="class_no_job_1_1_b_t_context.html">BTContext</a> &amp;ctx) const override</td></tr>
 <tr class="memitem:a1a4b8609fe2106c8ee93e9e31c3a5b36" id="r_a1a4b8609fe2106c8ee93e9e31c3a5b36"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a1a4b8609fe2106c8ee93e9e31c3a5b36">CollectChildren</a> (std::vector&lt; const <a class="el" href="class_no_job_1_1_b_t_node.html#a38d11ad9f736a2b3a4d5500cb2d4efc3">BTNode</a> * &gt; &amp;out) const override</td></tr>
 <tr class="inherit_header pub_methods_class_no_job_1_1_b_t_node"><td colspan="2">Public Member Functions inherited from <a class="el" href="class_no_job_1_1_b_t_node.html">NoJob::BTNode</a></td></tr>
@@ -140,7 +141,7 @@ Public Member Functions</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock">
-<p class="definition">Definition at line <a class="el" href="_b_t_parallel_8h_source.html#l00007">7</a> of file <a class="el" href="_b_t_parallel_8h_source.html">BTParallel.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_b_t_parallel_8h_source.html#l00012">12</a> of file <a class="el" href="_b_t_parallel_8h_source.html">BTParallel.h</a>.</p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a0ead5aaaa6137bb107b25d4ed4813690" name="a0ead5aaaa6137bb107b25d4ed4813690"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a0ead5aaaa6137bb107b25d4ed4813690">&#9670;&#160;</a></span>BTParallel()</h2>
@@ -174,9 +175,9 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_b_t_parallel_8h_source.html#l00009">9</a> of file <a class="el" href="_b_t_parallel_8h_source.html">BTParallel.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_b_t_parallel_8h_source.html#l00014">14</a> of file <a class="el" href="_b_t_parallel_8h_source.html">BTParallel.h</a>.</p>
 
-<p class="reference">References <a class="el" href="_b_t_node_8h_source.html#l00010">NoJob::BTNode::BTNode()</a>.</p>
+<p class="reference">References <a class="el" href="_b_t_node_8h_source.html#l00017">NoJob::BTNode::BTNode()</a>.</p>
 
 </div>
 </div>
@@ -206,7 +207,7 @@ Public Member Functions</h2></td></tr>
 
 <p>Reimplemented from <a class="el" href="class_no_job_1_1_b_t_node.html#ad3600a54b7a8cb1bf9e46637d2621149">NoJob::BTNode</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="_b_t_parallel_8h_source.html#l00024">24</a> of file <a class="el" href="_b_t_parallel_8h_source.html">BTParallel.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_b_t_parallel_8h_source.html#l00029">29</a> of file <a class="el" href="_b_t_parallel_8h_source.html">BTParallel.h</a>.</p>
 
 </div>
 </div>
@@ -235,7 +236,7 @@ Public Member Functions</h2></td></tr>
 
 <p>Reimplemented from <a class="el" href="class_no_job_1_1_b_t_node.html#a665fa0b801710f44d159de6a08af4d4b">NoJob::BTNode</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="_b_t_parallel_8h_source.html#l00013">13</a> of file <a class="el" href="_b_t_parallel_8h_source.html">BTParallel.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_b_t_parallel_8h_source.html#l00018">18</a> of file <a class="el" href="_b_t_parallel_8h_source.html">BTParallel.h</a>.</p>
 
 </div>
 </div>
@@ -264,11 +265,11 @@ Public Member Functions</h2></td></tr>
 
 <p>Reimplemented from <a class="el" href="class_no_job_1_1_b_t_node.html#a12717c6256f3eb20002a7f1b22ac4206">NoJob::BTNode</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="_b_t_parallel_8h_source.html#l00021">21</a> of file <a class="el" href="_b_t_parallel_8h_source.html">BTParallel.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_b_t_parallel_8h_source.html#l00026">26</a> of file <a class="el" href="_b_t_parallel_8h_source.html">BTParallel.h</a>.</p>
 
-<p class="reference">References <a class="el" href="_b_t_node_8h_source.html#l00017">NoJob::BTNode::Reset()</a>.</p>
+<p class="reference">References <a class="el" href="_b_t_node_8h_source.html#l00028">NoJob::BTNode::Reset()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_b_t_parallel_8h_source.html#l00014">Tick()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_b_t_parallel_8h_source.html#l00019">Tick()</a>.</p>
 
 </div>
 </div>
@@ -284,12 +285,12 @@ Public Member Functions</h2></td></tr>
         <tr>
           <td class="memname"><a class="el" href="namespace_no_job.html#abccb5e59de4dfc058b2f1ac343a5cecc">BTStatus</a> NoJob::BTParallel::Tick </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="class_no_job_1_1_b_t_context.html">BTContext</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>ctx</em></span>, </td>
+          <td class="paramtype"><a class="el" href="class_no_job_1_1_b_t_context.html">BTContext</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>context</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>dt</em></span>&#160;) const</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>deltaTime</em></span>&#160;) const</td>
         </tr>
       </table>
   </td>
@@ -299,11 +300,21 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
+<p>Evaluates this node for one update. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">context</td><td>Per-agent execution context. </td></tr>
+    <tr><td class="paramname">deltaTime</td><td>Time elapsed since the previous tick. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>Success, Failure or Running. </dd></dl>
+
 <p>Implements <a class="el" href="class_no_job_1_1_b_t_node.html#a43ee111960726c43d4b4a815fbae4986">NoJob::BTNode</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="_b_t_parallel_8h_source.html#l00014">14</a> of file <a class="el" href="_b_t_parallel_8h_source.html">BTParallel.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_b_t_parallel_8h_source.html#l00019">19</a> of file <a class="el" href="_b_t_parallel_8h_source.html">BTParallel.h</a>.</p>
 
-<p class="reference">References <a class="el" href="_b_t_node_8h_source.html#l00014">NoJob::BTNode::GetID()</a>, <a class="el" href="_b_t_context_8h_source.html#l00072">NoJob::BTContext::RecordStatus()</a>, <a class="el" href="_b_t_parallel_8h_source.html#l00021">Reset()</a>, and <a class="el" href="_b_t_node_8h_source.html#l00007">NoJob::Running</a>.</p>
+<p class="reference">References <a class="el" href="_b_t_node_8h_source.html#l00021">NoJob::BTNode::GetID()</a>, <a class="el" href="_b_t_context_8h_source.html#l00077">NoJob::BTContext::RecordStatus()</a>, <a class="el" href="_b_t_parallel_8h_source.html#l00026">Reset()</a>, and <a class="el" href="_b_t_node_8h_source.html#l00013">NoJob::Running</a>.</p>
 
 </div>
 </div>

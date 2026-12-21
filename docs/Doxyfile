@@ -1,10 +1,10 @@
-# NoJobEngine v2.0.7 - English API reference
+# NoJobEngine - English API reference
 PROJECT_NAME           = "NoJobEngine"
-PROJECT_NUMBER = "2.1.0"
+PROJECT_NUMBER         = "2.4"
 OUTPUT_DIRECTORY       = docs/generated
 CREATE_SUBDIRS         = NO
 OUTPUT_LANGUAGE        = English
-INPUT                  = Engine Editor docs/mainpage.dox
+INPUT                  = Engine Editor Assets/Scripts/RLCurriculumRace.cpp Assets/Scripts/RLTeamRace.cpp Assets/Scripts/RLTrackingAgent.h docs/mainpage.dox
 FILE_PATTERNS          = *.h *.hpp *.cpp *.dox
 RECURSIVE              = YES
 EXCLUDE_PATTERNS       = */Tests/* */generated/*

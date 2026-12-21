@@ -9,11 +9,12 @@ var searchData=
   ['maxlayers_6',['MaxLayers',['../namespace_no_job_1_1_entity_layers.html#a38c885a3666c3232f6787f5faeffa10d',1,'NoJob::EntityLayers']]],
   ['maxparticles_7',['MaxParticles',['../struct_no_job_1_1_particle_system_component.html#a49a88b0b2ac84178569db2370bd27f32',1,'NoJob::ParticleSystemComponent']]],
   ['maxslopeangle_8',['MaxSlopeAngle',['../struct_no_job_1_1_nav_mesh_generation_settings.html#a2df1c93fa99bd2279c228abf4cf3e29a',1,'NoJob::NavMeshGenerationSettings']]],
-  ['memoryduration_9',['MemoryDuration',['../struct_no_job_1_1_perception_component.html#aa1571ebced00a9992c53ccd548025751',1,'NoJob::PerceptionComponent']]],
-  ['mergeplanaritytolerance_10',['MergePlanarityTolerance',['../struct_no_job_1_1_nav_mesh_generation_settings.html#ac9d58862969eb088a93117bd32e44d53',1,'NoJob::NavMeshGenerationSettings']]],
-  ['mergepolygons_11',['MergePolygons',['../struct_no_job_1_1_nav_mesh_generation_settings.html#ad7dddc5e517037a8e9ce859e3ed08337',1,'NoJob::NavMeshGenerationSettings']]],
-  ['meshasset_12',['MeshAsset',['../struct_no_job_1_1_mesh_component.html#af7cec3d327ce5f5ec1200d1de2ecddd6',1,'NoJob::MeshComponent']]],
-  ['metrics_13',['metrics',['../struct_no_job_1_1_r_l_1_1_obstacle_report.html#a65baa845eda80ccaf317cfd4363e8c6f',1,'NoJob::RL::ObstacleReport::metrics'],['../struct_no_job_1_1_r_l_1_1_tracking_report.html#a569d1531e49f511edac226de2ef5182f',1,'NoJob::RL::TrackingReport::metrics']]],
-  ['mindistance_14',['MinDistance',['../struct_no_job_1_1_audio_source_component.html#a0055906d9dc7c5a7a814be4102577745',1,'NoJob::AudioSourceComponent']]],
-  ['model_15',['model',['../struct_no_job_1_1_neural_agent_1_1_snapshot.html#ab95bab2ddf50a971f05ce9ee465168fe',1,'NoJob::NeuralAgent::Snapshot::model'],['../struct_no_job_1_1_r_l_1_1_visible_training_snapshot.html#a8e80c2633b1cc6252b994d5f8fa8709e',1,'NoJob::RL::VisibleTrainingSnapshot::model']]]
+  ['meanreturn_9',['meanReturn',['../struct_no_job_1_1_r_l_1_1_team_stats.html#af12d5ca4557413cf53e79bf29fc35c43',1,'NoJob::RL::TeamStats']]],
+  ['memoryduration_10',['MemoryDuration',['../struct_no_job_1_1_perception_component.html#aa1571ebced00a9992c53ccd548025751',1,'NoJob::PerceptionComponent']]],
+  ['mergeplanaritytolerance_11',['MergePlanarityTolerance',['../struct_no_job_1_1_nav_mesh_generation_settings.html#ac9d58862969eb088a93117bd32e44d53',1,'NoJob::NavMeshGenerationSettings']]],
+  ['mergepolygons_12',['MergePolygons',['../struct_no_job_1_1_nav_mesh_generation_settings.html#ad7dddc5e517037a8e9ce859e3ed08337',1,'NoJob::NavMeshGenerationSettings']]],
+  ['meshasset_13',['MeshAsset',['../struct_no_job_1_1_mesh_component.html#af7cec3d327ce5f5ec1200d1de2ecddd6',1,'NoJob::MeshComponent']]],
+  ['metrics_14',['metrics',['../struct_no_job_1_1_r_l_1_1_obstacle_report.html#a65baa845eda80ccaf317cfd4363e8c6f',1,'NoJob::RL::ObstacleReport::metrics'],['../struct_no_job_1_1_r_l_1_1_tracking_report.html#a569d1531e49f511edac226de2ef5182f',1,'NoJob::RL::TrackingReport::metrics']]],
+  ['mindistance_15',['MinDistance',['../struct_no_job_1_1_audio_source_component.html#a0055906d9dc7c5a7a814be4102577745',1,'NoJob::AudioSourceComponent']]],
+  ['model_16',['model',['../struct_no_job_1_1_neural_agent_1_1_snapshot.html#ab95bab2ddf50a971f05ce9ee465168fe',1,'NoJob::NeuralAgent::Snapshot::model'],['../struct_no_job_1_1_r_l_1_1_visible_training_snapshot.html#a8e80c2633b1cc6252b994d5f8fa8709e',1,'NoJob::RL::VisibleTrainingSnapshot::model']]]
 ];

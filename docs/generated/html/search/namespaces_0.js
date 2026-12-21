@@ -9,5 +9,7 @@ var searchData=
   ['nojob_3a_3alayers_6',['Layers',['../namespace_no_job_1_1_layers.html',1,'NoJob']]],
   ['nojob_3a_3aneural_7',['Neural',['../namespace_no_job_1_1_neural.html',1,'NoJob']]],
   ['nojob_3a_3aneuralagent_8',['NeuralAgent',['../namespace_no_job_1_1_neural_agent.html',1,'NoJob']]],
-  ['nojob_3a_3arl_9',['RL',['../namespace_no_job_1_1_r_l.html',1,'NoJob']]]
+  ['nojob_3a_3apaths_9',['Paths',['../namespace_no_job_1_1_paths.html',1,'NoJob']]],
+  ['nojob_3a_3arl_10',['RL',['../namespace_no_job_1_1_r_l.html',1,'NoJob']]],
+  ['nojob_3a_3aupdates_11',['Updates',['../namespace_no_job_1_1_updates.html',1,'NoJob']]]
 ];

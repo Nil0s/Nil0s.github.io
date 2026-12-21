@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['build_20and_20compatibility_20notes_0',['Build and compatibility notes',['../index.html#notes',1,'']]]
+  ['2_0',['Windows Alpha 0.2',['../index.html#alpha',1,'']]]
 ];

@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">NoJobEngine<span id="projectnumber">&#160;2.0.7</span>
+   <div id="projectname">NoJobEngine<span id="projectnumber">&#160;2.4</span>
    </div>
   </td>
  </tr>
@@ -113,6 +113,9 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('class_no_job_1
 </div><!--header-->
 <div class="contents">
 
+<p>Base class for native gameplay scripts instantiated while a scene runs.  
+ <a href="#details">More...</a></p>
+
 <p><code>#include &lt;<a class="el" href="_scriptable_entity_8h_source.html">ScriptableEntity.h</a>&gt;</code></p>
 <div class="dynheader">
 Inheritance diagram for NoJob::ScriptableEntity:</div>
@@ -120,14 +123,15 @@ Inheritance diagram for NoJob::ScriptableEntity:</div>
  <div class="center">
   <img src="class_no_job_1_1_scriptable_entity.png" usemap="#NoJob_3A_3AScriptableEntity_map" alt=""/>
   <map id="NoJob_3A_3AScriptableEntity_map" name="NoJob_3A_3AScriptableEntity_map">
-<area href="class_no_job_1_1_b_t_script_controller.html" alt="NoJob::BTScriptController" shape="rect" coords="91,56,263,80"/>
-<area href="class_no_job_1_1_generic_neural_agent.html" alt="NoJob::GenericNeuralAgent" shape="rect" coords="273,56,445,80"/>
-<area href="class_no_job_1_1_neural_training_agent.html" alt="NoJob::NeuralTrainingAgent" shape="rect" coords="455,56,627,80"/>
-<area href="class_no_job_1_1_oscillator.html" alt="NoJob::Oscillator" shape="rect" coords="637,56,809,80"/>
-<area href="class_no_job_1_1_pong_ball_demo.html" alt="NoJob::PongBallDemo" shape="rect" coords="819,56,991,80"/>
-<area href="class_no_job_1_1_rotator.html" alt="NoJob::Rotator" shape="rect" coords="1001,56,1173,80"/>
-<area href="class_no_job_1_1_b_t_asset_agent.html" alt="NoJob::BTAssetAgent" shape="rect" coords="0,112,172,136"/>
-<area href="class_no_job_1_1_b_t_example_mover.html" alt="NoJob::BTExampleMover" shape="rect" coords="182,112,354,136"/>
+<area href="class_no_job_1_1_b_t_script_controller.html" alt="NoJob::BTScriptController" shape="rect" coords="182,56,354,80"/>
+<area href="class_no_job_1_1_generic_neural_agent.html" alt="NoJob::GenericNeuralAgent" shape="rect" coords="182,112,354,136"/>
+<area href="class_no_job_1_1_neural_training_agent.html" alt="NoJob::NeuralTrainingAgent" shape="rect" coords="182,168,354,192"/>
+<area href="class_no_job_1_1_oscillator.html" alt="NoJob::Oscillator" shape="rect" coords="182,224,354,248"/>
+<area href="class_no_job_1_1_pong_ball_demo.html" alt="NoJob::PongBallDemo" shape="rect" coords="182,280,354,304"/>
+<area href="class_no_job_1_1_r_l_curriculum_race.html" title="Compare two frozen policies on matching courses during Play." alt="NoJob::RLCurriculumRace" shape="rect" coords="182,336,354,360"/>
+<area href="class_no_job_1_1_r_l_team_race.html" alt="NoJob::RLTeamRace" shape="rect" coords="182,392,354,416"/>
+<area href="class_no_job_1_1_r_l_tracking_agent.html" title="Drives a cube along X/Z with a shared axis policy using the same observations and actions as Tracking..." alt="NoJob::RLTrackingAgent" shape="rect" coords="182,448,354,472"/>
+<area href="class_no_job_1_1_rotator.html" alt="NoJob::Rotator" shape="rect" coords="182,504,354,528"/>
   </map>
 </div></div>
 <table class="memberdecls">
@@ -139,8 +143,13 @@ Classes</h2></td></tr>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a14976c48834ac8eda22ca7984e3bea51" id="r_a14976c48834ac8eda22ca7984e3bea51"><td class="memItemLeft">virtual&#160;</td><td class="memItemRight"><a class="el" href="#a14976c48834ac8eda22ca7984e3bea51">~ScriptableEntity</a> ()=default</td></tr>
 <tr class="memitem:a8c2f9e5694315e6a74bc509d70ed02ce" id="r_a8c2f9e5694315e6a74bc509d70ed02ce"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#a8c2f9e5694315e6a74bc509d70ed02ce">OnCreate</a> ()</td></tr>
+<tr class="memdesc:a8c2f9e5694315e6a74bc509d70ed02ce"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called when the runtime script instance is created.  <br /></td></tr>
 <tr class="memitem:ad9ae12131fcbb2a34c9f6573b584d7d0" id="r_ad9ae12131fcbb2a34c9f6573b584d7d0"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#ad9ae12131fcbb2a34c9f6573b584d7d0">OnUpdate</a> (float deltaTime)</td></tr>
+<tr class="memdesc:ad9ae12131fcbb2a34c9f6573b584d7d0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called during scene updates.  <br /></td></tr>
 <tr class="memitem:ac2c1f144e545790ba9d2a77eb371560a" id="r_ac2c1f144e545790ba9d2a77eb371560a"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#ac2c1f144e545790ba9d2a77eb371560a">OnDestroy</a> ()</td></tr>
+<tr class="memdesc:ac2c1f144e545790ba9d2a77eb371560a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called before the runtime script instance is destroyed.  <br /></td></tr>
+<tr class="memitem:af451ae529f38a2efc467da8319c93970" id="r_af451ae529f38a2efc467da8319c93970"><td class="memItemLeft">virtual bool&#160;</td><td class="memItemRight"><a class="el" href="#af451ae529f38a2efc467da8319c93970">GetNeuralDebugSnapshot</a> (<a class="el" href="struct_no_job_1_1_neural_agent_1_1_snapshot.html">NeuralAgent::Snapshot</a> &amp;out) const</td></tr>
+<tr class="memdesc:af451ae529f38a2efc467da8319c93970"><td class="mdescLeft">&#160;</td><td class="mdescRight">Provides live neural diagnostics across project DLL boundaries.  <br /></td></tr>
 <tr class="memitem:a3676851677130d29a098011a33b7d2e1" id="r_a3676851677130d29a098011a33b7d2e1"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#a3676851677130d29a098011a33b7d2e1">RegisterBehaviorTreeBindings</a> (<a class="el" href="class_no_job_1_1_b_t_native_registry.html">BTNativeRegistry</a> &amp;) const</td></tr>
 <tr class="memitem:a85d6edfce152c99c520d8545f5c869e8" id="r_a85d6edfce152c99c520d8545f5c869e8"><td class="memItemLeft">const std::string &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a85d6edfce152c99c520d8545f5c869e8">GetAIDebugState</a> () const</td></tr>
 <tr class="memitem:a1998fdf56a2c1c8b5db924114736b330" id="r_a1998fdf56a2c1c8b5db924114736b330"><td class="memItemLeft">const std::string &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a1998fdf56a2c1c8b5db924114736b330">GetAIDebugPreviousState</a> () const</td></tr>
@@ -168,8 +177,10 @@ Friends</h2></td></tr>
 <tr class="memitem:a032858ae1fe02d2d1170981c2af2d67c" id="r_a032858ae1fe02d2d1170981c2af2d67c"><td class="memItemLeft">class&#160;</td><td class="memItemRight"><a class="el" href="#a032858ae1fe02d2d1170981c2af2d67c">Scene</a></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock">
-<p class="definition">Definition at line <a class="el" href="_scriptable_entity_8h_source.html#l00012">12</a> of file <a class="el" href="_scriptable_entity_8h_source.html">ScriptableEntity.h</a>.</p>
+<div class="textblock"><p>Base class for native gameplay scripts instantiated while a scene runs. </p>
+<p>Override lifecycle callbacks to implement gameplay logic. <a class="el" href="class_no_job_1_1_project.html">Project</a> scripts may expose neural snapshots to the editor through <a class="el" href="#af451ae529f38a2efc467da8319c93970" title="Provides live neural diagnostics across project DLL boundaries.">GetNeuralDebugSnapshot()</a>. </p>
+
+<p class="definition">Definition at line <a class="el" href="_scriptable_entity_8h_source.html#l00023">23</a> of file <a class="el" href="_scriptable_entity_8h_source.html">ScriptableEntity.h</a>.</p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a14976c48834ac8eda22ca7984e3bea51" name="a14976c48834ac8eda22ca7984e3bea51"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a14976c48834ac8eda22ca7984e3bea51">&#9670;&#160;</a></span>~ScriptableEntity()</h2>
@@ -220,7 +231,7 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_scriptable_entity_8h_source.html#l00032">32</a> of file <a class="el" href="_scriptable_entity_8h_source.html">ScriptableEntity.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_scriptable_entity_8h_source.html#l00053">53</a> of file <a class="el" href="_scriptable_entity_8h_source.html">ScriptableEntity.h</a>.</p>
 
 </div>
 </div>
@@ -247,7 +258,7 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_scriptable_entity_8h_source.html#l00034">34</a> of file <a class="el" href="_scriptable_entity_8h_source.html">ScriptableEntity.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_scriptable_entity_8h_source.html#l00055">55</a> of file <a class="el" href="_scriptable_entity_8h_source.html">ScriptableEntity.h</a>.</p>
 
 </div>
 </div>
@@ -274,7 +285,7 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_scriptable_entity_8h_source.html#l00031">31</a> of file <a class="el" href="_scriptable_entity_8h_source.html">ScriptableEntity.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_scriptable_entity_8h_source.html#l00052">52</a> of file <a class="el" href="_scriptable_entity_8h_source.html">ScriptableEntity.h</a>.</p>
 
 </div>
 </div>
@@ -301,7 +312,7 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_scriptable_entity_8h_source.html#l00033">33</a> of file <a class="el" href="_scriptable_entity_8h_source.html">ScriptableEntity.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_scriptable_entity_8h_source.html#l00054">54</a> of file <a class="el" href="_scriptable_entity_8h_source.html">ScriptableEntity.h</a>.</p>
 
 </div>
 </div>
@@ -328,7 +339,7 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_scriptable_entity_8h_source.html#l00035">35</a> of file <a class="el" href="_scriptable_entity_8h_source.html">ScriptableEntity.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_scriptable_entity_8h_source.html#l00056">56</a> of file <a class="el" href="_scriptable_entity_8h_source.html">ScriptableEntity.h</a>.</p>
 
 </div>
 </div>
@@ -359,9 +370,9 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_scriptable_entity_8h_source.html#l00082">82</a> of file <a class="el" href="_scriptable_entity_8h_source.html">ScriptableEntity.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_scriptable_entity_8h_source.html#l00103">103</a> of file <a class="el" href="_scriptable_entity_8h_source.html">ScriptableEntity.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_native_scripts_8h_source.html#l00045">NoJob::NeuralTrainingAgent::OnCreate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_native_scripts_8h_source.html#l00050">NoJob::NeuralTrainingAgent::OnCreate()</a>.</p>
 
 </div>
 </div>
@@ -390,9 +401,9 @@ template&lt;typename T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_scriptable_entity_8h_source.html#l00038">38</a> of file <a class="el" href="_scriptable_entity_8h_source.html">ScriptableEntity.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_scriptable_entity_8h_source.html#l00059">59</a> of file <a class="el" href="_scriptable_entity_8h_source.html">ScriptableEntity.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_b_t_gameplay_8h_source.html#l00156">NoJob::BTAssetAgent::CreateTree()</a>, <a class="el" href="_native_scripts_8h_source.html#l00028">NoJob::Oscillator::OnCreate()</a>, <a class="el" href="_native_scripts_8h_source.html#l00164">NoJob::GenericNeuralAgent::OnUpdate()</a>, <a class="el" href="_native_scripts_8h_source.html#l00076">NoJob::NeuralTrainingAgent::OnUpdate()</a>, <a class="el" href="_native_scripts_8h_source.html#l00029">NoJob::Oscillator::OnUpdate()</a>, <a class="el" href="_native_scripts_8h_source.html#l00242">NoJob::PongBallDemo::OnUpdate()</a>, and <a class="el" href="_native_scripts_8h_source.html#l00018">NoJob::Rotator::OnUpdate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_b_t_gameplay_8h_source.html#l00161">NoJob::BTAssetAgent::CreateTree()</a>, <a class="el" href="_native_scripts_8h_source.html#l00033">NoJob::Oscillator::OnCreate()</a>, <a class="el" href="_native_scripts_8h_source.html#l00169">NoJob::GenericNeuralAgent::OnUpdate()</a>, <a class="el" href="_native_scripts_8h_source.html#l00081">NoJob::NeuralTrainingAgent::OnUpdate()</a>, <a class="el" href="_native_scripts_8h_source.html#l00034">NoJob::Oscillator::OnUpdate()</a>, <a class="el" href="_native_scripts_8h_source.html#l00247">NoJob::PongBallDemo::OnUpdate()</a>, and <a class="el" href="_native_scripts_8h_source.html#l00023">NoJob::Rotator::OnUpdate()</a>.</p>
 
 </div>
 </div>
@@ -419,9 +430,9 @@ template&lt;typename T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_scriptable_entity_8h_source.html#l00043">43</a> of file <a class="el" href="_scriptable_entity_8h_source.html">ScriptableEntity.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_scriptable_entity_8h_source.html#l00064">64</a> of file <a class="el" href="_scriptable_entity_8h_source.html">ScriptableEntity.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_b_t_gameplay_8h_source.html#l00156">NoJob::BTAssetAgent::CreateTree()</a>, <a class="el" href="_native_scripts_8h_source.html#l00163">NoJob::GenericNeuralAgent::OnDestroy()</a>, <a class="el" href="_native_scripts_8h_source.html#l00075">NoJob::NeuralTrainingAgent::OnDestroy()</a>, <a class="el" href="_b_t_gameplay_8h_source.html#l00266">NoJob::BTAssetAgent::OnTreeStarted()</a>, <a class="el" href="_b_t_gameplay_8h_source.html#l00272">NoJob::BTAssetAgent::OnTreeStopped()</a>, <a class="el" href="_native_scripts_8h_source.html#l00164">NoJob::GenericNeuralAgent::OnUpdate()</a>, and <a class="el" href="_native_scripts_8h_source.html#l00076">NoJob::NeuralTrainingAgent::OnUpdate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_b_t_gameplay_8h_source.html#l00161">NoJob::BTAssetAgent::CreateTree()</a>, <a class="el" href="_native_scripts_8h_source.html#l00168">NoJob::GenericNeuralAgent::OnDestroy()</a>, <a class="el" href="_native_scripts_8h_source.html#l00080">NoJob::NeuralTrainingAgent::OnDestroy()</a>, <a class="el" href="_b_t_gameplay_8h_source.html#l00271">NoJob::BTAssetAgent::OnTreeStarted()</a>, <a class="el" href="_b_t_gameplay_8h_source.html#l00277">NoJob::BTAssetAgent::OnTreeStopped()</a>, <a class="el" href="_native_scripts_8h_source.html#l00169">NoJob::GenericNeuralAgent::OnUpdate()</a>, and <a class="el" href="_native_scripts_8h_source.html#l00081">NoJob::NeuralTrainingAgent::OnUpdate()</a>.</p>
 
 </div>
 </div>
@@ -452,9 +463,9 @@ template&lt;typename T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_scriptable_entity_8h_source.html#l00072">72</a> of file <a class="el" href="_scriptable_entity_8h_source.html">ScriptableEntity.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_scriptable_entity_8h_source.html#l00093">93</a> of file <a class="el" href="_scriptable_entity_8h_source.html">ScriptableEntity.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_native_scripts_8h_source.html#l00045">NoJob::NeuralTrainingAgent::OnCreate()</a>, <a class="el" href="_native_scripts_8h_source.html#l00164">NoJob::GenericNeuralAgent::OnUpdate()</a>, <a class="el" href="_native_scripts_8h_source.html#l00029">NoJob::Oscillator::OnUpdate()</a>, <a class="el" href="_native_scripts_8h_source.html#l00242">NoJob::PongBallDemo::OnUpdate()</a>, and <a class="el" href="_native_scripts_8h_source.html#l00018">NoJob::Rotator::OnUpdate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_native_scripts_8h_source.html#l00050">NoJob::NeuralTrainingAgent::OnCreate()</a>, <a class="el" href="_native_scripts_8h_source.html#l00169">NoJob::GenericNeuralAgent::OnUpdate()</a>, <a class="el" href="_native_scripts_8h_source.html#l00034">NoJob::Oscillator::OnUpdate()</a>, <a class="el" href="_native_scripts_8h_source.html#l00247">NoJob::PongBallDemo::OnUpdate()</a>, and <a class="el" href="_native_scripts_8h_source.html#l00023">NoJob::Rotator::OnUpdate()</a>.</p>
 
 </div>
 </div>
@@ -485,9 +496,47 @@ template&lt;typename T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_scriptable_entity_8h_source.html#l00077">77</a> of file <a class="el" href="_scriptable_entity_8h_source.html">ScriptableEntity.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_scriptable_entity_8h_source.html#l00098">98</a> of file <a class="el" href="_scriptable_entity_8h_source.html">ScriptableEntity.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_native_scripts_8h_source.html#l00145">NoJob::GenericNeuralAgent::OnCreate()</a>, <a class="el" href="_native_scripts_8h_source.html#l00045">NoJob::NeuralTrainingAgent::OnCreate()</a>, and <a class="el" href="_native_scripts_8h_source.html#l00164">NoJob::GenericNeuralAgent::OnUpdate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_native_scripts_8h_source.html#l00150">NoJob::GenericNeuralAgent::OnCreate()</a>, <a class="el" href="_native_scripts_8h_source.html#l00050">NoJob::NeuralTrainingAgent::OnCreate()</a>, and <a class="el" href="_native_scripts_8h_source.html#l00169">NoJob::GenericNeuralAgent::OnUpdate()</a>.</p>
+
+</div>
+</div>
+<a id="af451ae529f38a2efc467da8319c93970" name="af451ae529f38a2efc467da8319c93970"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af451ae529f38a2efc467da8319c93970">&#9670;&#160;</a></span>GetNeuralDebugSnapshot()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool NoJob::ScriptableEntity::GetNeuralDebugSnapshot </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_no_job_1_1_neural_agent_1_1_snapshot.html">NeuralAgent::Snapshot</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>out</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Provides live neural diagnostics across project DLL boundaries. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">out</td><td>Receives a copy of the current agent snapshot. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>True when the script exposes neural diagnostics. </dd></dl>
+
+<p>Reimplemented in <a class="el" href="class_no_job_1_1_r_l_curriculum_race.html#a58d4220b6ef4a00a17aa60083cc0a9ac">NoJob::RLCurriculumRace</a>, <a class="el" href="class_no_job_1_1_r_l_team_race.html#aa068480df8e7f296a52c10b96a3dcd04">NoJob::RLTeamRace</a>, and <a class="el" href="class_no_job_1_1_r_l_tracking_agent.html#a1229cc4942a34f95fe68e6646b624658">NoJob::RLTrackingAgent</a>.</p>
+
+<p class="definition">Definition at line <a class="el" href="_scriptable_entity_8h_source.html#l00039">39</a> of file <a class="el" href="_scriptable_entity_8h_source.html">ScriptableEntity.h</a>.</p>
 
 </div>
 </div>
@@ -518,9 +567,9 @@ template&lt;typename T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_scriptable_entity_8h_source.html#l00087">87</a> of file <a class="el" href="_scriptable_entity_8h_source.html">ScriptableEntity.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_scriptable_entity_8h_source.html#l00108">108</a> of file <a class="el" href="_scriptable_entity_8h_source.html">ScriptableEntity.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_native_scripts_8h_source.html#l00029">NoJob::Oscillator::OnUpdate()</a>, and <a class="el" href="_native_scripts_8h_source.html#l00018">NoJob::Rotator::OnUpdate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_native_scripts_8h_source.html#l00034">NoJob::Oscillator::OnUpdate()</a>, and <a class="el" href="_native_scripts_8h_source.html#l00023">NoJob::Rotator::OnUpdate()</a>.</p>
 
 </div>
 </div>
@@ -549,9 +598,9 @@ template&lt;typename T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_scriptable_entity_8h_source.html#l00041">41</a> of file <a class="el" href="_scriptable_entity_8h_source.html">ScriptableEntity.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_scriptable_entity_8h_source.html#l00062">62</a> of file <a class="el" href="_scriptable_entity_8h_source.html">ScriptableEntity.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_b_t_gameplay_8h_source.html#l00156">NoJob::BTAssetAgent::CreateTree()</a>, <a class="el" href="_native_scripts_8h_source.html#l00164">NoJob::GenericNeuralAgent::OnUpdate()</a>, and <a class="el" href="_native_scripts_8h_source.html#l00076">NoJob::NeuralTrainingAgent::OnUpdate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_b_t_gameplay_8h_source.html#l00161">NoJob::BTAssetAgent::CreateTree()</a>, <a class="el" href="_native_scripts_8h_source.html#l00169">NoJob::GenericNeuralAgent::OnUpdate()</a>, and <a class="el" href="_native_scripts_8h_source.html#l00081">NoJob::NeuralTrainingAgent::OnUpdate()</a>.</p>
 
 </div>
 </div>
@@ -578,9 +627,11 @@ template&lt;typename T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>Reimplemented in <a class="el" href="class_no_job_1_1_b_t_script_controller.html#a56edaf1597e9c799d50e8179c2e66cd1">NoJob::BTScriptController</a>, <a class="el" href="class_no_job_1_1_generic_neural_agent.html#a3d2017f81fdacb6b166bcf65f6c67692">NoJob::GenericNeuralAgent</a>, <a class="el" href="class_no_job_1_1_neural_training_agent.html#a30ca64109133099fc53e52aeea9f1ce0">NoJob::NeuralTrainingAgent</a>, and <a class="el" href="class_no_job_1_1_oscillator.html#a5da535e2ea44e1d82354a2da258295b1">NoJob::Oscillator</a>.</p>
+<p>Called when the runtime script instance is created. </p>
 
-<p class="definition">Definition at line <a class="el" href="_scriptable_entity_8h_source.html#l00016">16</a> of file <a class="el" href="_scriptable_entity_8h_source.html">ScriptableEntity.h</a>.</p>
+<p>Reimplemented in <a class="el" href="class_no_job_1_1_b_t_script_controller.html#a56edaf1597e9c799d50e8179c2e66cd1">NoJob::BTScriptController</a>, <a class="el" href="class_no_job_1_1_generic_neural_agent.html#a3d2017f81fdacb6b166bcf65f6c67692">NoJob::GenericNeuralAgent</a>, <a class="el" href="class_no_job_1_1_neural_training_agent.html#a30ca64109133099fc53e52aeea9f1ce0">NoJob::NeuralTrainingAgent</a>, <a class="el" href="class_no_job_1_1_oscillator.html#a5da535e2ea44e1d82354a2da258295b1">NoJob::Oscillator</a>, <a class="el" href="class_no_job_1_1_r_l_curriculum_race.html#a4c90d57b2fb0748ffbca7a309cba933c">NoJob::RLCurriculumRace</a>, <a class="el" href="class_no_job_1_1_r_l_team_race.html#a7d8d80ae0c8cb096da1b93bbf8b59baa">NoJob::RLTeamRace</a>, and <a class="el" href="class_no_job_1_1_r_l_tracking_agent.html#a7d3c0c0cdb430770a9635139fa354236">NoJob::RLTrackingAgent</a>.</p>
+
+<p class="definition">Definition at line <a class="el" href="_scriptable_entity_8h_source.html#l00028">28</a> of file <a class="el" href="_scriptable_entity_8h_source.html">ScriptableEntity.h</a>.</p>
 
 </div>
 </div>
@@ -607,9 +658,11 @@ template&lt;typename T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>Reimplemented in <a class="el" href="class_no_job_1_1_b_t_script_controller.html#a70e0f8b5ed7d71faa4ccbace357c79be">NoJob::BTScriptController</a>, <a class="el" href="class_no_job_1_1_generic_neural_agent.html#ad7f84181d9bf10e080558193fff0c175">NoJob::GenericNeuralAgent</a>, and <a class="el" href="class_no_job_1_1_neural_training_agent.html#a3b7c57bfbb90bd32620d63d49611efbf">NoJob::NeuralTrainingAgent</a>.</p>
+<p>Called before the runtime script instance is destroyed. </p>
 
-<p class="definition">Definition at line <a class="el" href="_scriptable_entity_8h_source.html#l00018">18</a> of file <a class="el" href="_scriptable_entity_8h_source.html">ScriptableEntity.h</a>.</p>
+<p>Reimplemented in <a class="el" href="class_no_job_1_1_b_t_script_controller.html#a70e0f8b5ed7d71faa4ccbace357c79be">NoJob::BTScriptController</a>, <a class="el" href="class_no_job_1_1_generic_neural_agent.html#ad7f84181d9bf10e080558193fff0c175">NoJob::GenericNeuralAgent</a>, <a class="el" href="class_no_job_1_1_neural_training_agent.html#a3b7c57bfbb90bd32620d63d49611efbf">NoJob::NeuralTrainingAgent</a>, and <a class="el" href="class_no_job_1_1_r_l_tracking_agent.html#a639b58ba882dc7cc947e63d6d563be5c">NoJob::RLTrackingAgent</a>.</p>
+
+<p class="definition">Definition at line <a class="el" href="_scriptable_entity_8h_source.html#l00033">33</a> of file <a class="el" href="_scriptable_entity_8h_source.html">ScriptableEntity.h</a>.</p>
 
 </div>
 </div>
@@ -636,9 +689,17 @@ template&lt;typename T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>Reimplemented in <a class="el" href="class_no_job_1_1_b_t_script_controller.html#a0de30579a32448cd5cee223757e00c32">NoJob::BTScriptController</a>, <a class="el" href="class_no_job_1_1_generic_neural_agent.html#ad6e6372ca1bc4134a786b74784c9d665">NoJob::GenericNeuralAgent</a>, <a class="el" href="class_no_job_1_1_neural_training_agent.html#a974d2addf039d60cb0e4ce7f2590bced">NoJob::NeuralTrainingAgent</a>, <a class="el" href="class_no_job_1_1_oscillator.html#a1a45d6e3eeba371221ae1572ffcc01be">NoJob::Oscillator</a>, <a class="el" href="class_no_job_1_1_pong_ball_demo.html#a9707f851ae816b96b91772fd90cbb6df">NoJob::PongBallDemo</a>, and <a class="el" href="class_no_job_1_1_rotator.html#ab0dc1f5ad102c6ec92947a9b80e0f8a0">NoJob::Rotator</a>.</p>
+<p>Called during scene updates. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">deltaTime</td><td>Frame time in seconds. </td></tr>
+  </table>
+  </dd>
+</dl>
 
-<p class="definition">Definition at line <a class="el" href="_scriptable_entity_8h_source.html#l00017">17</a> of file <a class="el" href="_scriptable_entity_8h_source.html">ScriptableEntity.h</a>.</p>
+<p>Reimplemented in <a class="el" href="class_no_job_1_1_b_t_script_controller.html#a0de30579a32448cd5cee223757e00c32">NoJob::BTScriptController</a>, <a class="el" href="class_no_job_1_1_generic_neural_agent.html#ad6e6372ca1bc4134a786b74784c9d665">NoJob::GenericNeuralAgent</a>, <a class="el" href="class_no_job_1_1_neural_training_agent.html#a974d2addf039d60cb0e4ce7f2590bced">NoJob::NeuralTrainingAgent</a>, <a class="el" href="class_no_job_1_1_oscillator.html#a1a45d6e3eeba371221ae1572ffcc01be">NoJob::Oscillator</a>, <a class="el" href="class_no_job_1_1_pong_ball_demo.html#a9707f851ae816b96b91772fd90cbb6df">NoJob::PongBallDemo</a>, <a class="el" href="class_no_job_1_1_r_l_curriculum_race.html#a4d10b6b52e92e840a57b9f974f8d1630">NoJob::RLCurriculumRace</a>, <a class="el" href="class_no_job_1_1_r_l_team_race.html#a8be978207114c2f8e3d25d9ee9073edb">NoJob::RLTeamRace</a>, <a class="el" href="class_no_job_1_1_r_l_tracking_agent.html#a4601c46b012ca63748fc5ca7d87fe9e5">NoJob::RLTrackingAgent</a>, and <a class="el" href="class_no_job_1_1_rotator.html#ab0dc1f5ad102c6ec92947a9b80e0f8a0">NoJob::Rotator</a>.</p>
+
+<p class="definition">Definition at line <a class="el" href="_scriptable_entity_8h_source.html#l00031">31</a> of file <a class="el" href="_scriptable_entity_8h_source.html">ScriptableEntity.h</a>.</p>
 
 </div>
 </div>
@@ -665,7 +726,7 @@ template&lt;typename T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_scriptable_entity_8h_source.html#l00022">22</a> of file <a class="el" href="_scriptable_entity_8h_source.html">ScriptableEntity.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_scriptable_entity_8h_source.html#l00043">43</a> of file <a class="el" href="_scriptable_entity_8h_source.html">ScriptableEntity.h</a>.</p>
 
 </div>
 </div>
@@ -692,9 +753,9 @@ template&lt;typename T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_scriptable_entity_8h_source.html#l00067">67</a> of file <a class="el" href="_scriptable_entity_8h_source.html">ScriptableEntity.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_scriptable_entity_8h_source.html#l00088">88</a> of file <a class="el" href="_scriptable_entity_8h_source.html">ScriptableEntity.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_native_scripts_8h_source.html#l00045">NoJob::NeuralTrainingAgent::OnCreate()</a>, and <a class="el" href="_native_scripts_8h_source.html#l00076">NoJob::NeuralTrainingAgent::OnUpdate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_native_scripts_8h_source.html#l00050">NoJob::NeuralTrainingAgent::OnCreate()</a>, and <a class="el" href="_native_scripts_8h_source.html#l00081">NoJob::NeuralTrainingAgent::OnUpdate()</a>.</p>
 
 </div>
 </div>
@@ -721,9 +782,9 @@ template&lt;typename T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_scriptable_entity_8h_source.html#l00054">54</a> of file <a class="el" href="_scriptable_entity_8h_source.html">ScriptableEntity.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_scriptable_entity_8h_source.html#l00075">75</a> of file <a class="el" href="_scriptable_entity_8h_source.html">ScriptableEntity.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_native_scripts_8h_source.html#l00145">NoJob::GenericNeuralAgent::OnCreate()</a>, <a class="el" href="_native_scripts_8h_source.html#l00045">NoJob::NeuralTrainingAgent::OnCreate()</a>, <a class="el" href="_native_scripts_8h_source.html#l00164">NoJob::GenericNeuralAgent::OnUpdate()</a>, and <a class="el" href="_native_scripts_8h_source.html#l00076">NoJob::NeuralTrainingAgent::OnUpdate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_native_scripts_8h_source.html#l00150">NoJob::GenericNeuralAgent::OnCreate()</a>, <a class="el" href="_native_scripts_8h_source.html#l00050">NoJob::NeuralTrainingAgent::OnCreate()</a>, <a class="el" href="_r_l_curriculum_race_8cpp_source.html#l00069">NoJob::RLCurriculumRace::OnCreate()</a>, <a class="el" href="_r_l_team_race_8cpp_source.html#l00049">NoJob::RLTeamRace::OnCreate()</a>, <a class="el" href="_native_scripts_8h_source.html#l00169">NoJob::GenericNeuralAgent::OnUpdate()</a>, and <a class="el" href="_native_scripts_8h_source.html#l00081">NoJob::NeuralTrainingAgent::OnUpdate()</a>.</p>
 
 </div>
 </div>
@@ -750,9 +811,9 @@ template&lt;typename T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_scriptable_entity_8h_source.html#l00046">46</a> of file <a class="el" href="_scriptable_entity_8h_source.html">ScriptableEntity.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_scriptable_entity_8h_source.html#l00067">67</a> of file <a class="el" href="_scriptable_entity_8h_source.html">ScriptableEntity.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_native_scripts_8h_source.html#l00164">NoJob::GenericNeuralAgent::OnUpdate()</a>, and <a class="el" href="_native_scripts_8h_source.html#l00076">NoJob::NeuralTrainingAgent::OnUpdate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_native_scripts_8h_source.html#l00169">NoJob::GenericNeuralAgent::OnUpdate()</a>, <a class="el" href="_native_scripts_8h_source.html#l00081">NoJob::NeuralTrainingAgent::OnUpdate()</a>, <a class="el" href="_r_l_curriculum_race_8cpp_source.html#l00082">NoJob::RLCurriculumRace::OnUpdate()</a>, and <a class="el" href="_r_l_team_race_8cpp_source.html#l00067">NoJob::RLTeamRace::OnUpdate()</a>.</p>
 
 </div>
 </div>
@@ -777,11 +838,11 @@ template&lt;typename T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_scriptable_entity_8h_source.html#l00101">101</a> of file <a class="el" href="_scriptable_entity_8h_source.html">ScriptableEntity.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_scriptable_entity_8h_source.html#l00122">122</a> of file <a class="el" href="_scriptable_entity_8h_source.html">ScriptableEntity.h</a>.</p>
 
-<p class="reference">References <a class="el" href="_scriptable_entity_8h_source.html#l00101">Scene</a>.</p>
+<p class="reference">References <a class="el" href="_scriptable_entity_8h_source.html#l00122">Scene</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_native_scripts_8h_source.html#l00076">NoJob::NeuralTrainingAgent::OnUpdate()</a>, and <a class="el" href="_scriptable_entity_8h_source.html#l00101">Scene</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_native_scripts_8h_source.html#l00081">NoJob::NeuralTrainingAgent::OnUpdate()</a>, and <a class="el" href="_scriptable_entity_8h_source.html#l00122">Scene</a>.</p>
 
 </div>
 </div>

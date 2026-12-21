@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">NoJobEngine<span id="projectnumber">&#160;2.0.7</span>
+   <div id="projectname">NoJobEngine<span id="projectnumber">&#160;2.4</span>
    </div>
   </td>
  </tr>
@@ -113,6 +113,9 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('class_no_job_1
 </div><!--header-->
 <div class="contents">
 
+<p>Base class for behavior tree nodes with stable node identifiers.  
+ <a href="#details">More...</a></p>
+
 <p><code>#include &lt;<a class="el" href="_b_t_node_8h_source.html">BTNode.h</a>&gt;</code></p>
 <div class="dynheader">
 Inheritance diagram for NoJob::BTNode:</div>
@@ -140,12 +143,14 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a5dae2e00dc77174aed8c74c1f03e9fbb" id="r_a5dae2e00dc77174aed8c74c1f03e9fbb"><td class="memItemLeft"><a class="el" href="namespace_no_job.html#a7db160c6475e6a77292c5e268c5c7b1f">BTNodeID</a>&#160;</td><td class="memItemRight"><a class="el" href="#a5dae2e00dc77174aed8c74c1f03e9fbb">GetID</a> () const</td></tr>
 <tr class="memitem:a665fa0b801710f44d159de6a08af4d4b" id="r_a665fa0b801710f44d159de6a08af4d4b"><td class="memItemLeft">virtual std::string&#160;</td><td class="memItemRight"><a class="el" href="#a665fa0b801710f44d159de6a08af4d4b">DebugLabel</a> () const</td></tr>
 <tr class="memitem:a43ee111960726c43d4b4a815fbae4986" id="r_a43ee111960726c43d4b4a815fbae4986"><td class="memItemLeft">virtual <a class="el" href="namespace_no_job.html#abccb5e59de4dfc058b2f1ac343a5cecc">BTStatus</a>&#160;</td><td class="memItemRight"><a class="el" href="#a43ee111960726c43d4b4a815fbae4986">Tick</a> (<a class="el" href="class_no_job_1_1_b_t_context.html">BTContext</a> &amp;context, float deltaTime) const =0</td></tr>
+<tr class="memdesc:a43ee111960726c43d4b4a815fbae4986"><td class="mdescLeft">&#160;</td><td class="mdescRight">Evaluates this node for one update.  <br /></td></tr>
 <tr class="memitem:a12717c6256f3eb20002a7f1b22ac4206" id="r_a12717c6256f3eb20002a7f1b22ac4206"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#a12717c6256f3eb20002a7f1b22ac4206">Reset</a> (<a class="el" href="class_no_job_1_1_b_t_context.html">BTContext</a> &amp;context) const</td></tr>
 <tr class="memitem:ad3600a54b7a8cb1bf9e46637d2621149" id="r_ad3600a54b7a8cb1bf9e46637d2621149"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#ad3600a54b7a8cb1bf9e46637d2621149">CollectChildren</a> (std::vector&lt; const <a class="el" href="#a38d11ad9f736a2b3a4d5500cb2d4efc3">BTNode</a> * &gt; &amp;) const</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock">
-<p class="definition">Definition at line <a class="el" href="_b_t_node_8h_source.html#l00008">8</a> of file <a class="el" href="_b_t_node_8h_source.html">BTNode.h</a>.</p>
+<div class="textblock"><p>Base class for behavior tree nodes with stable node identifiers. </p>
+
+<p class="definition">Definition at line <a class="el" href="_b_t_node_8h_source.html#l00015">15</a> of file <a class="el" href="_b_t_node_8h_source.html">BTNode.h</a>.</p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a38d11ad9f736a2b3a4d5500cb2d4efc3" name="a38d11ad9f736a2b3a4d5500cb2d4efc3"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a38d11ad9f736a2b3a4d5500cb2d4efc3">&#9670;&#160;</a></span>BTNode() <span class="overload">[1/2]</span></h2>
@@ -170,9 +175,9 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_b_t_node_8h_source.html#l00010">10</a> of file <a class="el" href="_b_t_node_8h_source.html">BTNode.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_b_t_node_8h_source.html#l00017">17</a> of file <a class="el" href="_b_t_node_8h_source.html">BTNode.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_b_t_action_node_8h_source.html#l00012">NoJob::BTActionNode::BTActionNode()</a>, <a class="el" href="_b_t_condition_node_8h_source.html#l00011">NoJob::BTConditionNode::BTConditionNode()</a>, <a class="el" href="_b_t_decorator_8h_source.html#l00012">NoJob::BTDecorator::BTDecorator()</a>, <a class="el" href="#ab0b2b12a905a682b72fe2b0d3f184373">BTNode()</a>, <a class="el" href="_b_t_parallel_8h_source.html#l00009">NoJob::BTParallel::BTParallel()</a>, <a class="el" href="_b_t_selector_8h_source.html#l00010">NoJob::BTSelector::BTSelector()</a>, <a class="el" href="_b_t_sequence_8h_source.html#l00010">NoJob::BTSequence::BTSequence()</a>, <a class="el" href="_b_t_service_8h_source.html#l00010">NoJob::BTService::BTService()</a>, <a class="el" href="_b_t_test_node_8h_source.html#l00007">NoJob::BTTestNode::BTTestNode()</a>, and <a class="el" href="#aae231f1b873ad8a29ef9f9c05a312810">operator=()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_b_t_action_node_8h_source.html#l00017">NoJob::BTActionNode::BTActionNode()</a>, <a class="el" href="_b_t_condition_node_8h_source.html#l00016">NoJob::BTConditionNode::BTConditionNode()</a>, <a class="el" href="_b_t_decorator_8h_source.html#l00017">NoJob::BTDecorator::BTDecorator()</a>, <a class="el" href="#ab0b2b12a905a682b72fe2b0d3f184373">BTNode()</a>, <a class="el" href="_b_t_parallel_8h_source.html#l00014">NoJob::BTParallel::BTParallel()</a>, <a class="el" href="_b_t_selector_8h_source.html#l00015">NoJob::BTSelector::BTSelector()</a>, <a class="el" href="_b_t_sequence_8h_source.html#l00015">NoJob::BTSequence::BTSequence()</a>, <a class="el" href="_b_t_service_8h_source.html#l00015">NoJob::BTService::BTService()</a>, <a class="el" href="_b_t_test_node_8h_source.html#l00012">NoJob::BTTestNode::BTTestNode()</a>, and <a class="el" href="#aae231f1b873ad8a29ef9f9c05a312810">operator=()</a>.</p>
 
 </div>
 </div>
@@ -224,7 +229,7 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">References <a class="el" href="_b_t_node_8h_source.html#l00010">BTNode()</a>.</p>
+<p class="reference">References <a class="el" href="_b_t_node_8h_source.html#l00017">BTNode()</a>.</p>
 
 </div>
 </div>
@@ -254,7 +259,7 @@ Public Member Functions</h2></td></tr>
 
 <p>Reimplemented in <a class="el" href="class_no_job_1_1_b_t_decorator.html#a19877a429ddebf75a60ac2f591335e1d">NoJob::BTDecorator</a>, <a class="el" href="class_no_job_1_1_b_t_parallel.html#a1a4b8609fe2106c8ee93e9e31c3a5b36">NoJob::BTParallel</a>, <a class="el" href="class_no_job_1_1_b_t_selector.html#a3aa484c21b86f4091d365bf591b1d509">NoJob::BTSelector</a>, <a class="el" href="class_no_job_1_1_b_t_sequence.html#afb4f88ba1166bcb3386adae6467ccaa9">NoJob::BTSequence</a>, and <a class="el" href="class_no_job_1_1_b_t_service.html#af15a2b64b8c0fbfa14cd97a1c6340184">NoJob::BTService</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="_b_t_node_8h_source.html#l00018">18</a> of file <a class="el" href="_b_t_node_8h_source.html">BTNode.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_b_t_node_8h_source.html#l00029">29</a> of file <a class="el" href="_b_t_node_8h_source.html">BTNode.h</a>.</p>
 
 </div>
 </div>
@@ -283,7 +288,7 @@ Public Member Functions</h2></td></tr>
 
 <p>Reimplemented in <a class="el" href="class_no_job_1_1_b_t_action_node.html#a9caf86d3b7efdaec71d9d8eb3da797f8">NoJob::BTActionNode</a>, <a class="el" href="class_no_job_1_1_b_t_condition_node.html#a8bff2dadcc40e198c641aaac25f1bab5">NoJob::BTConditionNode</a>, <a class="el" href="class_no_job_1_1_b_t_decorator.html#a497c9ec3c197dd4e869930d61f7c7b70">NoJob::BTDecorator</a>, <a class="el" href="class_no_job_1_1_b_t_parallel.html#a36adb3975345611fcbaa89323d0c43bd">NoJob::BTParallel</a>, <a class="el" href="class_no_job_1_1_b_t_selector.html#a1a6b87e7f24da30f157e3b6a5e6f3e64">NoJob::BTSelector</a>, <a class="el" href="class_no_job_1_1_b_t_sequence.html#ac74bbb58745a8124e90d253674da7537">NoJob::BTSequence</a>, and <a class="el" href="class_no_job_1_1_b_t_service.html#a39ff3b3101d6e6deccc72d7c527dded5">NoJob::BTService</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="_b_t_node_8h_source.html#l00015">15</a> of file <a class="el" href="_b_t_node_8h_source.html">BTNode.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_b_t_node_8h_source.html#l00022">22</a> of file <a class="el" href="_b_t_node_8h_source.html">BTNode.h</a>.</p>
 
 </div>
 </div>
@@ -310,9 +315,9 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_b_t_node_8h_source.html#l00014">14</a> of file <a class="el" href="_b_t_node_8h_source.html">BTNode.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_b_t_node_8h_source.html#l00021">21</a> of file <a class="el" href="_b_t_node_8h_source.html">BTNode.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_b_t_decorator_8h_source.html#l00035">NoJob::BTDecorator::Reset()</a>, <a class="el" href="_b_t_action_node_8h_source.html#l00019">NoJob::BTActionNode::Tick()</a>, <a class="el" href="_b_t_condition_node_8h_source.html#l00018">NoJob::BTConditionNode::Tick()</a>, <a class="el" href="_b_t_decorator_8h_source.html#l00020">NoJob::BTDecorator::Tick()</a>, <a class="el" href="_b_t_parallel_8h_source.html#l00014">NoJob::BTParallel::Tick()</a>, <a class="el" href="_b_t_selector_8h_source.html#l00015">NoJob::BTSelector::Tick()</a>, <a class="el" href="_b_t_sequence_8h_source.html#l00015">NoJob::BTSequence::Tick()</a>, <a class="el" href="_b_t_service_8h_source.html#l00018">NoJob::BTService::Tick()</a>, and <a class="el" href="_b_t_test_node_8h_source.html#l00008">NoJob::BTTestNode::Tick()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_b_t_decorator_8h_source.html#l00040">NoJob::BTDecorator::Reset()</a>, <a class="el" href="_b_t_action_node_8h_source.html#l00024">NoJob::BTActionNode::Tick()</a>, <a class="el" href="_b_t_condition_node_8h_source.html#l00023">NoJob::BTConditionNode::Tick()</a>, <a class="el" href="_b_t_decorator_8h_source.html#l00025">NoJob::BTDecorator::Tick()</a>, <a class="el" href="_b_t_parallel_8h_source.html#l00019">NoJob::BTParallel::Tick()</a>, <a class="el" href="_b_t_selector_8h_source.html#l00020">NoJob::BTSelector::Tick()</a>, <a class="el" href="_b_t_sequence_8h_source.html#l00020">NoJob::BTSequence::Tick()</a>, <a class="el" href="_b_t_service_8h_source.html#l00023">NoJob::BTService::Tick()</a>, and <a class="el" href="_b_t_test_node_8h_source.html#l00013">NoJob::BTTestNode::Tick()</a>.</p>
 
 </div>
 </div>
@@ -339,7 +344,7 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">References <a class="el" href="_b_t_node_8h_source.html#l00010">BTNode()</a>.</p>
+<p class="reference">References <a class="el" href="_b_t_node_8h_source.html#l00017">BTNode()</a>.</p>
 
 </div>
 </div>
@@ -368,11 +373,11 @@ Public Member Functions</h2></td></tr>
 
 <p>Reimplemented in <a class="el" href="class_no_job_1_1_b_t_decorator.html#a06c0ee59a9c82977469865eaa52c99ec">NoJob::BTDecorator</a>, <a class="el" href="class_no_job_1_1_b_t_parallel.html#a9dd9ba89976b37efad41a264296f3914">NoJob::BTParallel</a>, <a class="el" href="class_no_job_1_1_b_t_selector.html#a6b1b1a7511276510df3657fb7965632b">NoJob::BTSelector</a>, <a class="el" href="class_no_job_1_1_b_t_sequence.html#aa5a384ea52d51577709f9469bec165c5">NoJob::BTSequence</a>, and <a class="el" href="class_no_job_1_1_b_t_service.html#a44617a64178a0e64e98137b1c28d2350">NoJob::BTService</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="_b_t_node_8h_source.html#l00017">17</a> of file <a class="el" href="_b_t_node_8h_source.html">BTNode.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_b_t_node_8h_source.html#l00028">28</a> of file <a class="el" href="_b_t_node_8h_source.html">BTNode.h</a>.</p>
 
-<p class="reference">References <a class="el" href="_b_t_context_8h_source.html#l00057">NoJob::BTContext::CancelNode()</a>, and <a class="el" href="_b_t_context_8h_source.html#l00044">NoJob::BTContext::ResetNodeState()</a>.</p>
+<p class="reference">References <a class="el" href="_b_t_context_8h_source.html#l00062">NoJob::BTContext::CancelNode()</a>, and <a class="el" href="_b_t_context_8h_source.html#l00049">NoJob::BTContext::ResetNodeState()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_b_t_decorator_8h_source.html#l00035">NoJob::BTDecorator::Reset()</a>, <a class="el" href="_b_t_parallel_8h_source.html#l00021">NoJob::BTParallel::Reset()</a>, <a class="el" href="_b_t_selector_8h_source.html#l00056">NoJob::BTSelector::Reset()</a>, <a class="el" href="_b_t_sequence_8h_source.html#l00031">NoJob::BTSequence::Reset()</a>, and <a class="el" href="_b_t_service_8h_source.html#l00032">NoJob::BTService::Reset()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_b_t_decorator_8h_source.html#l00040">NoJob::BTDecorator::Reset()</a>, <a class="el" href="_b_t_parallel_8h_source.html#l00026">NoJob::BTParallel::Reset()</a>, <a class="el" href="_b_t_selector_8h_source.html#l00061">NoJob::BTSelector::Reset()</a>, <a class="el" href="_b_t_sequence_8h_source.html#l00036">NoJob::BTSequence::Reset()</a>, and <a class="el" href="_b_t_service_8h_source.html#l00037">NoJob::BTService::Reset()</a>.</p>
 
 </div>
 </div>
@@ -402,6 +407,16 @@ Public Member Functions</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>Evaluates this node for one update. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">context</td><td>Per-agent execution context. </td></tr>
+    <tr><td class="paramname">deltaTime</td><td>Time elapsed since the previous tick. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>Success, Failure or Running. </dd></dl>
 
 <p>Implemented in <a class="el" href="class_no_job_1_1_b_t_action_node.html#a0e5eaa16c918c23139754e76487c209b">NoJob::BTActionNode</a>, <a class="el" href="class_no_job_1_1_b_t_condition_node.html#ab2685dccac8a1221b1fd5d20f8e9cb02">NoJob::BTConditionNode</a>, <a class="el" href="class_no_job_1_1_b_t_decorator.html#a11124b4659e1f113142c3586c6d53f07">NoJob::BTDecorator</a>, <a class="el" href="class_no_job_1_1_b_t_parallel.html#a46ced0fb2480b7149c529db16bf4c8fb">NoJob::BTParallel</a>, <a class="el" href="class_no_job_1_1_b_t_selector.html#aab86a82bcc9b0bb9fa172dbeab093fad">NoJob::BTSelector</a>, <a class="el" href="class_no_job_1_1_b_t_sequence.html#a85888020953096688d2847bf33c36695">NoJob::BTSequence</a>, <a class="el" href="class_no_job_1_1_b_t_service.html#aa0a7a5813043f59e9080b851934589fd">NoJob::BTService</a>, and <a class="el" href="class_no_job_1_1_b_t_test_node.html#a6db72da447a0a687d5144367e0f039de">NoJob::BTTestNode</a>.</p>
 

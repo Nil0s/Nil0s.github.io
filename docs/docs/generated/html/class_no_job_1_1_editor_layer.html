@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">NoJobEngine<span id="projectnumber">&#160;2.0.7</span>
+   <div id="projectname">NoJobEngine<span id="projectnumber">&#160;2.4</span>
    </div>
   </td>
  </tr>
@@ -125,14 +125,26 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a1a15e20b9fc6325ddfad8cd7e13b4c13" id="r_a1a15e20b9fc6325ddfad8cd7e13b4c13"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a1a15e20b9fc6325ddfad8cd7e13b4c13">SetSelectedEntity</a> (<a class="el" href="class_no_job_1_1_entity.html">Entity</a> entity)</td></tr>
 <tr class="memitem:a37d310655194825c92f9c03e862033dd" id="r_a37d310655194825c92f9c03e862033dd"><td class="memItemLeft"><a class="el" href="class_no_job_1_1_entity.html">Entity</a>&#160;</td><td class="memItemRight"><a class="el" href="#a37d310655194825c92f9c03e862033dd">GetSelectedEntity</a> () const</td></tr>
 <tr class="memitem:a02478f1a2696504dcf0e1798a6e20413" id="r_a02478f1a2696504dcf0e1798a6e20413"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a02478f1a2696504dcf0e1798a6e20413">SetScene</a> (<a class="el" href="class_no_job_1_1_scene.html">Scene</a> *scene)</td></tr>
+<tr class="memitem:a4b25901ae94eaa0b53673c3aa1ca5826" id="r_a4b25901ae94eaa0b53673c3aa1ca5826"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a4b25901ae94eaa0b53673c3aa1ca5826">ResetSceneDocument</a> (<a class="el" href="class_no_job_1_1_scene.html">Scene</a> *scene)</td></tr>
+<tr class="memdesc:a4b25901ae94eaa0b53673c3aa1ca5826"><td class="mdescLeft">&#160;</td><td class="mdescRight">Bind a replaced document and discard selection, edit snapshots and undo history.  <br /></td></tr>
+<tr class="memitem:a72b2815d9ac4633038037b076fa3b1d4" id="r_a72b2815d9ac4633038037b076fa3b1d4"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a72b2815d9ac4633038037b076fa3b1d4">IsGridVisible</a> () const</td></tr>
+<tr class="memdesc:a72b2815d9ac4633038037b076fa3b1d4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether the editor-only world grid should be rendered.  <br /></td></tr>
+<tr class="memitem:acfacc6b345dd4e0f23adc7a693daac15" id="r_acfacc6b345dd4e0f23adc7a693daac15"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#acfacc6b345dd4e0f23adc7a693daac15">ResetSceneOverlays</a> ()</td></tr>
+<tr class="memdesc:acfacc6b345dd4e0f23adc7a693daac15"><td class="mdescLeft">&#160;</td><td class="mdescRight">Restore the standard editor overlays when creating a new scene.  <br /></td></tr>
+<tr class="memitem:a84ed1c6503c5abef8fb426f613e5c6b5" id="r_a84ed1c6503c5abef8fb426f613e5c6b5"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a84ed1c6503c5abef8fb426f613e5c6b5">ConsumeNewSceneRequest</a> ()</td></tr>
+<tr class="memdesc:a84ed1c6503c5abef8fb426f613e5c6b5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Request creation of a new document; the owner handles save confirmation.  <br /></td></tr>
 <tr class="memitem:ac16a619ffdaafd3ae42ea13ce44f021e" id="r_ac16a619ffdaafd3ae42ea13ce44f021e"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ac16a619ffdaafd3ae42ea13ce44f021e">SetViewportTexture</a> (std::uint32_t textureID)</td></tr>
 <tr class="memitem:af4c7638234eb1bacd2c380dd8dc5fb4e" id="r_af4c7638234eb1bacd2c380dd8dc5fb4e"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#af4c7638234eb1bacd2c380dd8dc5fb4e">SetCameraPreviewTexture</a> (std::uint32_t textureID)</td></tr>
 <tr class="memitem:a388c254cb305b96c0213c017aa5c770d" id="r_a388c254cb305b96c0213c017aa5c770d"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a388c254cb305b96c0213c017aa5c770d">ConsumePlayRequest</a> ()</td></tr>
+<tr class="memitem:a60e91b12996ba358ea0946b66ab757a6" id="r_a60e91b12996ba358ea0946b66ab757a6"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a60e91b12996ba358ea0946b66ab757a6">RequestPlay</a> ()</td></tr>
+<tr class="memdesc:a60e91b12996ba358ea0946b66ab757a6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Queue Play for the main loop, using the same flag as the toolbar button.  <br /></td></tr>
 <tr class="memitem:a4c3544902fbf9bfb351a2863c9c4a542" id="r_a4c3544902fbf9bfb351a2863c9c4a542"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a4c3544902fbf9bfb351a2863c9c4a542">ConsumePauseRequest</a> ()</td></tr>
 <tr class="memitem:a3d7a171cbd9480507c059da5fcf30385" id="r_a3d7a171cbd9480507c059da5fcf30385"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a3d7a171cbd9480507c059da5fcf30385">ConsumeStopRequest</a> ()</td></tr>
 <tr class="memitem:ae4cf413e19092eee80d27350e348f7e7" id="r_ae4cf413e19092eee80d27350e348f7e7"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ae4cf413e19092eee80d27350e348f7e7">ConsumeSaveSceneRequest</a> ()</td></tr>
 <tr class="memitem:ab9bab921f0647e6d6d83c3fe35adabc3" id="r_ab9bab921f0647e6d6d83c3fe35adabc3"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ab9bab921f0647e6d6d83c3fe35adabc3">ConsumeSaveSceneAsRequest</a> ()</td></tr>
 <tr class="memitem:a214bc012d022625b744f327c3a8bd7b7" id="r_a214bc012d022625b744f327c3a8bd7b7"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a214bc012d022625b744f327c3a8bd7b7">ConsumeLoadSceneRequest</a> ()</td></tr>
+<tr class="memitem:a920b4a3e4c0f69e89fd7d32b93305d29" id="r_a920b4a3e4c0f69e89fd7d32b93305d29"><td class="memItemLeft">std::filesystem::path&#160;</td><td class="memItemRight"><a class="el" href="#a920b4a3e4c0f69e89fd7d32b93305d29">ConsumeExampleScenePath</a> ()</td></tr>
+<tr class="memdesc:a920b4a3e4c0f69e89fd7d32b93305d29"><td class="mdescLeft">&#160;</td><td class="mdescRight">Consume a curated example selection; empty requests open the normal scene dialog.  <br /></td></tr>
 <tr class="memitem:a3439168b833ce45793a9a55a9d43fcce" id="r_a3439168b833ce45793a9a55a9d43fcce"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a3439168b833ce45793a9a55a9d43fcce">ConsumeGraphicsTestSceneRequest</a> ()</td></tr>
 <tr class="memitem:ac8a1450bd31fbe39e26c5cfb20f33429" id="r_ac8a1450bd31fbe39e26c5cfb20f33429"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ac8a1450bd31fbe39e26c5cfb20f33429">ConsumeBakeNavMeshRequest</a> ()</td></tr>
 <tr class="memitem:aaa336c8877d13531f8a2362abcd87b0f" id="r_aaa336c8877d13531f8a2362abcd87b0f"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#aaa336c8877d13531f8a2362abcd87b0f">ConsumeClearNavMeshRequest</a> ()</td></tr>
@@ -149,7 +161,7 @@ Public Member Functions</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock">
-<p class="definition">Definition at line <a class="el" href="_editor_layer_8h_source.html#l00026">26</a> of file <a class="el" href="_editor_layer_8h_source.html">EditorLayer.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_editor_layer_8h_source.html#l00032">32</a> of file <a class="el" href="_editor_layer_8h_source.html">EditorLayer.h</a>.</p>
 </div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
 <a id="ac17874e0e3688fcf04366da4aeeaae44" name="ac17874e0e3688fcf04366da4aeeaae44"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ac17874e0e3688fcf04366da4aeeaae44">&#9670;&#160;</a></span>BeginFrame()</h2>
@@ -166,11 +178,11 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_editor_layer_8cpp_source.html#l01236">1236</a> of file <a class="el" href="_editor_layer_8cpp_source.html">EditorLayer.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_editor_layer_8cpp_source.html#l01206">1206</a> of file <a class="el" href="_editor_layer_8cpp_source.html">EditorLayer.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="_editor_layer_8cpp_source.html#l01236">BeginFrame()</a>, and <a class="el" href="_editor_layer_8cpp_source.html#l00073">NoJob::s_BuildDefaultDockLayout</a>.</p>
+<p class="reference">References <a class="el" href="_editor_layer_8cpp_source.html#l01206">BeginFrame()</a>, and <a class="el" href="_editor_layer_8cpp_source.html#l00073">NoJob::s_BuildDefaultDockLayout</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_editor_layer_8cpp_source.html#l01236">BeginFrame()</a>, and <a class="el" href="main_8cpp_source.html#l00042">main()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_editor_layer_8cpp_source.html#l01206">BeginFrame()</a>, and <a class="el" href="main_8cpp_source.html#l00061">main()</a>.</p>
 
 </div>
 </div>
@@ -189,11 +201,11 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_editor_layer_8cpp_source.html#l02049">2049</a> of file <a class="el" href="_editor_layer_8cpp_source.html">EditorLayer.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_editor_layer_8cpp_source.html#l02179">2179</a> of file <a class="el" href="_editor_layer_8cpp_source.html">EditorLayer.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="_editor_layer_8cpp_source.html#l02049">ConsumeBakeNavMeshRequest()</a>.</p>
+<p class="reference">References <a class="el" href="_editor_layer_8cpp_source.html#l02179">ConsumeBakeNavMeshRequest()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_editor_layer_8cpp_source.html#l02049">ConsumeBakeNavMeshRequest()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_editor_layer_8cpp_source.html#l02179">ConsumeBakeNavMeshRequest()</a>.</p>
 
 </div>
 </div>
@@ -212,11 +224,42 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_editor_layer_8cpp_source.html#l02056">2056</a> of file <a class="el" href="_editor_layer_8cpp_source.html">EditorLayer.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_editor_layer_8cpp_source.html#l02186">2186</a> of file <a class="el" href="_editor_layer_8cpp_source.html">EditorLayer.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="_editor_layer_8cpp_source.html#l02056">ConsumeClearNavMeshRequest()</a>.</p>
+<p class="reference">References <a class="el" href="_editor_layer_8cpp_source.html#l02186">ConsumeClearNavMeshRequest()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_editor_layer_8cpp_source.html#l02056">ConsumeClearNavMeshRequest()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_editor_layer_8cpp_source.html#l02186">ConsumeClearNavMeshRequest()</a>.</p>
+
+</div>
+</div>
+<a id="a920b4a3e4c0f69e89fd7d32b93305d29" name="a920b4a3e4c0f69e89fd7d32b93305d29"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a920b4a3e4c0f69e89fd7d32b93305d29">&#9670;&#160;</a></span>ConsumeExampleScenePath()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::filesystem::path NoJob::EditorLayer::ConsumeExampleScenePath </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Consume a curated example selection; empty requests open the normal scene dialog. </p>
+
+<p class="definition">Definition at line <a class="el" href="_editor_layer_8h_source.html#l00075">75</a> of file <a class="el" href="_editor_layer_8h_source.html">EditorLayer.h</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="main_8cpp_source.html#l00061">main()</a>.</p>
 
 </div>
 </div>
@@ -235,11 +278,11 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_editor_layer_8cpp_source.html#l03611">3611</a> of file <a class="el" href="_editor_layer_8cpp_source.html">EditorLayer.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_editor_layer_8cpp_source.html#l03760">3760</a> of file <a class="el" href="_editor_layer_8cpp_source.html">EditorLayer.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="_editor_layer_8cpp_source.html#l03611">ConsumeGraphicsTestSceneRequest()</a>.</p>
+<p class="reference">References <a class="el" href="_editor_layer_8cpp_source.html#l03760">ConsumeGraphicsTestSceneRequest()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_editor_layer_8cpp_source.html#l03611">ConsumeGraphicsTestSceneRequest()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_editor_layer_8cpp_source.html#l03760">ConsumeGraphicsTestSceneRequest()</a>.</p>
 
 </div>
 </div>
@@ -258,11 +301,36 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_editor_layer_8cpp_source.html#l03604">3604</a> of file <a class="el" href="_editor_layer_8cpp_source.html">EditorLayer.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_editor_layer_8cpp_source.html#l03753">3753</a> of file <a class="el" href="_editor_layer_8cpp_source.html">EditorLayer.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="_editor_layer_8cpp_source.html#l03604">ConsumeLoadSceneRequest()</a>.</p>
+<p class="reference">References <a class="el" href="_editor_layer_8cpp_source.html#l03753">ConsumeLoadSceneRequest()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_editor_layer_8cpp_source.html#l03604">ConsumeLoadSceneRequest()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_editor_layer_8cpp_source.html#l03753">ConsumeLoadSceneRequest()</a>.</p>
+
+</div>
+</div>
+<a id="a84ed1c6503c5abef8fb426f613e5c6b5" name="a84ed1c6503c5abef8fb426f613e5c6b5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a84ed1c6503c5abef8fb426f613e5c6b5">&#9670;&#160;</a></span>ConsumeNewSceneRequest()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool NoJob::EditorLayer::ConsumeNewSceneRequest </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Request creation of a new document; the owner handles save confirmation. </p>
+
+<p class="definition">Definition at line <a class="el" href="_editor_layer_8cpp_source.html#l02152">2152</a> of file <a class="el" href="_editor_layer_8cpp_source.html">EditorLayer.cpp</a>.</p>
+
+<p class="reference">References <a class="el" href="_editor_layer_8cpp_source.html#l02152">ConsumeNewSceneRequest()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="_editor_layer_8cpp_source.html#l02152">ConsumeNewSceneRequest()</a>, and <a class="el" href="main_8cpp_source.html#l00061">main()</a>.</p>
 
 </div>
 </div>
@@ -281,11 +349,11 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_editor_layer_8cpp_source.html#l02036">2036</a> of file <a class="el" href="_editor_layer_8cpp_source.html">EditorLayer.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_editor_layer_8cpp_source.html#l02166">2166</a> of file <a class="el" href="_editor_layer_8cpp_source.html">EditorLayer.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="_editor_layer_8cpp_source.html#l02036">ConsumePauseRequest()</a>.</p>
+<p class="reference">References <a class="el" href="_editor_layer_8cpp_source.html#l02166">ConsumePauseRequest()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_editor_layer_8cpp_source.html#l02036">ConsumePauseRequest()</a>, and <a class="el" href="main_8cpp_source.html#l00042">main()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_editor_layer_8cpp_source.html#l02166">ConsumePauseRequest()</a>, and <a class="el" href="main_8cpp_source.html#l00061">main()</a>.</p>
 
 </div>
 </div>
@@ -304,11 +372,11 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_editor_layer_8cpp_source.html#l02029">2029</a> of file <a class="el" href="_editor_layer_8cpp_source.html">EditorLayer.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_editor_layer_8cpp_source.html#l02159">2159</a> of file <a class="el" href="_editor_layer_8cpp_source.html">EditorLayer.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="_editor_layer_8cpp_source.html#l02029">ConsumePlayRequest()</a>.</p>
+<p class="reference">References <a class="el" href="_editor_layer_8cpp_source.html#l02159">ConsumePlayRequest()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_editor_layer_8cpp_source.html#l02029">ConsumePlayRequest()</a>, and <a class="el" href="main_8cpp_source.html#l00042">main()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_editor_layer_8cpp_source.html#l02159">ConsumePlayRequest()</a>, and <a class="el" href="main_8cpp_source.html#l00061">main()</a>.</p>
 
 </div>
 </div>
@@ -327,11 +395,11 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_editor_layer_8cpp_source.html#l03597">3597</a> of file <a class="el" href="_editor_layer_8cpp_source.html">EditorLayer.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_editor_layer_8cpp_source.html#l03746">3746</a> of file <a class="el" href="_editor_layer_8cpp_source.html">EditorLayer.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="_editor_layer_8cpp_source.html#l03597">ConsumeSaveSceneAsRequest()</a>.</p>
+<p class="reference">References <a class="el" href="_editor_layer_8cpp_source.html#l03746">ConsumeSaveSceneAsRequest()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_editor_layer_8cpp_source.html#l03597">ConsumeSaveSceneAsRequest()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_editor_layer_8cpp_source.html#l03746">ConsumeSaveSceneAsRequest()</a>, and <a class="el" href="main_8cpp_source.html#l00061">main()</a>.</p>
 
 </div>
 </div>
@@ -350,11 +418,11 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_editor_layer_8cpp_source.html#l03590">3590</a> of file <a class="el" href="_editor_layer_8cpp_source.html">EditorLayer.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_editor_layer_8cpp_source.html#l03739">3739</a> of file <a class="el" href="_editor_layer_8cpp_source.html">EditorLayer.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="_editor_layer_8cpp_source.html#l03590">ConsumeSaveSceneRequest()</a>.</p>
+<p class="reference">References <a class="el" href="_editor_layer_8cpp_source.html#l03739">ConsumeSaveSceneRequest()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_editor_layer_8cpp_source.html#l03590">ConsumeSaveSceneRequest()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_editor_layer_8cpp_source.html#l03739">ConsumeSaveSceneRequest()</a>, and <a class="el" href="main_8cpp_source.html#l00061">main()</a>.</p>
 
 </div>
 </div>
@@ -373,11 +441,11 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_editor_layer_8cpp_source.html#l02043">2043</a> of file <a class="el" href="_editor_layer_8cpp_source.html">EditorLayer.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_editor_layer_8cpp_source.html#l02173">2173</a> of file <a class="el" href="_editor_layer_8cpp_source.html">EditorLayer.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="_editor_layer_8cpp_source.html#l02043">ConsumeStopRequest()</a>.</p>
+<p class="reference">References <a class="el" href="_editor_layer_8cpp_source.html#l02173">ConsumeStopRequest()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_editor_layer_8cpp_source.html#l02043">ConsumeStopRequest()</a>, and <a class="el" href="main_8cpp_source.html#l00042">main()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_editor_layer_8cpp_source.html#l02173">ConsumeStopRequest()</a>, and <a class="el" href="main_8cpp_source.html#l00061">main()</a>.</p>
 
 </div>
 </div>
@@ -396,11 +464,11 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_editor_layer_8cpp_source.html#l01294">1294</a> of file <a class="el" href="_editor_layer_8cpp_source.html">EditorLayer.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_editor_layer_8cpp_source.html#l01265">1265</a> of file <a class="el" href="_editor_layer_8cpp_source.html">EditorLayer.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="_project_script_build_system_8cpp_source.html#l00198">NoJob::ProjectScriptBuildSystem::ConsumeReloadPending()</a>, <a class="el" href="_editor_layer_8cpp_source.html#l01294">Draw()</a>, <a class="el" href="_neural_editor_panel_8cpp_source.html#l00298">NoJob::NeuralEditorPanel::Draw()</a>, <a class="el" href="_editor_layer_8cpp_source.html#l02715">NoJob::DrawBTAssetEditorWindow()</a>, <a class="el" href="_asset_manager_8cpp_source.html#l00050">NoJob::AssetManager::GetProjectRoot()</a>, <a class="el" href="_project_script_manager_8cpp_source.html#l00064">NoJob::ProjectScriptManager::Load()</a>, <a class="el" href="_editor_layer_8cpp_source.html#l01292">NoJob::s_NeuralEditorPanel</a>, and <a class="el" href="_editor_layer_8cpp_source.html#l00074">NoJob::s_ShowBTAssetEditor</a>.</p>
+<p class="reference">References <a class="el" href="_project_script_build_system_8cpp_source.html#l00198">NoJob::ProjectScriptBuildSystem::ConsumeReloadPending()</a>, <a class="el" href="_editor_layer_8cpp_source.html#l01265">Draw()</a>, <a class="el" href="_neural_editor_panel_8cpp_source.html#l00298">NoJob::NeuralEditorPanel::Draw()</a>, <a class="el" href="_reinforcement_panel_8cpp_source.html#l00177">NoJob::ReinforcementPanel::Draw()</a>, <a class="el" href="_update_service_8cpp_source.html#l00102">NoJob::Updates::Draw()</a>, <a class="el" href="_editor_layer_8cpp_source.html#l02846">NoJob::DrawBTAssetEditorWindow()</a>, <a class="el" href="_asset_manager_8cpp_source.html#l00050">NoJob::AssetManager::GetProjectRoot()</a>, <a class="el" href="_update_service_8cpp_source.html#l00081">NoJob::Updates::IsInstalling()</a>, <a class="el" href="_neural_editor_panel_8h_source.html#l00024">NoJob::NeuralEditorPanel::IsRunning()</a>, <a class="el" href="_project_script_build_system_8cpp_source.html#l00197">NoJob::ProjectScriptBuildSystem::IsRunning()</a>, <a class="el" href="_reinforcement_panel_8cpp_source.html#l00022">NoJob::ReinforcementPanel::IsRunning()</a>, <a class="el" href="_project_script_manager_8cpp_source.html#l00065">NoJob::ProjectScriptManager::Load()</a>, <a class="el" href="_editor_layer_8cpp_source.html#l01262">NoJob::s_NeuralEditorPanel</a>, <a class="el" href="_editor_layer_8cpp_source.html#l01263">NoJob::s_ReinforcementPanel</a>, <a class="el" href="_editor_layer_8cpp_source.html#l00074">NoJob::s_ShowBTAssetEditor</a>, and <a class="el" href="_update_service_8cpp_source.html#l00080">NoJob::Updates::SetBusy()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_editor_layer_8cpp_source.html#l01294">Draw()</a>, and <a class="el" href="main_8cpp_source.html#l00042">main()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_editor_layer_8cpp_source.html#l01265">Draw()</a>, and <a class="el" href="main_8cpp_source.html#l00061">main()</a>.</p>
 
 </div>
 </div>
@@ -419,11 +487,11 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_editor_layer_8cpp_source.html#l01360">1360</a> of file <a class="el" href="_editor_layer_8cpp_source.html">EditorLayer.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_editor_layer_8cpp_source.html#l01344">1344</a> of file <a class="el" href="_editor_layer_8cpp_source.html">EditorLayer.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="_editor_layer_8cpp_source.html#l01360">EndFrame()</a>.</p>
+<p class="reference">References <a class="el" href="_editor_layer_8cpp_source.html#l01344">EndFrame()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_editor_layer_8cpp_source.html#l01360">EndFrame()</a>, and <a class="el" href="main_8cpp_source.html#l00042">main()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_editor_layer_8cpp_source.html#l01344">EndFrame()</a>, and <a class="el" href="main_8cpp_source.html#l00061">main()</a>.</p>
 
 </div>
 </div>
@@ -450,9 +518,9 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_editor_layer_8h_source.html#l00084">84</a> of file <a class="el" href="_editor_layer_8h_source.html">EditorLayer.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_editor_layer_8h_source.html#l00102">102</a> of file <a class="el" href="_editor_layer_8h_source.html">EditorLayer.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="main_8cpp_source.html#l00042">main()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="main_8cpp_source.html#l00061">main()</a>.</p>
 
 </div>
 </div>
@@ -479,9 +547,9 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_editor_layer_8h_source.html#l00037">37</a> of file <a class="el" href="_editor_layer_8h_source.html">EditorLayer.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_editor_layer_8h_source.html#l00043">43</a> of file <a class="el" href="_editor_layer_8h_source.html">EditorLayer.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="main_8cpp_source.html#l00042">main()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="main_8cpp_source.html#l00061">main()</a>.</p>
 
 </div>
 </div>
@@ -500,11 +568,11 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_editor_layer_8cpp_source.html#l01398">1398</a> of file <a class="el" href="_editor_layer_8cpp_source.html">EditorLayer.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_editor_layer_8cpp_source.html#l01382">1382</a> of file <a class="el" href="_editor_layer_8cpp_source.html">EditorLayer.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="_editor_layer_8cpp_source.html#l01398">GetViewportHeight()</a>.</p>
+<p class="reference">References <a class="el" href="_editor_layer_8cpp_source.html#l01382">GetViewportHeight()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_editor_layer_8cpp_source.html#l01398">GetViewportHeight()</a>, and <a class="el" href="main_8cpp_source.html#l00042">main()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_editor_layer_8cpp_source.html#l01382">GetViewportHeight()</a>, and <a class="el" href="main_8cpp_source.html#l00061">main()</a>.</p>
 
 </div>
 </div>
@@ -523,11 +591,11 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_editor_layer_8cpp_source.html#l01392">1392</a> of file <a class="el" href="_editor_layer_8cpp_source.html">EditorLayer.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_editor_layer_8cpp_source.html#l01376">1376</a> of file <a class="el" href="_editor_layer_8cpp_source.html">EditorLayer.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="_editor_layer_8cpp_source.html#l01392">GetViewportWidth()</a>.</p>
+<p class="reference">References <a class="el" href="_editor_layer_8cpp_source.html#l01376">GetViewportWidth()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_editor_layer_8cpp_source.html#l01392">GetViewportWidth()</a>, and <a class="el" href="main_8cpp_source.html#l00042">main()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_editor_layer_8cpp_source.html#l01376">GetViewportWidth()</a>, and <a class="el" href="main_8cpp_source.html#l00061">main()</a>.</p>
 
 </div>
 </div>
@@ -550,11 +618,42 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_editor_layer_8cpp_source.html#l01174">1174</a> of file <a class="el" href="_editor_layer_8cpp_source.html">EditorLayer.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_editor_layer_8cpp_source.html#l01133">1133</a> of file <a class="el" href="_editor_layer_8cpp_source.html">EditorLayer.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="_asset_manager_8cpp_source.html#l00055">NoJob::AssetManager::GetAssetsDirectory()</a>, <a class="el" href="_asset_manager_8cpp_source.html#l00050">NoJob::AssetManager::GetProjectRoot()</a>, <a class="el" href="_asset_manager_8cpp_source.html#l00037">NoJob::AssetManager::Init()</a>, <a class="el" href="_editor_layer_8cpp_source.html#l01174">Init()</a>, <a class="el" href="_build_settings_8cpp_source.html#l00008">NoJob::BuildSettings::Load()</a>, <a class="el" href="_editor_layer_8cpp_source.html#l00073">NoJob::s_BuildDefaultDockLayout</a>, <a class="el" href="_project_script_build_system_8cpp_source.html#l00150">NoJob::ProjectScriptBuildSystem::SetLogger()</a>, and <a class="el" href="_project_script_manager_8cpp_source.html#l00037">NoJob::ProjectScriptManager::SetLogger()</a>.</p>
+<p class="reference">References <a class="el" href="_project_paths_8cpp_source.html#l00011">NoJob::Paths::ExecutableDirectory()</a>, <a class="el" href="_asset_manager_8cpp_source.html#l00055">NoJob::AssetManager::GetAssetsDirectory()</a>, <a class="el" href="_asset_manager_8cpp_source.html#l00050">NoJob::AssetManager::GetProjectRoot()</a>, <a class="el" href="_asset_manager_8cpp_source.html#l00037">NoJob::AssetManager::Init()</a>, <a class="el" href="_editor_layer_8cpp_source.html#l01133">Init()</a>, <a class="el" href="_project_paths_8cpp_source.html#l00053">NoJob::Paths::IsInstalledApplication()</a>, <a class="el" href="_build_settings_8cpp_source.html#l00013">NoJob::BuildSettings::Load()</a>, <a class="el" href="_project_script_manager_8cpp_source.html#l00065">NoJob::ProjectScriptManager::Load()</a>, <a class="el" href="_precompiled_export_8cpp_source.html#l00022">NoJob::StandaloneBuilder::ResolveProjectScene()</a>, <a class="el" href="_editor_layer_8cpp_source.html#l00073">NoJob::s_BuildDefaultDockLayout</a>, <a class="el" href="_project_script_build_system_8cpp_source.html#l00150">NoJob::ProjectScriptBuildSystem::SetLogger()</a>, <a class="el" href="_project_script_manager_8cpp_source.html#l00038">NoJob::ProjectScriptManager::SetLogger()</a>, and <a class="el" href="_project_paths_8cpp_source.html#l00100">NoJob::Paths::SettingsDirectory()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_editor_layer_8cpp_source.html#l01174">Init()</a>, and <a class="el" href="main_8cpp_source.html#l00042">main()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_editor_layer_8cpp_source.html#l01133">Init()</a>, and <a class="el" href="main_8cpp_source.html#l00061">main()</a>.</p>
+
+</div>
+</div>
+<a id="a72b2815d9ac4633038037b076fa3b1d4" name="a72b2815d9ac4633038037b076fa3b1d4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a72b2815d9ac4633038037b076fa3b1d4">&#9670;&#160;</a></span>IsGridVisible()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool NoJob::EditorLayer::IsGridVisible </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Whether the editor-only world grid should be rendered. </p>
+
+<p class="definition">Definition at line <a class="el" href="_editor_layer_8h_source.html#l00052">52</a> of file <a class="el" href="_editor_layer_8h_source.html">EditorLayer.h</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="main_8cpp_source.html#l00061">main()</a>.</p>
 
 </div>
 </div>
@@ -581,9 +680,9 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_editor_layer_8h_source.html#l00068">68</a> of file <a class="el" href="_editor_layer_8h_source.html">EditorLayer.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_editor_layer_8h_source.html#l00086">86</a> of file <a class="el" href="_editor_layer_8h_source.html">EditorLayer.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="main_8cpp_source.html#l00042">main()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="main_8cpp_source.html#l00061">main()</a>.</p>
 
 </div>
 </div>
@@ -610,7 +709,7 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_editor_layer_8h_source.html#l00105">105</a> of file <a class="el" href="_editor_layer_8h_source.html">EditorLayer.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_editor_layer_8h_source.html#l00123">123</a> of file <a class="el" href="_editor_layer_8h_source.html">EditorLayer.h</a>.</p>
 
 </div>
 </div>
@@ -637,9 +736,96 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_editor_layer_8h_source.html#l00100">100</a> of file <a class="el" href="_editor_layer_8h_source.html">EditorLayer.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_editor_layer_8h_source.html#l00118">118</a> of file <a class="el" href="_editor_layer_8h_source.html">EditorLayer.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="main_8cpp_source.html#l00042">main()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="main_8cpp_source.html#l00061">main()</a>.</p>
+
+</div>
+</div>
+<a id="a60e91b12996ba358ea0946b66ab757a6" name="a60e91b12996ba358ea0946b66ab757a6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a60e91b12996ba358ea0946b66ab757a6">&#9670;&#160;</a></span>RequestPlay()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void NoJob::EditorLayer::RequestPlay </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Queue Play for the main loop, using the same flag as the toolbar button. </p>
+
+<p class="definition">Definition at line <a class="el" href="_editor_layer_8h_source.html#l00067">67</a> of file <a class="el" href="_editor_layer_8h_source.html">EditorLayer.h</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="main_8cpp_source.html#l00061">main()</a>.</p>
+
+</div>
+</div>
+<a id="a4b25901ae94eaa0b53673c3aa1ca5826" name="a4b25901ae94eaa0b53673c3aa1ca5826"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4b25901ae94eaa0b53673c3aa1ca5826">&#9670;&#160;</a></span>ResetSceneDocument()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void NoJob::EditorLayer::ResetSceneDocument </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_no_job_1_1_scene.html">Scene</a> *</td>          <td class="paramname"><span class="paramname"><em>scene</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Bind a replaced document and discard selection, edit snapshots and undo history. </p>
+
+<p class="definition">Definition at line <a class="el" href="_editor_layer_8cpp_source.html#l02138">2138</a> of file <a class="el" href="_editor_layer_8cpp_source.html">EditorLayer.cpp</a>.</p>
+
+<p class="reference">References <a class="el" href="_editor_layer_8cpp_source.html#l02138">ResetSceneDocument()</a>, and <a class="el" href="_editor_layer_8cpp_source.html#l02131">SetScene()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="main_8cpp_source.html#l00061">main()</a>, and <a class="el" href="_editor_layer_8cpp_source.html#l02138">ResetSceneDocument()</a>.</p>
+
+</div>
+</div>
+<a id="acfacc6b345dd4e0f23adc7a693daac15" name="acfacc6b345dd4e0f23adc7a693daac15"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acfacc6b345dd4e0f23adc7a693daac15">&#9670;&#160;</a></span>ResetSceneOverlays()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void NoJob::EditorLayer::ResetSceneOverlays </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Restore the standard editor overlays when creating a new scene. </p>
+
+<p class="definition">Definition at line <a class="el" href="_editor_layer_8h_source.html#l00054">54</a> of file <a class="el" href="_editor_layer_8h_source.html">EditorLayer.h</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="main_8cpp_source.html#l00061">main()</a>.</p>
 
 </div>
 </div>
@@ -666,9 +852,9 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_editor_layer_8h_source.html#l00046">46</a> of file <a class="el" href="_editor_layer_8h_source.html">EditorLayer.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_editor_layer_8h_source.html#l00060">60</a> of file <a class="el" href="_editor_layer_8h_source.html">EditorLayer.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="main_8cpp_source.html#l00042">main()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="main_8cpp_source.html#l00061">main()</a>.</p>
 
 </div>
 </div>
@@ -691,11 +877,11 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_editor_layer_8cpp_source.html#l01384">1384</a> of file <a class="el" href="_editor_layer_8cpp_source.html">EditorLayer.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_editor_layer_8cpp_source.html#l01368">1368</a> of file <a class="el" href="_editor_layer_8cpp_source.html">EditorLayer.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="_editor_layer_8cpp_source.html#l01384">SetDefaultCubeAssets()</a>.</p>
+<p class="reference">References <a class="el" href="_editor_layer_8cpp_source.html#l01368">SetDefaultCubeAssets()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="main_8cpp_source.html#l00042">main()</a>, and <a class="el" href="_editor_layer_8cpp_source.html#l01384">SetDefaultCubeAssets()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="main_8cpp_source.html#l00061">main()</a>, and <a class="el" href="_editor_layer_8cpp_source.html#l01368">SetDefaultCubeAssets()</a>.</p>
 
 </div>
 </div>
@@ -718,11 +904,11 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_editor_layer_8cpp_source.html#l01376">1376</a> of file <a class="el" href="_editor_layer_8cpp_source.html">EditorLayer.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_editor_layer_8cpp_source.html#l01360">1360</a> of file <a class="el" href="_editor_layer_8cpp_source.html">EditorLayer.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="_editor_layer_8cpp_source.html#l01376">SetEditorCameraMatrices()</a>.</p>
+<p class="reference">References <a class="el" href="_editor_layer_8cpp_source.html#l01360">SetEditorCameraMatrices()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="main_8cpp_source.html#l00042">main()</a>, and <a class="el" href="_editor_layer_8cpp_source.html#l01376">SetEditorCameraMatrices()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="main_8cpp_source.html#l00061">main()</a>, and <a class="el" href="_editor_layer_8cpp_source.html#l01360">SetEditorCameraMatrices()</a>.</p>
 
 </div>
 </div>
@@ -749,9 +935,9 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_editor_layer_8h_source.html#l00077">77</a> of file <a class="el" href="_editor_layer_8h_source.html">EditorLayer.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_editor_layer_8h_source.html#l00095">95</a> of file <a class="el" href="_editor_layer_8h_source.html">EditorLayer.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="main_8cpp_source.html#l00042">main()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="main_8cpp_source.html#l00061">main()</a>.</p>
 
 </div>
 </div>
@@ -774,11 +960,11 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_editor_layer_8cpp_source.html#l02062">2062</a> of file <a class="el" href="_editor_layer_8cpp_source.html">EditorLayer.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_editor_layer_8cpp_source.html#l02192">2192</a> of file <a class="el" href="_editor_layer_8cpp_source.html">EditorLayer.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="_editor_layer_8cpp_source.html#l02062">SetRuntimeState()</a>.</p>
+<p class="reference">References <a class="el" href="_editor_layer_8cpp_source.html#l02192">SetRuntimeState()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="main_8cpp_source.html#l00042">main()</a>, and <a class="el" href="_editor_layer_8cpp_source.html#l02062">SetRuntimeState()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="main_8cpp_source.html#l00061">main()</a>, and <a class="el" href="_editor_layer_8cpp_source.html#l02192">SetRuntimeState()</a>.</p>
 
 </div>
 </div>
@@ -797,11 +983,11 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_editor_layer_8cpp_source.html#l02022">2022</a> of file <a class="el" href="_editor_layer_8cpp_source.html">EditorLayer.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_editor_layer_8cpp_source.html#l02131">2131</a> of file <a class="el" href="_editor_layer_8cpp_source.html">EditorLayer.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="_editor_layer_8cpp_source.html#l02022">SetScene()</a>.</p>
+<p class="reference">References <a class="el" href="_editor_layer_8cpp_source.html#l02131">SetScene()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="main_8cpp_source.html#l00042">main()</a>, and <a class="el" href="_editor_layer_8cpp_source.html#l02022">SetScene()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="main_8cpp_source.html#l00061">main()</a>, <a class="el" href="_editor_layer_8cpp_source.html#l02138">ResetSceneDocument()</a>, and <a class="el" href="_editor_layer_8cpp_source.html#l02131">SetScene()</a>.</p>
 
 </div>
 </div>
@@ -820,11 +1006,11 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_editor_layer_8cpp_source.html#l01366">1366</a> of file <a class="el" href="_editor_layer_8cpp_source.html">EditorLayer.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_editor_layer_8cpp_source.html#l01350">1350</a> of file <a class="el" href="_editor_layer_8cpp_source.html">EditorLayer.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="_editor_layer_8cpp_source.html#l01366">SetSelectedEntity()</a>.</p>
+<p class="reference">References <a class="el" href="_editor_layer_8cpp_source.html#l01350">SetSelectedEntity()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="main_8cpp_source.html#l00042">main()</a>, and <a class="el" href="_editor_layer_8cpp_source.html#l01366">SetSelectedEntity()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_editor_layer_8cpp_source.html#l01350">SetSelectedEntity()</a>.</p>
 
 </div>
 </div>
@@ -843,11 +1029,11 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_editor_layer_8cpp_source.html#l01371">1371</a> of file <a class="el" href="_editor_layer_8cpp_source.html">EditorLayer.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_editor_layer_8cpp_source.html#l01355">1355</a> of file <a class="el" href="_editor_layer_8cpp_source.html">EditorLayer.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="_editor_layer_8cpp_source.html#l01371">SetViewportTexture()</a>.</p>
+<p class="reference">References <a class="el" href="_editor_layer_8cpp_source.html#l01355">SetViewportTexture()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="main_8cpp_source.html#l00042">main()</a>, and <a class="el" href="_editor_layer_8cpp_source.html#l01371">SetViewportTexture()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="main_8cpp_source.html#l00061">main()</a>, and <a class="el" href="_editor_layer_8cpp_source.html#l01355">SetViewportTexture()</a>.</p>
 
 </div>
 </div>
@@ -866,11 +1052,11 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_editor_layer_8cpp_source.html#l01223">1223</a> of file <a class="el" href="_editor_layer_8cpp_source.html">EditorLayer.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_editor_layer_8cpp_source.html#l01193">1193</a> of file <a class="el" href="_editor_layer_8cpp_source.html">EditorLayer.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="_editor_layer_8cpp_source.html#l01223">Shutdown()</a>, <a class="el" href="_project_script_build_system_8cpp_source.html#l00200">NoJob::ProjectScriptBuildSystem::Shutdown()</a>, and <a class="el" href="_project_script_manager_8cpp_source.html#l00048">NoJob::ProjectScriptManager::Unload()</a>.</p>
+<p class="reference">References <a class="el" href="_editor_layer_8cpp_source.html#l01193">Shutdown()</a>, <a class="el" href="_project_script_build_system_8cpp_source.html#l00200">NoJob::ProjectScriptBuildSystem::Shutdown()</a>, and <a class="el" href="_project_script_manager_8cpp_source.html#l00049">NoJob::ProjectScriptManager::Unload()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="main_8cpp_source.html#l00042">main()</a>, and <a class="el" href="_editor_layer_8cpp_source.html#l01223">Shutdown()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="main_8cpp_source.html#l00061">main()</a>, and <a class="el" href="_editor_layer_8cpp_source.html#l01193">Shutdown()</a>.</p>
 
 </div>
 </div>

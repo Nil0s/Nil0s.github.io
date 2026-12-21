@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">NoJobEngine<span id="projectnumber">&#160;2.0.7</span>
+   <div id="projectname">NoJobEngine<span id="projectnumber">&#160;2.4</span>
    </div>
   </td>
  </tr>
@@ -115,66 +115,70 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('_window_8cpp_s
 <a href="_window_8cpp.html">Go to the documentation of this file.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#include &quot;<a class="code" href="_window_8h.html">Engine/Core/Window.h</a>&quot;</span></div>
 <div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="preprocessor">#include &quot;<a class="code" href="_open_g_l_context_8h.html">Engine/Platform/OpenGL/OpenGLContext.h</a>&quot;</span></div>
 <div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &lt;GLFW/glfw3.h&gt;</span></div>
-<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &lt;stdexcept&gt;</span></div>
-<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span> </div>
-<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespace_no_job.html">NoJob</a> {</div>
-<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="keyword">namespace </span>{ std::uint32_t s_WindowCount = 0; }</div>
-<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span> </div>
-<div class="foldopen" id="foldopen00009" data-start="{" data-end="}">
-<div class="line"><a id="l00009" name="l00009"></a><span class="lineno"><a class="line" href="class_no_job_1_1_window.html#ae51c68c8ff890060189205554c0a29b2">    9</a></span><a class="code hl_function" href="class_no_job_1_1_window.html#ae51c68c8ff890060189205554c0a29b2">Window::Window</a>(<span class="keyword">const</span> <a class="code hl_struct" href="struct_no_job_1_1_window_props.html">WindowProps</a>&amp; props) {</div>
-<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span>    <span class="keywordflow">if</span> (s_WindowCount == 0 &amp;&amp; glfwInit() != GLFW_TRUE)</div>
-<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span>        <span class="keywordflow">throw</span> std::runtime_error(<span class="stringliteral">&quot;NoJobEngine: GLFW initialization failed.&quot;</span>);</div>
-<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span> </div>
-<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span>    glfwWindowHint(GLFW_CONTEXT_VERSION_MAJOR, 4);</div>
-<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span>    glfwWindowHint(GLFW_CONTEXT_VERSION_MINOR, 6);</div>
-<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>    glfwWindowHint(GLFW_OPENGL_PROFILE, GLFW_OPENGL_CORE_PROFILE);</div>
-<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span> </div>
-<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>    m_Window = glfwCreateWindow(</div>
-<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>        <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(props.<a class="code hl_variable" href="struct_no_job_1_1_window_props.html#afa5dfb7823d1e460f14601da76b9b872">Width</a>),</div>
-<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>        <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(props.<a class="code hl_variable" href="struct_no_job_1_1_window_props.html#a66fe8dbc42049c704798a07c81d529d7">Height</a>),</div>
-<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>        props.<a class="code hl_variable" href="struct_no_job_1_1_window_props.html#adb1c6e471364bdd5615c7a1a6402a03c">Title</a>.c_str(), <span class="keyword">nullptr</span>, <span class="keyword">nullptr</span>);</div>
-<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span> </div>
-<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>    <span class="keywordflow">if</span> (!m_Window) {</div>
-<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>        <span class="keywordflow">if</span> (s_WindowCount == 0) glfwTerminate();</div>
-<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>        <span class="keywordflow">throw</span> std::runtime_error(<span class="stringliteral">&quot;NoJobEngine: window creation failed.&quot;</span>);</div>
-<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>    }</div>
-<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span> </div>
-<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>    ++s_WindowCount;</div>
-<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>    <a class="code hl_function" href="class_no_job_1_1_open_g_l_context.html#a68042eceae842e5e4bc17ef8b7b3f25d">OpenGLContext::Init</a>(m_Window);</div>
-<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>    glfwSwapInterval(1);</div>
-<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>}</div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &quot;<a class="code" href="_application_icon_8h.html">Engine/Core/ApplicationIcon.h</a>&quot;</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &lt;stdexcept&gt;</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span> </div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespace_no_job.html">NoJob</a> {</div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="keyword">namespace </span>{ std::uint32_t s_WindowCount = 0; }</div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span> </div>
+<div class="foldopen" id="foldopen00010" data-start="{" data-end="}">
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno"><a class="line" href="class_no_job_1_1_window.html#ae51c68c8ff890060189205554c0a29b2">   10</a></span><a class="code hl_function" href="class_no_job_1_1_window.html#ae51c68c8ff890060189205554c0a29b2">Window::Window</a>(<span class="keyword">const</span> <a class="code hl_struct" href="struct_no_job_1_1_window_props.html">WindowProps</a>&amp; props) {</div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span>    <span class="keywordflow">if</span> (s_WindowCount == 0 &amp;&amp; glfwInit() != GLFW_TRUE)</div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span>        <span class="keywordflow">throw</span> std::runtime_error(<span class="stringliteral">&quot;NoJobEngine: GLFW initialization failed.&quot;</span>);</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span> </div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span>    glfwWindowHint(GLFW_CONTEXT_VERSION_MAJOR, 4);</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>    glfwWindowHint(GLFW_CONTEXT_VERSION_MINOR, 6);</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>    glfwWindowHint(GLFW_OPENGL_PROFILE, GLFW_OPENGL_CORE_PROFILE);</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span> </div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>    m_Window = glfwCreateWindow(</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>        <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(props.<a class="code hl_variable" href="struct_no_job_1_1_window_props.html#afa5dfb7823d1e460f14601da76b9b872">Width</a>),</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>        <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(props.<a class="code hl_variable" href="struct_no_job_1_1_window_props.html#a66fe8dbc42049c704798a07c81d529d7">Height</a>),</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>        props.<a class="code hl_variable" href="struct_no_job_1_1_window_props.html#adb1c6e471364bdd5615c7a1a6402a03c">Title</a>.c_str(), <span class="keyword">nullptr</span>, <span class="keyword">nullptr</span>);</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span> </div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>    <span class="keywordflow">if</span> (!m_Window) {</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>        <span class="keywordflow">if</span> (s_WindowCount == 0) glfwTerminate();</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>        <span class="keywordflow">throw</span> std::runtime_error(<span class="stringliteral">&quot;NoJobEngine: window creation failed.&quot;</span>);</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>    }</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span> </div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>    <a class="code hl_function" href="namespace_no_job.html#a724a76a0c49eabf9a209afe45d944e9d">ApplyApplicationIcon</a>(m_Window);</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>    ++s_WindowCount;</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>    <a class="code hl_function" href="class_no_job_1_1_open_g_l_context.html#a68042eceae842e5e4bc17ef8b7b3f25d">OpenGLContext::Init</a>(m_Window);</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>    glfwSwapInterval(1);</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>}</div>
 </div>
-<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span> </div>
-<div class="foldopen" id="foldopen00032" data-start="{" data-end="}">
-<div class="line"><a id="l00032" name="l00032"></a><span class="lineno"><a class="line" href="class_no_job_1_1_window.html#ab14b877bc6e0831e065a2514b1628d06">   32</a></span><a class="code hl_function" href="class_no_job_1_1_window.html#ab14b877bc6e0831e065a2514b1628d06">Window::~Window</a>() {</div>
-<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>    <span class="keywordflow">if</span> (!m_Window) <span class="keywordflow">return</span>;</div>
-<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>    glfwDestroyWindow(m_Window);</div>
-<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>    m_Window = <span class="keyword">nullptr</span>;</div>
-<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>    <span class="keywordflow">if</span> (--s_WindowCount == 0) glfwTerminate();</div>
-<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>}</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span> </div>
+<div class="foldopen" id="foldopen00034" data-start="{" data-end="}">
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno"><a class="line" href="class_no_job_1_1_window.html#ab14b877bc6e0831e065a2514b1628d06">   34</a></span><a class="code hl_function" href="class_no_job_1_1_window.html#ab14b877bc6e0831e065a2514b1628d06">Window::~Window</a>() {</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>    <span class="keywordflow">if</span> (!m_Window) <span class="keywordflow">return</span>;</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>    glfwDestroyWindow(m_Window);</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>    m_Window = <span class="keyword">nullptr</span>;</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>    <span class="keywordflow">if</span> (--s_WindowCount == 0) glfwTerminate();</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>}</div>
 </div>
-<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span> </div>
-<div class="foldopen" id="foldopen00039" data-start="{" data-end="}">
-<div class="line"><a id="l00039" name="l00039"></a><span class="lineno"><a class="line" href="class_no_job_1_1_window.html#ae7709157dc37153b2d88bf025f21dac0">   39</a></span><span class="keywordtype">bool</span> <a class="code hl_function" href="class_no_job_1_1_window.html#ae7709157dc37153b2d88bf025f21dac0">Window::ShouldClose</a>()<span class="keyword"> const </span>{</div>
-<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>    <span class="keywordflow">return</span> glfwWindowShouldClose(m_Window) == GLFW_TRUE;</div>
-<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>}</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span> </div>
+<div class="foldopen" id="foldopen00041" data-start="{" data-end="}">
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno"><a class="line" href="class_no_job_1_1_window.html#ae7709157dc37153b2d88bf025f21dac0">   41</a></span><span class="keywordtype">bool</span> <a class="code hl_function" href="class_no_job_1_1_window.html#ae7709157dc37153b2d88bf025f21dac0">Window::ShouldClose</a>()<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>    <span class="keywordflow">return</span> glfwWindowShouldClose(m_Window) == GLFW_TRUE;</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>}</div>
 </div>
-<div class="line"><a id="l00042" name="l00042"></a><span class="lineno"><a class="line" href="class_no_job_1_1_window.html#a96d2c1567e0b2f34268f7dfe421c65d9">   42</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="class_no_job_1_1_window.html#a96d2c1567e0b2f34268f7dfe421c65d9">Window::PollEvents</a>()<span class="keyword"> const </span>{ glfwPollEvents(); }</div>
-<div class="line"><a id="l00043" name="l00043"></a><span class="lineno"><a class="line" href="class_no_job_1_1_window.html#a215b3d6c798674ef858282a36d8d8390">   43</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="class_no_job_1_1_window.html#a215b3d6c798674ef858282a36d8d8390">Window::SwapBuffers</a>()<span class="keyword"> const </span>{ glfwSwapBuffers(m_Window); }</div>
-<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>}</div>
-<div class="ttc" id="a_open_g_l_context_8h_html"><div class="ttname"><a href="_open_g_l_context_8h.html">OpenGLContext.h</a></div></div>
-<div class="ttc" id="a_window_8h_html"><div class="ttname"><a href="_window_8h.html">Window.h</a></div></div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno"><a class="line" href="class_no_job_1_1_window.html#a96d2c1567e0b2f34268f7dfe421c65d9">   44</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="class_no_job_1_1_window.html#a96d2c1567e0b2f34268f7dfe421c65d9">Window::PollEvents</a>()<span class="keyword"> const </span>{ glfwPollEvents(); }</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno"><a class="line" href="class_no_job_1_1_window.html#a215b3d6c798674ef858282a36d8d8390">   45</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="class_no_job_1_1_window.html#a215b3d6c798674ef858282a36d8d8390">Window::SwapBuffers</a>()<span class="keyword"> const </span>{ glfwSwapBuffers(m_Window); }</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>}</div>
+<div class="ttc" id="a_application_icon_8h_html"><div class="ttname"><a href="_application_icon_8h.html">ApplicationIcon.h</a></div><div class="ttdoc">Apply the embedded NoJobEngine logo to native app windows.</div></div>
+<div class="ttc" id="a_open_g_l_context_8h_html"><div class="ttname"><a href="_open_g_l_context_8h.html">OpenGLContext.h</a></div><div class="ttdoc">OpenGLContext declarations for the OpenGL Backend subsystem.</div></div>
+<div class="ttc" id="a_window_8h_html"><div class="ttname"><a href="_window_8h.html">Window.h</a></div><div class="ttdoc">Window declarations for the Core subsystem.</div></div>
 <div class="ttc" id="aclass_no_job_1_1_open_g_l_context_html_a68042eceae842e5e4bc17ef8b7b3f25d"><div class="ttname"><a href="class_no_job_1_1_open_g_l_context.html#a68042eceae842e5e4bc17ef8b7b3f25d">NoJob::OpenGLContext::Init</a></div><div class="ttdeci">static void Init(GLFWwindow *window)</div><div class="ttdef"><b>Definition</b> <a href="_open_g_l_context_8cpp_source.html#l00008">OpenGLContext.cpp:8</a></div></div>
-<div class="ttc" id="aclass_no_job_1_1_window_html_a215b3d6c798674ef858282a36d8d8390"><div class="ttname"><a href="class_no_job_1_1_window.html#a215b3d6c798674ef858282a36d8d8390">NoJob::Window::SwapBuffers</a></div><div class="ttdeci">void SwapBuffers() const</div><div class="ttdef"><b>Definition</b> <a href="#l00043">Window.cpp:43</a></div></div>
-<div class="ttc" id="aclass_no_job_1_1_window_html_a96d2c1567e0b2f34268f7dfe421c65d9"><div class="ttname"><a href="class_no_job_1_1_window.html#a96d2c1567e0b2f34268f7dfe421c65d9">NoJob::Window::PollEvents</a></div><div class="ttdeci">void PollEvents() const</div><div class="ttdef"><b>Definition</b> <a href="#l00042">Window.cpp:42</a></div></div>
-<div class="ttc" id="aclass_no_job_1_1_window_html_ab14b877bc6e0831e065a2514b1628d06"><div class="ttname"><a href="class_no_job_1_1_window.html#ab14b877bc6e0831e065a2514b1628d06">NoJob::Window::~Window</a></div><div class="ttdeci">~Window()</div><div class="ttdef"><b>Definition</b> <a href="#l00032">Window.cpp:32</a></div></div>
-<div class="ttc" id="aclass_no_job_1_1_window_html_ae51c68c8ff890060189205554c0a29b2"><div class="ttname"><a href="class_no_job_1_1_window.html#ae51c68c8ff890060189205554c0a29b2">NoJob::Window::Window</a></div><div class="ttdeci">Window(const WindowProps &amp;props)</div><div class="ttdef"><b>Definition</b> <a href="#l00009">Window.cpp:9</a></div></div>
-<div class="ttc" id="aclass_no_job_1_1_window_html_ae7709157dc37153b2d88bf025f21dac0"><div class="ttname"><a href="class_no_job_1_1_window.html#ae7709157dc37153b2d88bf025f21dac0">NoJob::Window::ShouldClose</a></div><div class="ttdeci">bool ShouldClose() const</div><div class="ttdef"><b>Definition</b> <a href="#l00039">Window.cpp:39</a></div></div>
-<div class="ttc" id="anamespace_no_job_html"><div class="ttname"><a href="namespace_no_job.html">NoJob</a></div><div class="ttdef"><b>Definition</b> <a href="_b_t_action_node_8h_source.html#l00008">BTActionNode.h:8</a></div></div>
-<div class="ttc" id="astruct_no_job_1_1_window_props_html"><div class="ttname"><a href="struct_no_job_1_1_window_props.html">NoJob::WindowProps</a></div><div class="ttdef"><b>Definition</b> <a href="_window_8h_source.html#l00007">Window.h:7</a></div></div>
-<div class="ttc" id="astruct_no_job_1_1_window_props_html_a66fe8dbc42049c704798a07c81d529d7"><div class="ttname"><a href="struct_no_job_1_1_window_props.html#a66fe8dbc42049c704798a07c81d529d7">NoJob::WindowProps::Height</a></div><div class="ttdeci">std::uint32_t Height</div><div class="ttdef"><b>Definition</b> <a href="_window_8h_source.html#l00010">Window.h:10</a></div></div>
-<div class="ttc" id="astruct_no_job_1_1_window_props_html_adb1c6e471364bdd5615c7a1a6402a03c"><div class="ttname"><a href="struct_no_job_1_1_window_props.html#adb1c6e471364bdd5615c7a1a6402a03c">NoJob::WindowProps::Title</a></div><div class="ttdeci">std::string Title</div><div class="ttdef"><b>Definition</b> <a href="_window_8h_source.html#l00008">Window.h:8</a></div></div>
-<div class="ttc" id="astruct_no_job_1_1_window_props_html_afa5dfb7823d1e460f14601da76b9b872"><div class="ttname"><a href="struct_no_job_1_1_window_props.html#afa5dfb7823d1e460f14601da76b9b872">NoJob::WindowProps::Width</a></div><div class="ttdeci">std::uint32_t Width</div><div class="ttdef"><b>Definition</b> <a href="_window_8h_source.html#l00009">Window.h:9</a></div></div>
+<div class="ttc" id="aclass_no_job_1_1_window_html_a215b3d6c798674ef858282a36d8d8390"><div class="ttname"><a href="class_no_job_1_1_window.html#a215b3d6c798674ef858282a36d8d8390">NoJob::Window::SwapBuffers</a></div><div class="ttdeci">void SwapBuffers() const</div><div class="ttdef"><b>Definition</b> <a href="#l00045">Window.cpp:45</a></div></div>
+<div class="ttc" id="aclass_no_job_1_1_window_html_a96d2c1567e0b2f34268f7dfe421c65d9"><div class="ttname"><a href="class_no_job_1_1_window.html#a96d2c1567e0b2f34268f7dfe421c65d9">NoJob::Window::PollEvents</a></div><div class="ttdeci">void PollEvents() const</div><div class="ttdef"><b>Definition</b> <a href="#l00044">Window.cpp:44</a></div></div>
+<div class="ttc" id="aclass_no_job_1_1_window_html_ab14b877bc6e0831e065a2514b1628d06"><div class="ttname"><a href="class_no_job_1_1_window.html#ab14b877bc6e0831e065a2514b1628d06">NoJob::Window::~Window</a></div><div class="ttdeci">~Window()</div><div class="ttdef"><b>Definition</b> <a href="#l00034">Window.cpp:34</a></div></div>
+<div class="ttc" id="aclass_no_job_1_1_window_html_ae51c68c8ff890060189205554c0a29b2"><div class="ttname"><a href="class_no_job_1_1_window.html#ae51c68c8ff890060189205554c0a29b2">NoJob::Window::Window</a></div><div class="ttdeci">Window(const WindowProps &amp;props)</div><div class="ttdef"><b>Definition</b> <a href="#l00010">Window.cpp:10</a></div></div>
+<div class="ttc" id="aclass_no_job_1_1_window_html_ae7709157dc37153b2d88bf025f21dac0"><div class="ttname"><a href="class_no_job_1_1_window.html#ae7709157dc37153b2d88bf025f21dac0">NoJob::Window::ShouldClose</a></div><div class="ttdeci">bool ShouldClose() const</div><div class="ttdef"><b>Definition</b> <a href="#l00041">Window.cpp:41</a></div></div>
+<div class="ttc" id="anamespace_no_job_html"><div class="ttname"><a href="namespace_no_job.html">NoJob</a></div><div class="ttdef"><b>Definition</b> <a href="_b_t_action_node_8h_source.html#l00013">BTActionNode.h:13</a></div></div>
+<div class="ttc" id="anamespace_no_job_html_a724a76a0c49eabf9a209afe45d944e9d"><div class="ttname"><a href="namespace_no_job.html#a724a76a0c49eabf9a209afe45d944e9d">NoJob::ApplyApplicationIcon</a></div><div class="ttdeci">void ApplyApplicationIcon(GLFWwindow *window)</div><div class="ttdoc">Set taskbar/title-bar icons from executable resources without external image paths.</div><div class="ttdef"><b>Definition</b> <a href="_application_icon_8h_source.html#l00015">ApplicationIcon.h:15</a></div></div>
+<div class="ttc" id="astruct_no_job_1_1_window_props_html"><div class="ttname"><a href="struct_no_job_1_1_window_props.html">NoJob::WindowProps</a></div><div class="ttdef"><b>Definition</b> <a href="_window_8h_source.html#l00012">Window.h:12</a></div></div>
+<div class="ttc" id="astruct_no_job_1_1_window_props_html_a66fe8dbc42049c704798a07c81d529d7"><div class="ttname"><a href="struct_no_job_1_1_window_props.html#a66fe8dbc42049c704798a07c81d529d7">NoJob::WindowProps::Height</a></div><div class="ttdeci">std::uint32_t Height</div><div class="ttdef"><b>Definition</b> <a href="_window_8h_source.html#l00015">Window.h:15</a></div></div>
+<div class="ttc" id="astruct_no_job_1_1_window_props_html_adb1c6e471364bdd5615c7a1a6402a03c"><div class="ttname"><a href="struct_no_job_1_1_window_props.html#adb1c6e471364bdd5615c7a1a6402a03c">NoJob::WindowProps::Title</a></div><div class="ttdeci">std::string Title</div><div class="ttdef"><b>Definition</b> <a href="_window_8h_source.html#l00013">Window.h:13</a></div></div>
+<div class="ttc" id="astruct_no_job_1_1_window_props_html_afa5dfb7823d1e460f14601da76b9b872"><div class="ttname"><a href="struct_no_job_1_1_window_props.html#afa5dfb7823d1e460f14601da76b9b872">NoJob::WindowProps::Width</a></div><div class="ttdeci">std::uint32_t Width</div><div class="ttdef"><b>Definition</b> <a href="_window_8h_source.html#l00014">Window.h:14</a></div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 </div><!-- container -->

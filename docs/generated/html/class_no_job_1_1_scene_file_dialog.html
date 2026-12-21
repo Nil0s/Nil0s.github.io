@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">NoJobEngine<span id="projectnumber">&#160;2.1.0</span>
+   <div id="projectname">NoJobEngine<span id="projectnumber">&#160;2.4</span>
    </div>
   </td>
  </tr>
@@ -117,6 +117,10 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('class_no_job_1
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
+<tr class="memitem:a75169af29c45c33c835745aeb2270d54" id="r_a75169af29c45c33c835745aeb2270d54"><td class="memItemLeft">static <a class="el" href="namespace_no_job.html#a6c9a5fa06d8546491730ea6f409bd279">SceneSaveChoice</a>&#160;</td><td class="memItemRight"><a class="el" href="#a75169af29c45c33c835745aeb2270d54">ConfirmSceneReplacement</a> ()</td></tr>
+<tr class="memdesc:a75169af29c45c33c835745aeb2270d54"><td class="mdescLeft">&#160;</td><td class="mdescRight">Offer Save, Discard or Cancel before replacing an edited scene.  <br /></td></tr>
+<tr class="memitem:adb759b28a7e8972056db1d862cb2aa66" id="r_adb759b28a7e8972056db1d862cb2aa66"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#adb759b28a7e8972056db1d862cb2aa66">ShowSaveError</a> ()</td></tr>
+<tr class="memdesc:adb759b28a7e8972056db1d862cb2aa66"><td class="mdescLeft">&#160;</td><td class="mdescRight">Explain a failed scene write while retaining the active document.  <br /></td></tr>
 <tr class="memitem:ae2f866fa990dd08fc24039d91478b40e" id="r_ae2f866fa990dd08fc24039d91478b40e"><td class="memItemLeft">static std::filesystem::path&#160;</td><td class="memItemRight"><a class="el" href="#ae2f866fa990dd08fc24039d91478b40e">Open</a> (const std::filesystem::path &amp;initialDirectory)</td></tr>
 <tr class="memitem:a3ff1cfce670148f38d414f76da8d63c7" id="r_a3ff1cfce670148f38d414f76da8d63c7"><td class="memItemLeft">static std::filesystem::path&#160;</td><td class="memItemRight"><a class="el" href="#a3ff1cfce670148f38d414f76da8d63c7">OpenNeuralPolicy</a> (const std::filesystem::path &amp;initialDirectory)</td></tr>
 <tr class="memdesc:a3ff1cfce670148f38d414f76da8d63c7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Select an existing neural policy without requiring an asset name.  <br /></td></tr>
@@ -124,8 +128,41 @@ Static Public Member Functions</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock">
-<p class="definition">Definition at line <a class="el" href="_scene_file_dialog_8h_source.html#l00011">11</a> of file <a class="el" href="_scene_file_dialog_8h_source.html">SceneFileDialog.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_scene_file_dialog_8h_source.html#l00013">13</a> of file <a class="el" href="_scene_file_dialog_8h_source.html">SceneFileDialog.h</a>.</p>
 </div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
+<a id="a75169af29c45c33c835745aeb2270d54" name="a75169af29c45c33c835745aeb2270d54"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a75169af29c45c33c835745aeb2270d54">&#9670;&#160;</a></span>ConfirmSceneReplacement()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespace_no_job.html#a6c9a5fa06d8546491730ea6f409bd279">SceneSaveChoice</a> NoJob::SceneFileDialog::ConfirmSceneReplacement </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Offer Save, Discard or Cancel before replacing an edited scene. </p>
+
+<p class="definition">Definition at line <a class="el" href="_scene_file_dialog_8cpp_source.html#l00041">41</a> of file <a class="el" href="_scene_file_dialog_8cpp_source.html">SceneFileDialog.cpp</a>.</p>
+
+<p class="reference">References <a class="el" href="_scene_file_dialog_8h_source.html#l00012">NoJob::Cancel</a>, <a class="el" href="_scene_file_dialog_8h_source.html#l00012">NoJob::Discard</a>, and <a class="el" href="_scene_file_dialog_8h_source.html#l00012">NoJob::Save</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="main_8cpp_source.html#l00061">main()</a>.</p>
+
+</div>
+</div>
 <a id="ae2f866fa990dd08fc24039d91478b40e" name="ae2f866fa990dd08fc24039d91478b40e"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ae2f866fa990dd08fc24039d91478b40e">&#9670;&#160;</a></span>Open()</h2>
 
@@ -149,9 +186,9 @@ Static Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_scene_file_dialog_8cpp_source.html#l00041">41</a> of file <a class="el" href="_scene_file_dialog_8cpp_source.html">SceneFileDialog.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_scene_file_dialog_8cpp_source.html#l00061">61</a> of file <a class="el" href="_scene_file_dialog_8cpp_source.html">SceneFileDialog.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="main_8cpp_source.html#l00042">main()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="main_8cpp_source.html#l00061">main()</a>.</p>
 
 </div>
 </div>
@@ -180,9 +217,9 @@ Static Public Member Functions</h2></td></tr>
 
 <p>Select an existing neural policy without requiring an asset name. </p>
 
-<p class="definition">Definition at line <a class="el" href="_scene_file_dialog_8cpp_source.html#l00052">52</a> of file <a class="el" href="_scene_file_dialog_8cpp_source.html">SceneFileDialog.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_scene_file_dialog_8cpp_source.html#l00072">72</a> of file <a class="el" href="_scene_file_dialog_8cpp_source.html">SceneFileDialog.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_reinforcement_panel_8cpp_source.html#l00166">NoJob::ReinforcementPanel::Draw()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_reinforcement_panel_8cpp_source.html#l00177">NoJob::ReinforcementPanel::Draw()</a>.</p>
 
 </div>
 </div>
@@ -209,9 +246,40 @@ Static Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_scene_file_dialog_8cpp_source.html#l00063">63</a> of file <a class="el" href="_scene_file_dialog_8cpp_source.html">SceneFileDialog.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_scene_file_dialog_8cpp_source.html#l00083">83</a> of file <a class="el" href="_scene_file_dialog_8cpp_source.html">SceneFileDialog.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="main_8cpp_source.html#l00042">main()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="main_8cpp_source.html#l00061">main()</a>.</p>
+
+</div>
+</div>
+<a id="adb759b28a7e8972056db1d862cb2aa66" name="adb759b28a7e8972056db1d862cb2aa66"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adb759b28a7e8972056db1d862cb2aa66">&#9670;&#160;</a></span>ShowSaveError()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void NoJob::SceneFileDialog::ShowSaveError </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Explain a failed scene write while retaining the active document. </p>
+
+<p class="definition">Definition at line <a class="el" href="_scene_file_dialog_8cpp_source.html#l00053">53</a> of file <a class="el" href="_scene_file_dialog_8cpp_source.html">SceneFileDialog.cpp</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="main_8cpp_source.html#l00061">main()</a>.</p>
 
 </div>
 </div>

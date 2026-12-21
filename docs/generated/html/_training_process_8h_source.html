@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">NoJobEngine<span id="projectnumber">&#160;2.1.0</span>
+   <div id="projectname">NoJobEngine<span id="projectnumber">&#160;2.4</span>
    </div>
   </td>
  </tr>
@@ -136,9 +136,9 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('_training_proc
 <div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span><span class="preprocessor">#ifdef _WIN32</span></div>
 <div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>    <span class="keywordtype">wchar_t</span> module[32768]{};GetModuleFileNameW(<span class="keyword">nullptr</span>,module,32768);</div>
 <div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>    <span class="keyword">const</span> std::vector&lt;std::filesystem::path&gt; candidates={</div>
-<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>        root/<span class="stringliteral">&quot;out/build/trainer-release/NoJobTrainer.exe&quot;</span>,std::filesystem::path(module).parent_path()/<span class="stringliteral">&quot;NoJobTrainer.exe&quot;</span>,root/<span class="stringliteral">&quot;out/build/x64-Debug/NoJobTrainer.exe&quot;</span>};</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>        std::filesystem::path(module).parent_path()/<span class="stringliteral">&quot;NJETrainer.exe&quot;</span>,root/<span class="stringliteral">&quot;NJETrainer.exe&quot;</span>,std::filesystem::path(module).parent_path()/<span class="stringliteral">&quot;NoJobTrainer.exe&quot;</span>,root/<span class="stringliteral">&quot;NoJobTrainer.exe&quot;</span>,root/<span class="stringliteral">&quot;out/build/trainer-release/NoJobTrainer.exe&quot;</span>,root/<span class="stringliteral">&quot;out/build/x64-Debug/NoJobTrainer.exe&quot;</span>};</div>
 <div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>    std::filesystem::path executable;<span class="keywordflow">for</span>(<span class="keyword">const</span> <span class="keyword">auto</span>&amp;p:candidates)<span class="keywordflow">if</span>(std::filesystem::is_regular_file(p)){executable=p;<span class="keywordflow">break</span>;}</div>
-<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>    <span class="keywordflow">if</span>(executable.empty()){error=<span class="stringliteral">&quot;NoJobTrainer.exe is missing. Build the NoJobTrainer target first.&quot;</span>;<span class="keywordflow">return</span> <span class="keyword">false</span>;}</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>    <span class="keywordflow">if</span>(executable.empty()){error=<span class="stringliteral">&quot;The trainer executable is missing. Keep NJETrainer.exe beside the editor or build the NoJobTrainer target.&quot;</span>;<span class="keywordflow">return</span> <span class="keyword">false</span>;}</div>
 <div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>    std::wstring command=QuoteTrainingArgument(executable.wstring())+L<span class="stringliteral">&quot; --project &quot;</span>+QuoteTrainingArgument(root.wstring())+(task==0?L<span class="stringliteral">&quot; --task tracking&quot;</span>:L<span class="stringliteral">&quot; --task obstacle&quot;</span>);</div>
 <div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>    STARTUPINFOW startup{};startup.cb=<span class="keyword">sizeof</span>(startup);startup.dwFlags=STARTF_USESHOWWINDOW;startup.wShowWindow=SW_SHOWNORMAL;</div>
 <div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>    PROCESS_INFORMATION process{};</div>
@@ -152,7 +152,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('_training_proc
 <div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>}</div>
 </div>
 <div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>}</div>
-<div class="ttc" id="anamespace_no_job_1_1_r_l_html"><div class="ttname"><a href="namespace_no_job_1_1_r_l.html">NoJob::RL</a></div><div class="ttdef"><b>Definition</b> <a href="_obstacle_arena_8h_source.html#l00005">ObstacleArena.h:5</a></div></div>
+<div class="ttc" id="anamespace_no_job_1_1_r_l_html"><div class="ttname"><a href="namespace_no_job_1_1_r_l.html">NoJob::RL</a></div><div class="ttdef"><b>Definition</b> <a href="_curriculum_8h_source.html#l00012">Curriculum.h:12</a></div></div>
 <div class="ttc" id="anamespace_no_job_1_1_r_l_html_af7cc3dc77f6d1104dfeb1616f2010045"><div class="ttname"><a href="namespace_no_job_1_1_r_l.html#af7cc3dc77f6d1104dfeb1616f2010045">NoJob::RL::LaunchTrainingWindow</a></div><div class="ttdeci">bool LaunchTrainingWindow(const std::filesystem::path &amp;root, std::string &amp;error, int task=1)</div><div class="ttdoc">Start a visible independent process with its project directory captured.</div><div class="ttdef"><b>Definition</b> <a href="#l00022">TrainingProcess.h:22</a></div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->

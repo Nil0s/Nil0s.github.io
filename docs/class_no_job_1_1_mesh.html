@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">NoJobEngine<span id="projectnumber">&#160;2.0.7</span>
+   <div id="projectname">NoJobEngine<span id="projectnumber">&#160;2.4</span>
    </div>
   </td>
  </tr>
@@ -119,6 +119,8 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('class_no_job_1
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a58d7e73c9d49d758f293407a479f0a7e" id="r_a58d7e73c9d49d758f293407a479f0a7e"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a58d7e73c9d49d758f293407a479f0a7e">Mesh</a> (const std::vector&lt; <a class="el" href="struct_no_job_1_1_mesh_vertex.html">MeshVertex</a> &gt; &amp;vertices, const std::vector&lt; std::uint32_t &gt; &amp;indices)</td></tr>
 <tr class="memitem:a3bd1cab53ad1bf6bd4758542b35d8353" id="r_a3bd1cab53ad1bf6bd4758542b35d8353"><td class="memItemLeft">const std::shared_ptr&lt; <a class="el" href="class_no_job_1_1_vertex_array.html">VertexArray</a> &gt; &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a3bd1cab53ad1bf6bd4758542b35d8353">GetVertexArray</a> () const</td></tr>
+<tr class="memitem:a3a54658404903133ac288f3b5f5d9469" id="r_a3a54658404903133ac288f3b5f5d9469"><td class="memItemLeft"><a class="el" href="namespace_no_job.html#a1513aff2aba5e97ac7a77cded2c78413">PrimitiveType</a>&#160;</td><td class="memItemRight"><a class="el" href="#a3a54658404903133ac288f3b5f5d9469">GetPrimitiveType</a> () const</td></tr>
+<tr class="memitem:aa79741d564f338f3261399324512934b" id="r_aa79741d564f338f3261399324512934b"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#aa79741d564f338f3261399324512934b">IsPrimitive</a> () const</td></tr>
 <tr class="memitem:af3b18c34d87dfd9ee7151aa774fa64a6" id="r_af3b18c34d87dfd9ee7151aa774fa64a6"><td class="memItemLeft">const std::vector&lt; <a class="el" href="struct_no_job_1_1_submesh.html">Submesh</a> &gt; &amp;&#160;</td><td class="memItemRight"><a class="el" href="#af3b18c34d87dfd9ee7151aa774fa64a6">GetSubmeshes</a> () const</td></tr>
 <tr class="memitem:aa3fec0741d2471b3ea7f3e794105ed7e" id="r_aa3fec0741d2471b3ea7f3e794105ed7e"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aa3fec0741d2471b3ea7f3e794105ed7e">SetSubmeshes</a> (std::vector&lt; <a class="el" href="struct_no_job_1_1_submesh.html">Submesh</a> &gt; submeshes)</td></tr>
 <tr class="memitem:ac4b58a87cb0312b06e99570f22460d65" id="r_ac4b58a87cb0312b06e99570f22460d65"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ac4b58a87cb0312b06e99570f22460d65">HasSkinning</a> () const</td></tr>
@@ -127,12 +129,13 @@ Public Member Functions</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
 <tr class="memitem:a0d4447a4bd82fecadd9fda35fae32639" id="r_a0d4447a4bd82fecadd9fda35fae32639"><td class="memItemLeft">static std::shared_ptr&lt; <a class="el" href="#a58d7e73c9d49d758f293407a479f0a7e">Mesh</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a0d4447a4bd82fecadd9fda35fae32639">CreateCube</a> ()</td></tr>
+<tr class="memitem:ad2f7c15273d19d495b1a0a385c70c0db" id="r_ad2f7c15273d19d495b1a0a385c70c0db"><td class="memItemLeft">static std::shared_ptr&lt; <a class="el" href="#a58d7e73c9d49d758f293407a479f0a7e">Mesh</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#ad2f7c15273d19d495b1a0a385c70c0db">CreatePrimitive</a> (<a class="el" href="namespace_no_job.html#a1513aff2aba5e97ac7a77cded2c78413">PrimitiveType</a> type)</td></tr>
 <tr class="memitem:a51ee780c20d9bd13cc00189f13739e37" id="r_a51ee780c20d9bd13cc00189f13739e37"><td class="memItemLeft">static std::shared_ptr&lt; <a class="el" href="#a58d7e73c9d49d758f293407a479f0a7e">Mesh</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a51ee780c20d9bd13cc00189f13739e37">LoadOBJ</a> (const std::filesystem::path &amp;path)</td></tr>
 <tr class="memitem:a98f7980e095622a380a2ff58b1494597" id="r_a98f7980e095622a380a2ff58b1494597"><td class="memItemLeft">static std::shared_ptr&lt; <a class="el" href="#a58d7e73c9d49d758f293407a479f0a7e">Mesh</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a98f7980e095622a380a2ff58b1494597">LoadModel</a> (const std::filesystem::path &amp;path)</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock">
-<p class="definition">Definition at line <a class="el" href="_mesh_8h_source.html#l00037">37</a> of file <a class="el" href="_mesh_8h_source.html">Mesh.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_mesh_8h_source.html#l00039">39</a> of file <a class="el" href="_mesh_8h_source.html">Mesh.h</a>.</p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a58d7e73c9d49d758f293407a479f0a7e" name="a58d7e73c9d49d758f293407a479f0a7e"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a58d7e73c9d49d758f293407a479f0a7e">&#9670;&#160;</a></span>Mesh()</h2>
@@ -185,7 +188,67 @@ Static Public Member Functions</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="_mesh_8cpp_source.html#l00167">167</a> of file <a class="el" href="_mesh_8cpp_source.html">Mesh.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="main_8cpp_source.html#l00042">main()</a>.</p>
+<p class="reference">References <a class="el" href="_mesh_8h_source.html#l00037">NoJob::Cube</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="_mesh_8cpp_source.html#l00206">CreatePrimitive()</a>, and <a class="el" href="main_8cpp_source.html#l00061">main()</a>.</p>
+
+</div>
+</div>
+<a id="ad2f7c15273d19d495b1a0a385c70c0db" name="ad2f7c15273d19d495b1a0a385c70c0db"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad2f7c15273d19d495b1a0a385c70c0db">&#9670;&#160;</a></span>CreatePrimitive()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::shared_ptr&lt; <a class="el" href="#a58d7e73c9d49d758f293407a479f0a7e">Mesh</a> &gt; NoJob::Mesh::CreatePrimitive </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="namespace_no_job.html#a1513aff2aba5e97ac7a77cded2c78413">PrimitiveType</a></td>          <td class="paramname"><span class="paramname"><em>type</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="_mesh_8cpp_source.html#l00206">206</a> of file <a class="el" href="_mesh_8cpp_source.html">Mesh.cpp</a>.</p>
+
+<p class="reference">References <a class="el" href="_mesh_8h_source.html#l00037">NoJob::Capsule</a>, <a class="el" href="_mesh_8cpp_source.html#l00167">CreateCube()</a>, <a class="el" href="_mesh_8h_source.html#l00037">NoJob::Cube</a>, <a class="el" href="_mesh_8h_source.html#l00037">NoJob::Cylinder</a>, <a class="el" href="_mesh_8h_source.html#l00022">NoJob::MeshVertex::Normal</a>, <a class="el" href="_mesh_8h_source.html#l00037">NoJob::Plane</a>, <a class="el" href="_mesh_8h_source.html#l00021">NoJob::MeshVertex::Position</a>, <a class="el" href="_mesh_8h_source.html#l00037">NoJob::Quad</a>, <a class="el" href="_mesh_8h_source.html#l00037">NoJob::Sphere</a>, and <a class="el" href="_mesh_8h_source.html#l00023">NoJob::MeshVertex::TexCoord</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="_scene_serializer_8cpp_source.html#l00506">NoJob::SceneSerializer::Load()</a>.</p>
+
+</div>
+</div>
+<a id="a3a54658404903133ac288f3b5f5d9469" name="a3a54658404903133ac288f3b5f5d9469"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3a54658404903133ac288f3b5f5d9469">&#9670;&#160;</a></span>GetPrimitiveType()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespace_no_job.html#a1513aff2aba5e97ac7a77cded2c78413">PrimitiveType</a> NoJob::Mesh::GetPrimitiveType </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="_mesh_8h_source.html#l00052">52</a> of file <a class="el" href="_mesh_8h_source.html">Mesh.h</a>.</p>
 
 </div>
 </div>
@@ -212,7 +275,7 @@ Static Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_mesh_8h_source.html#l00052">52</a> of file <a class="el" href="_mesh_8h_source.html">Mesh.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_mesh_8h_source.html#l00057">57</a> of file <a class="el" href="_mesh_8h_source.html">Mesh.h</a>.</p>
 
 </div>
 </div>
@@ -239,7 +302,7 @@ Static Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_mesh_8h_source.html#l00043">43</a> of file <a class="el" href="_mesh_8h_source.html">Mesh.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_mesh_8h_source.html#l00045">45</a> of file <a class="el" href="_mesh_8h_source.html">Mesh.h</a>.</p>
 
 </div>
 </div>
@@ -266,7 +329,34 @@ Static Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_mesh_8h_source.html#l00054">54</a> of file <a class="el" href="_mesh_8h_source.html">Mesh.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_mesh_8h_source.html#l00059">59</a> of file <a class="el" href="_mesh_8h_source.html">Mesh.h</a>.</p>
+
+</div>
+</div>
+<a id="aa79741d564f338f3261399324512934b" name="aa79741d564f338f3261399324512934b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa79741d564f338f3261399324512934b">&#9670;&#160;</a></span>IsPrimitive()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool NoJob::Mesh::IsPrimitive </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="_mesh_8h_source.html#l00053">53</a> of file <a class="el" href="_mesh_8h_source.html">Mesh.h</a>.</p>
 
 </div>
 </div>
@@ -353,7 +443,7 @@ Static Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_mesh_8h_source.html#l00055">55</a> of file <a class="el" href="_mesh_8h_source.html">Mesh.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_mesh_8h_source.html#l00060">60</a> of file <a class="el" href="_mesh_8h_source.html">Mesh.h</a>.</p>
 
 </div>
 </div>
@@ -380,7 +470,7 @@ Static Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_mesh_8h_source.html#l00053">53</a> of file <a class="el" href="_mesh_8h_source.html">Mesh.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_mesh_8h_source.html#l00058">58</a> of file <a class="el" href="_mesh_8h_source.html">Mesh.h</a>.</p>
 
 </div>
 </div>

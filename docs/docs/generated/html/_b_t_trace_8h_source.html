@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">NoJobEngine<span id="projectnumber">&#160;2.0.7</span>
+   <div id="projectname">NoJobEngine<span id="projectnumber">&#160;2.4</span>
    </div>
   </td>
  </tr>
@@ -112,22 +112,23 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('_b_t_trace_8h_
   <div class="headertitle"><div class="title">BTTrace.h</div></div>
 </div><!--header-->
 <div class="contents">
-<a href="_b_t_trace_8h.html">Go to the documentation of this file.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span></div>
-<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="preprocessor">#include &quot;<a class="code" href="_b_t_context_8h.html">BTContext.h</a>&quot;</span></div>
-<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &quot;<a class="code" href="_b_t_node_8h.html">BTNode.h</a>&quot;</span></div>
-<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &lt;unordered_map&gt;</span></div>
-<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespace_no_job.html">NoJob</a> {</div>
-<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="comment">// A snapshot of the last tick of each node, owned by the agent.</span></div>
-<div class="line"><a id="l00007" name="l00007"></a><span class="lineno"><a class="line" href="struct_no_job_1_1_b_t_node_trace.html#aae60f8b5a0a11fedabdcc1406f33f85a">    7</a></span><span class="keyword">struct </span><a class="code hl_struct" href="struct_no_job_1_1_b_t_node_trace.html">BTNodeTrace</a> { <a class="code hl_enumeration" href="namespace_no_job.html#abccb5e59de4dfc058b2f1ac343a5cecc">BTStatus</a> <a class="code hl_variable" href="struct_no_job_1_1_b_t_node_trace.html#aae60f8b5a0a11fedabdcc1406f33f85a">Status</a> = <a class="code hl_enumvalue" href="namespace_no_job.html#abccb5e59de4dfc058b2f1ac343a5ceccae139a585510a502bbf1841cf589f5086">BTStatus::Failure</a>; std::size_t <a class="code hl_variable" href="struct_no_job_1_1_b_t_node_trace.html#a79d354b0837ff697a904c92dbbeecb27">TickCount</a> = 0; };</div>
-<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span>}</div>
-<div class="ttc" id="a_b_t_context_8h_html"><div class="ttname"><a href="_b_t_context_8h.html">BTContext.h</a></div></div>
-<div class="ttc" id="a_b_t_node_8h_html"><div class="ttname"><a href="_b_t_node_8h.html">BTNode.h</a></div></div>
-<div class="ttc" id="anamespace_no_job_html"><div class="ttname"><a href="namespace_no_job.html">NoJob</a></div><div class="ttdef"><b>Definition</b> <a href="_b_t_action_node_8h_source.html#l00008">BTActionNode.h:8</a></div></div>
-<div class="ttc" id="anamespace_no_job_html_abccb5e59de4dfc058b2f1ac343a5cecc"><div class="ttname"><a href="namespace_no_job.html#abccb5e59de4dfc058b2f1ac343a5cecc">NoJob::BTStatus</a></div><div class="ttdeci">BTStatus</div><div class="ttdef"><b>Definition</b> <a href="_b_t_node_8h_source.html#l00007">BTNode.h:7</a></div></div>
-<div class="ttc" id="anamespace_no_job_html_abccb5e59de4dfc058b2f1ac343a5ceccae139a585510a502bbf1841cf589f5086"><div class="ttname"><a href="namespace_no_job.html#abccb5e59de4dfc058b2f1ac343a5ceccae139a585510a502bbf1841cf589f5086">NoJob::BTStatus::Failure</a></div><div class="ttdeci">@ Failure</div><div class="ttdef"><b>Definition</b> <a href="_b_t_node_8h_source.html#l00007">BTNode.h:7</a></div></div>
-<div class="ttc" id="astruct_no_job_1_1_b_t_node_trace_html"><div class="ttname"><a href="struct_no_job_1_1_b_t_node_trace.html">NoJob::BTNodeTrace</a></div><div class="ttdef"><b>Definition</b> <a href="#l00007">BTTrace.h:7</a></div></div>
-<div class="ttc" id="astruct_no_job_1_1_b_t_node_trace_html_a79d354b0837ff697a904c92dbbeecb27"><div class="ttname"><a href="struct_no_job_1_1_b_t_node_trace.html#a79d354b0837ff697a904c92dbbeecb27">NoJob::BTNodeTrace::TickCount</a></div><div class="ttdeci">std::size_t TickCount</div><div class="ttdef"><b>Definition</b> <a href="#l00007">BTTrace.h:7</a></div></div>
-<div class="ttc" id="astruct_no_job_1_1_b_t_node_trace_html_aae60f8b5a0a11fedabdcc1406f33f85a"><div class="ttname"><a href="struct_no_job_1_1_b_t_node_trace.html#aae60f8b5a0a11fedabdcc1406f33f85a">NoJob::BTNodeTrace::Status</a></div><div class="ttdeci">BTStatus Status</div><div class="ttdef"><b>Definition</b> <a href="#l00007">BTTrace.h:7</a></div></div>
+<a href="_b_t_trace_8h.html">Go to the documentation of this file.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &quot;<a class="code" href="_b_t_context_8h.html">BTContext.h</a>&quot;</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#include &quot;<a class="code" href="_b_t_node_8h.html">BTNode.h</a>&quot;</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#include &lt;unordered_map&gt;</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespace_no_job.html">NoJob</a> {</div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="comment">// A snapshot of the last tick of each node, owned by the agent.</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno"><a class="line" href="struct_no_job_1_1_b_t_node_trace.html#aae60f8b5a0a11fedabdcc1406f33f85a">   12</a></span><span class="keyword">struct </span><a class="code hl_struct" href="struct_no_job_1_1_b_t_node_trace.html">BTNodeTrace</a> { <a class="code hl_enumeration" href="namespace_no_job.html#abccb5e59de4dfc058b2f1ac343a5cecc">BTStatus</a> <a class="code hl_variable" href="struct_no_job_1_1_b_t_node_trace.html#aae60f8b5a0a11fedabdcc1406f33f85a">Status</a> = <a class="code hl_enumvalue" href="namespace_no_job.html#abccb5e59de4dfc058b2f1ac343a5ceccae139a585510a502bbf1841cf589f5086">BTStatus::Failure</a>; std::size_t <a class="code hl_variable" href="struct_no_job_1_1_b_t_node_trace.html#a79d354b0837ff697a904c92dbbeecb27">TickCount</a> = 0; };</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span>}</div>
+<div class="ttc" id="a_b_t_context_8h_html"><div class="ttname"><a href="_b_t_context_8h.html">BTContext.h</a></div><div class="ttdoc">Per-agent behavior tree execution context.</div></div>
+<div class="ttc" id="a_b_t_node_8h_html"><div class="ttname"><a href="_b_t_node_8h.html">BTNode.h</a></div><div class="ttdoc">Base interface for behavior tree nodes.</div></div>
+<div class="ttc" id="anamespace_no_job_html"><div class="ttname"><a href="namespace_no_job.html">NoJob</a></div><div class="ttdef"><b>Definition</b> <a href="_b_t_action_node_8h_source.html#l00013">BTActionNode.h:13</a></div></div>
+<div class="ttc" id="anamespace_no_job_html_abccb5e59de4dfc058b2f1ac343a5cecc"><div class="ttname"><a href="namespace_no_job.html#abccb5e59de4dfc058b2f1ac343a5cecc">NoJob::BTStatus</a></div><div class="ttdeci">BTStatus</div><div class="ttdoc">Result of a behavior tree node tick.</div><div class="ttdef"><b>Definition</b> <a href="_b_t_node_8h_source.html#l00013">BTNode.h:13</a></div></div>
+<div class="ttc" id="anamespace_no_job_html_abccb5e59de4dfc058b2f1ac343a5ceccae139a585510a502bbf1841cf589f5086"><div class="ttname"><a href="namespace_no_job.html#abccb5e59de4dfc058b2f1ac343a5ceccae139a585510a502bbf1841cf589f5086">NoJob::BTStatus::Failure</a></div><div class="ttdeci">@ Failure</div><div class="ttdef"><b>Definition</b> <a href="_b_t_node_8h_source.html#l00013">BTNode.h:13</a></div></div>
+<div class="ttc" id="astruct_no_job_1_1_b_t_node_trace_html"><div class="ttname"><a href="struct_no_job_1_1_b_t_node_trace.html">NoJob::BTNodeTrace</a></div><div class="ttdef"><b>Definition</b> <a href="#l00012">BTTrace.h:12</a></div></div>
+<div class="ttc" id="astruct_no_job_1_1_b_t_node_trace_html_a79d354b0837ff697a904c92dbbeecb27"><div class="ttname"><a href="struct_no_job_1_1_b_t_node_trace.html#a79d354b0837ff697a904c92dbbeecb27">NoJob::BTNodeTrace::TickCount</a></div><div class="ttdeci">std::size_t TickCount</div><div class="ttdef"><b>Definition</b> <a href="#l00012">BTTrace.h:12</a></div></div>
+<div class="ttc" id="astruct_no_job_1_1_b_t_node_trace_html_aae60f8b5a0a11fedabdcc1406f33f85a"><div class="ttname"><a href="struct_no_job_1_1_b_t_node_trace.html#aae60f8b5a0a11fedabdcc1406f33f85a">NoJob::BTNodeTrace::Status</a></div><div class="ttdeci">BTStatus Status</div><div class="ttdef"><b>Definition</b> <a href="#l00012">BTTrace.h:12</a></div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 </div><!-- container -->

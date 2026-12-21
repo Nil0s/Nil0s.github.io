@@ -8,5 +8,7 @@ var _scene_8h =
     [ "NoJob::Scene::BTDebugInfo", "struct_no_job_1_1_scene_1_1_b_t_debug_info.html", "struct_no_job_1_1_scene_1_1_b_t_debug_info" ],
     [ "NoJob::Scene::BTDebugInfo::Node", "struct_no_job_1_1_scene_1_1_b_t_debug_info_1_1_node.html", "struct_no_job_1_1_scene_1_1_b_t_debug_info_1_1_node" ],
     [ "NoJob::Scene::BTDebugInfo::Event", "struct_no_job_1_1_scene_1_1_b_t_debug_info_1_1_event.html", "struct_no_job_1_1_scene_1_1_b_t_debug_info_1_1_event" ],
-    [ "NoJob::Scene::RuntimeParticle", "struct_no_job_1_1_scene_1_1_runtime_particle.html", "struct_no_job_1_1_scene_1_1_runtime_particle" ]
+    [ "NoJob::Scene::RuntimeParticle", "struct_no_job_1_1_scene_1_1_runtime_particle.html", "struct_no_job_1_1_scene_1_1_runtime_particle" ],
+    [ "NoJob::Scene::FrameProfile", "struct_no_job_1_1_scene_1_1_frame_profile.html", "struct_no_job_1_1_scene_1_1_frame_profile" ],
+    [ "NoJob::Scene::EntityData::TransformCache", "struct_no_job_1_1_scene_1_1_entity_data_1_1_transform_cache.html", "struct_no_job_1_1_scene_1_1_entity_data_1_1_transform_cache" ]
 ];

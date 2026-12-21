@@ -1,5 +1,6 @@
 var class_no_job_1_1_nav_agent =
 [
+    [ "ApplyPath", "class_no_job_1_1_nav_agent.html#a675ac103f0194c0a241bea51306e8b42", null ],
     [ "GetCurrentWaypointIndex", "class_no_job_1_1_nav_agent.html#a96d54e87a008a93466ff8f019cba5798", null ],
     [ "GetDestination", "class_no_job_1_1_nav_agent.html#a940166412e48d9f82579aaf4a774c14c", null ],
     [ "GetPath", "class_no_job_1_1_nav_agent.html#ad5779365ce4c2173e4d59bc28865cfae", null ],

@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">NoJobEngine<span id="projectnumber">&#160;2.4</span>
+   <div id="projectname">NoJobEngine<span id="projectnumber">&#160;2.12</span>
    </div>
   </td>
  </tr>
@@ -130,11 +130,15 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:a75f81c12835b157b3924012318edc88a" id="r_a75f81c12835b157b3924012318edc88a"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#a75f81c12835b157b3924012318edc88a">BehaviorTreeAsset</a> = &quot;Default&quot;</td></tr>
 <tr class="memitem:ac11f4e6494decebc673dd574c74d65b7" id="r_ac11f4e6494decebc673dd574c74d65b7"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#ac11f4e6494decebc673dd574c74d65b7">PatrolRadius</a> = 3.0f</td></tr>
 <tr class="memitem:ab2e79fd6ab79569b4e2f6b9e05db6967" id="r_ab2e79fd6ab79569b4e2f6b9e05db6967"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#ab2e79fd6ab79569b4e2f6b9e05db6967">PatrolWaitSeconds</a> = 0.4f</td></tr>
+<tr class="memitem:a9c91e7d4747b8354a3e3939a49a58090" id="r_a9c91e7d4747b8354a3e3939a49a58090"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#a9c91e7d4747b8354a3e3939a49a58090">DecisionInterval</a> = 0.f</td></tr>
+<tr class="memdesc:a9c91e7d4747b8354a3e3939a49a58090"><td class="mdescLeft">&#160;</td><td class="mdescRight">Spacing in simulation seconds, zero for every update.  <br /></td></tr>
 <tr class="memitem:ac4d20ec3215eb8735b73b059a4a5575c" id="r_ac4d20ec3215eb8735b73b059a4a5575c"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#ac4d20ec3215eb8735b73b059a4a5575c">NeuralModelName</a> = &quot;&quot;</td></tr>
 <tr class="memitem:a32b5503a15de9f833681acf790f1525d" id="r_a32b5503a15de9f833681acf790f1525d"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#a32b5503a15de9f833681acf790f1525d">NeuralTargetTag</a> = &quot;NeuralTarget&quot;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pro-methods" class="groupheader"><a id="pro-methods" name="pro-methods"></a>
 Protected Member Functions</h2></td></tr>
+<tr class="memitem:a2103d641ce37160d3f7531bd7422c579" id="r_a2103d641ce37160d3f7531bd7422c579"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#a2103d641ce37160d3f7531bd7422c579">DecisionPeriod</a> () const noexcept override</td></tr>
+<tr class="memdesc:a2103d641ce37160d3f7531bd7422c579"><td class="mdescLeft">&#160;</td><td class="mdescRight">Desired interval in seconds. Zero preserves per-frame evaluation.  <br /></td></tr>
 <tr class="memitem:a506d5e1f496ab7f9b9a07ea1c5430e44" id="r_a506d5e1f496ab7f9b9a07ea1c5430e44"><td class="memItemLeft">std::shared_ptr&lt; const <a class="el" href="class_no_job_1_1_b_t_tree.html">BTTree</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a506d5e1f496ab7f9b9a07ea1c5430e44">CreateTree</a> () override</td></tr>
 <tr class="memitem:a8c77634e6c82ce2e78f06a23d72821f7" id="r_a8c77634e6c82ce2e78f06a23d72821f7"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a8c77634e6c82ce2e78f06a23d72821f7">OnTreeStarted</a> (<a class="el" href="class_no_job_1_1_b_t_context.html">BTContext</a> &amp;ctx) override</td></tr>
 <tr class="memitem:aa18a18e1f911892aeb80c88e2bc72805" id="r_aa18a18e1f911892aeb80c88e2bc72805"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aa18a18e1f911892aeb80c88e2bc72805">OnTreeStopped</a> (<a class="el" href="class_no_job_1_1_b_t_context.html">BTContext</a> &amp;) override</td></tr>
@@ -154,9 +158,12 @@ Additional Inherited Members</h2></td></tr>
 <tr class="memdesc:a56edaf1597e9c799d50e8179c2e66cd1 pub_methods_class_no_job_1_1_b_t_script_controller"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called when the runtime script instance is created.  <br /></td></tr>
 <tr class="memitem:a0de30579a32448cd5cee223757e00c32 pub_methods_class_no_job_1_1_b_t_script_controller" id="r_a0de30579a32448cd5cee223757e00c32"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="class_no_job_1_1_b_t_script_controller.html#a0de30579a32448cd5cee223757e00c32">OnUpdate</a> (float deltaTime) final</td></tr>
 <tr class="memdesc:a0de30579a32448cd5cee223757e00c32 pub_methods_class_no_job_1_1_b_t_script_controller"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called during scene updates.  <br /></td></tr>
+<tr class="memitem:aac798f09819078113d5749872aedc841 pub_methods_class_no_job_1_1_b_t_script_controller" id="r_aac798f09819078113d5749872aedc841"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="class_no_job_1_1_b_t_script_controller.html#aac798f09819078113d5749872aedc841">TickedThisFrame</a> () const noexcept</td></tr>
+<tr class="memdesc:aac798f09819078113d5749872aedc841 pub_methods_class_no_job_1_1_b_t_script_controller"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether the latest update evaluated this tree.  <br /></td></tr>
 <tr class="memitem:a70e0f8b5ed7d71faa4ccbace357c79be pub_methods_class_no_job_1_1_b_t_script_controller" id="r_a70e0f8b5ed7d71faa4ccbace357c79be"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="class_no_job_1_1_b_t_script_controller.html#a70e0f8b5ed7d71faa4ccbace357c79be">OnDestroy</a> () final</td></tr>
 <tr class="memdesc:a70e0f8b5ed7d71faa4ccbace357c79be pub_methods_class_no_job_1_1_b_t_script_controller"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called before the runtime script instance is destroyed.  <br /></td></tr>
-<tr class="memitem:a53feb5efc3c75c0886c20e7b7951a18d pub_methods_class_no_job_1_1_b_t_script_controller" id="r_a53feb5efc3c75c0886c20e7b7951a18d"><td class="memItemLeft">const <a class="el" href="struct_no_job_1_1_b_t_debug_snapshot.html">BTDebugSnapshot</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="class_no_job_1_1_b_t_script_controller.html#a53feb5efc3c75c0886c20e7b7951a18d">GetDebugSnapshot</a> () const noexcept</td></tr>
+<tr class="memitem:addda5e4e890693635f2ec0b5b28c047f pub_methods_class_no_job_1_1_b_t_script_controller" id="r_addda5e4e890693635f2ec0b5b28c047f"><td class="memItemLeft">const <a class="el" href="struct_no_job_1_1_b_t_debug_snapshot.html">BTDebugSnapshot</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="class_no_job_1_1_b_t_script_controller.html#addda5e4e890693635f2ec0b5b28c047f">GetDebugSnapshot</a> () const</td></tr>
+<tr class="memdesc:addda5e4e890693635f2ec0b5b28c047f pub_methods_class_no_job_1_1_b_t_script_controller"><td class="mdescLeft">&#160;</td><td class="mdescRight">Materialize the last completed tick only when inspected on the scene thread.  <br /></td></tr>
 <tr class="memitem:a896fa383d324d6979dc3e9f8147254c1 pub_methods_class_no_job_1_1_b_t_script_controller" id="r_a896fa383d324d6979dc3e9f8147254c1"><td class="memItemLeft"><a class="el" href="class_no_job_1_1_b_t_instance.html">BTInstance</a> *&#160;</td><td class="memItemRight"><a class="el" href="class_no_job_1_1_b_t_script_controller.html#a896fa383d324d6979dc3e9f8147254c1">GetBehaviorTreeInstance</a> () noexcept</td></tr>
 <tr class="memitem:a387842e2c86bbdb10646a877d270ae97 pub_methods_class_no_job_1_1_b_t_script_controller" id="r_a387842e2c86bbdb10646a877d270ae97"><td class="memItemLeft">const <a class="el" href="class_no_job_1_1_b_t_instance.html">BTInstance</a> *&#160;</td><td class="memItemRight"><a class="el" href="class_no_job_1_1_b_t_script_controller.html#a387842e2c86bbdb10646a877d270ae97">GetBehaviorTreeInstance</a> () const noexcept</td></tr>
 <tr class="memitem:a09e58b9091b3e7ad8bd4ae83234bf3df pub_methods_class_no_job_1_1_b_t_script_controller" id="r_a09e58b9091b3e7ad8bd4ae83234bf3df"><td class="memItemLeft"><a class="el" href="namespace_no_job.html#abccb5e59de4dfc058b2f1ac343a5cecc">BTStatus</a>&#160;</td><td class="memItemRight"><a class="el" href="class_no_job_1_1_b_t_script_controller.html#a09e58b9091b3e7ad8bd4ae83234bf3df">GetLastBehaviorTreeStatus</a> () const noexcept</td></tr>
@@ -205,9 +212,42 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Implements <a class="el" href="class_no_job_1_1_b_t_script_controller.html#a40b2fb4908d20f6e9ebcedb55fdfe029">NoJob::BTScriptController</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="_b_t_gameplay_8h_source.html#l00161">161</a> of file <a class="el" href="_b_t_gameplay_8h_source.html">BTGameplay.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_b_t_gameplay_8h_source.html#l00163">163</a> of file <a class="el" href="_b_t_gameplay_8h_source.html">BTGameplay.h</a>.</p>
 
-<p class="reference">References <a class="el" href="_neural_agent_training_8h_source.html#l00034">NoJob::NeuralAgent::Activations()</a>, <a class="el" href="_neural_agent_training_8h_source.html#l00023">NoJob::NeuralAgent::Snapshot::activations</a>, <a class="el" href="_b_t_context_8h_source.html#l00057">NoJob::BTContext::ActiveNode()</a>, <a class="el" href="_b_t_gameplay_8h_source.html#l00155">BehaviorTreeAsset</a>, <a class="el" href="_b_t_context_8h_source.html#l00090">NoJob::BTContext::Blackboard()</a>, <a class="el" href="_b_t_asset_paths_8h_source.html#l00071">NoJob::BTAssetPath()</a>, <a class="el" href="_neural_agent_training_8h_source.html#l00033">NoJob::NeuralAgent::Clear()</a>, <a class="el" href="_b_t_gameplay_8h_source.html#l00020">NoJob::CreateBTGameplayRegistry()</a>, <a class="el" href="_neural_agent_training_8h_source.html#l00024">NoJob::NeuralAgent::Snapshot::distance</a>, <a class="el" href="_b_t_node_8h_source.html#l00013">NoJob::Failure</a>, <a class="el" href="_scriptable_entity_8h_source.html#l00059">NoJob::ScriptableEntity::GetComponent()</a>, <a class="el" href="_scriptable_entity_8h_source.html#l00064">NoJob::ScriptableEntity::GetEntity()</a>, <a class="el" href="_entity_8h_source.html#l00042">NoJob::Entity::GetScene()</a>, <a class="el" href="_scene_8h_source.html#l00865">NoJob::Entity::HasComponent()</a>, <a class="el" href="_scriptable_entity_8h_source.html#l00062">NoJob::ScriptableEntity::HasComponent()</a>, <a class="el" href="_neural_agent_training_8h_source.html#l00022">NoJob::NeuralAgent::Snapshot::inputs</a>, <a class="el" href="_b_t_asset_8h_source.html#l00092">NoJob::BTAsset::Load()</a>, <a class="el" href="_neural_network_8cpp_source.html#l00034">NoJob::Neural::NeuralNetwork::Load()</a>, <a class="el" href="_neural_agent_training_8h_source.html#l00021">NoJob::NeuralAgent::Snapshot::model</a>, <a class="el" href="_neural_asset_paths_8h_source.html#l00033">NoJob::NeuralAssetPath()</a>, <a class="el" href="_b_t_gameplay_8h_source.html#l00158">NeuralModelName</a>, <a class="el" href="_b_t_gameplay_8h_source.html#l00159">NeuralTargetTag</a>, <a class="el" href="_neural_agent_training_8h_source.html#l00022">NoJob::NeuralAgent::Snapshot::outputs</a>, <a class="el" href="_components_8h_source.html#l00070">NoJob::TransformComponent::Position</a>, <a class="el" href="_neural_agent_training_8h_source.html#l00029">NoJob::NeuralAgent::Publish()</a>, <a class="el" href="_b_t_node_8h_source.html#l00013">NoJob::Running</a>, <a class="el" href="_b_t_blackboard_8h_source.html#l00028">NoJob::BTBlackboard::Set()</a>, <a class="el" href="_b_t_context_8h_source.html#l00059">NoJob::BTContext::SetCancellation()</a>, <a class="el" href="_neural_agent_training_8h_source.html#l00021">NoJob::NeuralAgent::Snapshot::status</a>, <a class="el" href="_b_t_node_8h_source.html#l00013">NoJob::Success</a>, and <a class="el" href="_components_8h_source.html#l00030">NoJob::TagComponent::Tag</a>.</p>
+<p class="reference">References <a class="el" href="_neural_agent_training_8h_source.html#l00034">NoJob::NeuralAgent::Activations()</a>, <a class="el" href="_neural_agent_training_8h_source.html#l00023">NoJob::NeuralAgent::Snapshot::activations</a>, <a class="el" href="_b_t_context_8h_source.html#l00057">NoJob::BTContext::ActiveNode()</a>, <a class="el" href="_b_t_gameplay_8h_source.html#l00155">BehaviorTreeAsset</a>, <a class="el" href="_b_t_context_8h_source.html#l00090">NoJob::BTContext::Blackboard()</a>, <a class="el" href="_b_t_asset_paths_8h_source.html#l00071">NoJob::BTAssetPath()</a>, <a class="el" href="_neural_agent_training_8h_source.html#l00033">NoJob::NeuralAgent::Clear()</a>, <a class="el" href="_b_t_gameplay_8h_source.html#l00020">NoJob::CreateBTGameplayRegistry()</a>, <a class="el" href="_neural_agent_training_8h_source.html#l00024">NoJob::NeuralAgent::Snapshot::distance</a>, <a class="el" href="_b_t_node_8h_source.html#l00013">NoJob::Failure</a>, <a class="el" href="_scriptable_entity_8h_source.html#l00059">NoJob::ScriptableEntity::GetComponent()</a>, <a class="el" href="_scriptable_entity_8h_source.html#l00064">NoJob::ScriptableEntity::GetEntity()</a>, <a class="el" href="_entity_8h_source.html#l00042">NoJob::Entity::GetScene()</a>, <a class="el" href="_scene_8h_source.html#l00893">NoJob::Entity::HasComponent()</a>, <a class="el" href="_scriptable_entity_8h_source.html#l00062">NoJob::ScriptableEntity::HasComponent()</a>, <a class="el" href="_neural_agent_training_8h_source.html#l00022">NoJob::NeuralAgent::Snapshot::inputs</a>, <a class="el" href="_b_t_asset_8h_source.html#l00092">NoJob::BTAsset::Load()</a>, <a class="el" href="_neural_network_8cpp_source.html#l00034">NoJob::Neural::NeuralNetwork::Load()</a>, <a class="el" href="_neural_agent_training_8h_source.html#l00021">NoJob::NeuralAgent::Snapshot::model</a>, <a class="el" href="_neural_asset_paths_8h_source.html#l00033">NoJob::NeuralAssetPath()</a>, <a class="el" href="_b_t_gameplay_8h_source.html#l00159">NeuralModelName</a>, <a class="el" href="_b_t_gameplay_8h_source.html#l00160">NeuralTargetTag</a>, <a class="el" href="_neural_agent_training_8h_source.html#l00022">NoJob::NeuralAgent::Snapshot::outputs</a>, <a class="el" href="_components_8h_source.html#l00072">NoJob::TransformComponent::Position</a>, <a class="el" href="_neural_agent_training_8h_source.html#l00029">NoJob::NeuralAgent::Publish()</a>, <a class="el" href="_b_t_node_8h_source.html#l00013">NoJob::Running</a>, <a class="el" href="_b_t_blackboard_8h_source.html#l00028">NoJob::BTBlackboard::Set()</a>, <a class="el" href="_b_t_context_8h_source.html#l00059">NoJob::BTContext::SetCancellation()</a>, <a class="el" href="_neural_agent_training_8h_source.html#l00021">NoJob::NeuralAgent::Snapshot::status</a>, <a class="el" href="_b_t_node_8h_source.html#l00013">NoJob::Success</a>, and <a class="el" href="_components_8h_source.html#l00032">NoJob::TagComponent::Tag</a>.</p>
+
+</div>
+</div>
+<a id="a2103d641ce37160d3f7531bd7422c579" name="a2103d641ce37160d3f7531bd7422c579"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2103d641ce37160d3f7531bd7422c579">&#9670;&#160;</a></span>DecisionPeriod()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float NoJob::BTAssetAgent::DecisionPeriod </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel override">override</span><span class="mlabel protected">protected</span><span class="mlabel virtual">virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Desired interval in seconds. Zero preserves per-frame evaluation. </p>
+
+<p>Reimplemented from <a class="el" href="class_no_job_1_1_b_t_script_controller.html#ae811c61e32f07e57a124ca876191aabe">NoJob::BTScriptController</a>.</p>
+
+<p class="definition">Definition at line <a class="el" href="_b_t_gameplay_8h_source.html#l00162">162</a> of file <a class="el" href="_b_t_gameplay_8h_source.html">BTGameplay.h</a>.</p>
+
+<p class="reference">References <a class="el" href="_b_t_gameplay_8h_source.html#l00158">DecisionInterval</a>.</p>
 
 </div>
 </div>
@@ -236,7 +276,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Reimplemented from <a class="el" href="class_no_job_1_1_b_t_script_controller.html#add50d24702c24834ac9cf25912231bc5">NoJob::BTScriptController</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="_b_t_gameplay_8h_source.html#l00271">271</a> of file <a class="el" href="_b_t_gameplay_8h_source.html">BTGameplay.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_b_t_gameplay_8h_source.html#l00273">273</a> of file <a class="el" href="_b_t_gameplay_8h_source.html">BTGameplay.h</a>.</p>
 
 <p class="reference">References <a class="el" href="_b_t_context_8h_source.html#l00090">NoJob::BTContext::Blackboard()</a>, <a class="el" href="_neural_agent_training_8h_source.html#l00033">NoJob::NeuralAgent::Clear()</a>, <a class="el" href="_scriptable_entity_8h_source.html#l00064">NoJob::ScriptableEntity::GetEntity()</a>, <a class="el" href="_b_t_gameplay_8h_source.html#l00156">PatrolRadius</a>, <a class="el" href="_b_t_gameplay_8h_source.html#l00157">PatrolWaitSeconds</a>, and <a class="el" href="_b_t_blackboard_8h_source.html#l00028">NoJob::BTBlackboard::Set()</a>.</p>
 
@@ -267,7 +307,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Reimplemented from <a class="el" href="class_no_job_1_1_b_t_script_controller.html#ab9c89031bd1f1d457d875dc8c2435309">NoJob::BTScriptController</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="_b_t_gameplay_8h_source.html#l00277">277</a> of file <a class="el" href="_b_t_gameplay_8h_source.html">BTGameplay.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_b_t_gameplay_8h_source.html#l00279">279</a> of file <a class="el" href="_b_t_gameplay_8h_source.html">BTGameplay.h</a>.</p>
 
 <p class="reference">References <a class="el" href="_neural_agent_training_8h_source.html#l00033">NoJob::NeuralAgent::Clear()</a>, and <a class="el" href="_scriptable_entity_8h_source.html#l00064">NoJob::ScriptableEntity::GetEntity()</a>.</p>
 
@@ -288,7 +328,27 @@ Additional Inherited Members</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="_b_t_gameplay_8h_source.html#l00155">155</a> of file <a class="el" href="_b_t_gameplay_8h_source.html">BTGameplay.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_b_t_gameplay_8h_source.html#l00161">CreateTree()</a>, and <a class="el" href="_b_t_gameplay_8h_source.html#l00281">NoJob::RegisterBTAssetAgent()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_b_t_gameplay_8h_source.html#l00163">CreateTree()</a>, and <a class="el" href="_b_t_gameplay_8h_source.html#l00283">NoJob::RegisterBTAssetAgent()</a>.</p>
+
+</div>
+</div>
+<a id="a9c91e7d4747b8354a3e3939a49a58090" name="a9c91e7d4747b8354a3e3939a49a58090"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9c91e7d4747b8354a3e3939a49a58090">&#9670;&#160;</a></span>DecisionInterval</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">float NoJob::BTAssetAgent::DecisionInterval = 0.f</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Spacing in simulation seconds, zero for every update. </p>
+
+<p class="definition">Definition at line <a class="el" href="_b_t_gameplay_8h_source.html#l00158">158</a> of file <a class="el" href="_b_t_gameplay_8h_source.html">BTGameplay.h</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="_b_t_gameplay_8h_source.html#l00162">DecisionPeriod()</a>, and <a class="el" href="_b_t_gameplay_8h_source.html#l00283">NoJob::RegisterBTAssetAgent()</a>.</p>
 
 </div>
 </div>
@@ -304,9 +364,9 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_b_t_gameplay_8h_source.html#l00158">158</a> of file <a class="el" href="_b_t_gameplay_8h_source.html">BTGameplay.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_b_t_gameplay_8h_source.html#l00159">159</a> of file <a class="el" href="_b_t_gameplay_8h_source.html">BTGameplay.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_b_t_gameplay_8h_source.html#l00161">CreateTree()</a>, and <a class="el" href="_b_t_gameplay_8h_source.html#l00281">NoJob::RegisterBTAssetAgent()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_b_t_gameplay_8h_source.html#l00163">CreateTree()</a>, and <a class="el" href="_b_t_gameplay_8h_source.html#l00283">NoJob::RegisterBTAssetAgent()</a>.</p>
 
 </div>
 </div>
@@ -322,9 +382,9 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_b_t_gameplay_8h_source.html#l00159">159</a> of file <a class="el" href="_b_t_gameplay_8h_source.html">BTGameplay.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_b_t_gameplay_8h_source.html#l00160">160</a> of file <a class="el" href="_b_t_gameplay_8h_source.html">BTGameplay.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_b_t_gameplay_8h_source.html#l00161">CreateTree()</a>, and <a class="el" href="_b_t_gameplay_8h_source.html#l00281">NoJob::RegisterBTAssetAgent()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_b_t_gameplay_8h_source.html#l00163">CreateTree()</a>, and <a class="el" href="_b_t_gameplay_8h_source.html#l00283">NoJob::RegisterBTAssetAgent()</a>.</p>
 
 </div>
 </div>
@@ -342,7 +402,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="_b_t_gameplay_8h_source.html#l00156">156</a> of file <a class="el" href="_b_t_gameplay_8h_source.html">BTGameplay.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_b_t_gameplay_8h_source.html#l00271">OnTreeStarted()</a>, and <a class="el" href="_b_t_gameplay_8h_source.html#l00281">NoJob::RegisterBTAssetAgent()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_b_t_gameplay_8h_source.html#l00273">OnTreeStarted()</a>, and <a class="el" href="_b_t_gameplay_8h_source.html#l00283">NoJob::RegisterBTAssetAgent()</a>.</p>
 
 </div>
 </div>
@@ -360,7 +420,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="_b_t_gameplay_8h_source.html#l00157">157</a> of file <a class="el" href="_b_t_gameplay_8h_source.html">BTGameplay.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_b_t_gameplay_8h_source.html#l00271">OnTreeStarted()</a>, and <a class="el" href="_b_t_gameplay_8h_source.html#l00281">NoJob::RegisterBTAssetAgent()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_b_t_gameplay_8h_source.html#l00273">OnTreeStarted()</a>, and <a class="el" href="_b_t_gameplay_8h_source.html#l00283">NoJob::RegisterBTAssetAgent()</a>.</p>
 
 </div>
 </div>

@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['learning_20in_20v2_204_0',['Reinforcement learning in v2.4',['../index.html#training',1,'']]]
+  ['8_0',['Squad coordination (V2.8)',['../index.html#squad',1,'']]]
 ];

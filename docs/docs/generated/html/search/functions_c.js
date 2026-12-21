@@ -8,5 +8,6 @@ var searchData=
   ['neuralnetwork_5',['NeuralNetwork',['../class_no_job_1_1_neural_1_1_neural_network.html#a71d5780a3d39d781172cd1080e4fb553',1,'NoJob::Neural::NeuralNetwork']]],
   ['newlanepolicy_6',['NewLanePolicy',['../namespace_no_job_1_1_r_l.html#a26200d318f8e693f6ac882359e4415ac',1,'NoJob::RL']]],
   ['nextlevel_7',['NextLevel',['../namespace_no_job_1_1_r_l.html#acf5d8cb09bf4bacc41452f19e4ac5cdc',1,'NoJob::RL']]],
-  ['normalstrength_8',['NormalStrength',['../class_no_job_1_1_material.html#afec9d2555be5dd953712ff39337ee8c0',1,'NoJob::Material']]]
+  ['noises_8',['Noises',['../class_no_job_1_1_scene.html#a14119cb41184924fbc27a46c4d8efc9b',1,'NoJob::Scene']]],
+  ['normalstrength_9',['NormalStrength',['../class_no_job_1_1_material.html#afec9d2555be5dd953712ff39337ee8c0',1,'NoJob::Material']]]
 ];

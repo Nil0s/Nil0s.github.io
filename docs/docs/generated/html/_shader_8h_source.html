@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">NoJobEngine<span id="projectnumber">&#160;2.4</span>
+   <div id="projectname">NoJobEngine<span id="projectnumber">&#160;2.12</span>
    </div>
   </td>
  </tr>
@@ -132,34 +132,41 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('_shader_8h_sou
 <div class="line"><a id="l00021" name="l00021"></a><span class="lineno"><a class="line" href="class_no_job_1_1_shader.html#a17387d1f43e172c22b1731bf3e049845">   21</a></span>        <span class="keyword">virtual</span> <span class="keywordtype">void</span> <a class="code hl_function" href="class_no_job_1_1_shader.html#a17387d1f43e172c22b1731bf3e049845">SetMat4</a>(</div>
 <div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>            <span class="keyword">const</span> std::string&amp; name,</div>
 <div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>            <span class="keyword">const</span> glm::mat4&amp; value) = 0;</div>
-<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span> </div>
-<div class="line"><a id="l00025" name="l00025"></a><span class="lineno"><a class="line" href="class_no_job_1_1_shader.html#ab946f201fbea76e997002efa0a83b2cd">   25</a></span>        <span class="keyword">virtual</span> <span class="keywordtype">void</span> <a class="code hl_function" href="class_no_job_1_1_shader.html#ab946f201fbea76e997002efa0a83b2cd">SetInt</a>(</div>
-<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>            <span class="keyword">const</span> std::string&amp; name,</div>
-<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>            <span class="keywordtype">int</span> value) = 0;</div>
-<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span> </div>
-<div class="line"><a id="l00029" name="l00029"></a><span class="lineno"><a class="line" href="class_no_job_1_1_shader.html#afb85adc42cc225c915b3941a0587cb8e">   29</a></span>        <span class="keyword">virtual</span> <span class="keywordtype">void</span> <a class="code hl_function" href="class_no_job_1_1_shader.html#afb85adc42cc225c915b3941a0587cb8e">SetFloat</a>(</div>
-<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>            <span class="keyword">const</span> std::string&amp; name,</div>
-<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>            <span class="keywordtype">float</span> value) = 0;</div>
-<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span> </div>
-<div class="line"><a id="l00033" name="l00033"></a><span class="lineno"><a class="line" href="class_no_job_1_1_shader.html#a9d6ae3dfbbf2f00bcc7d728d1c7bf9b4">   33</a></span>        <span class="keyword">virtual</span> <span class="keywordtype">void</span> <a class="code hl_function" href="class_no_job_1_1_shader.html#a9d6ae3dfbbf2f00bcc7d728d1c7bf9b4">SetFloat3</a>(</div>
-<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>            <span class="keyword">const</span> std::string&amp; name,</div>
-<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>            <span class="keyword">const</span> glm::vec3&amp; value) = 0;</div>
-<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span> </div>
-<div class="line"><a id="l00037" name="l00037"></a><span class="lineno"><a class="line" href="class_no_job_1_1_shader.html#adf2a4ee864ac2ce2aa2fc72788c3a78b">   37</a></span>        <span class="keyword">virtual</span> <span class="keywordtype">void</span> <a class="code hl_function" href="class_no_job_1_1_shader.html#adf2a4ee864ac2ce2aa2fc72788c3a78b">SetFloat4</a>(</div>
-<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>            <span class="keyword">const</span> std::string&amp; name,</div>
-<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>            <span class="keyword">const</span> glm::vec4&amp; value) = 0;</div>
-<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span> </div>
-<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>        <span class="keyword">static</span> std::shared_ptr&lt;Shader&gt; <a class="code hl_function" href="class_no_job_1_1_shader.html#aaccd060ebc293c10aa42761345053e16">Create</a>(</div>
-<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>            <span class="keyword">const</span> std::string&amp; vertexSource,</div>
-<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>            <span class="keyword">const</span> std::string&amp; fragmentSource);</div>
-<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>    };</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span></div>
+<div class="foldopen" id="foldopen00026" data-start="{" data-end="}">
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno"><a class="line" href="class_no_job_1_1_shader.html#a91512c9bc21555e2024d186aa35e6391">   26</a></span>        <span class="keyword">virtual</span> <span class="keywordtype">void</span> <a class="code hl_function" href="class_no_job_1_1_shader.html#a91512c9bc21555e2024d186aa35e6391">SetMatrixArray</a>(<span class="keyword">const</span> std::string&amp; name,<span class="keyword">const</span> glm::mat4* values,std::size_t count) {</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>            <span class="keywordflow">for</span>(std::size_t i=0;i&lt;count;++i) <a class="code hl_function" href="class_no_job_1_1_shader.html#a17387d1f43e172c22b1731bf3e049845">SetMat4</a>(name+<span class="stringliteral">&quot;[&quot;</span>+std::to_string(i)+<span class="stringliteral">&quot;]&quot;</span>,values[i]);</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>        }</div>
 </div>
-<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>}</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span> </div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno"><a class="line" href="class_no_job_1_1_shader.html#ab946f201fbea76e997002efa0a83b2cd">   30</a></span>        <span class="keyword">virtual</span> <span class="keywordtype">void</span> <a class="code hl_function" href="class_no_job_1_1_shader.html#ab946f201fbea76e997002efa0a83b2cd">SetInt</a>(</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>            <span class="keyword">const</span> std::string&amp; name,</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>            <span class="keywordtype">int</span> value) = 0;</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span> </div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno"><a class="line" href="class_no_job_1_1_shader.html#afb85adc42cc225c915b3941a0587cb8e">   34</a></span>        <span class="keyword">virtual</span> <span class="keywordtype">void</span> <a class="code hl_function" href="class_no_job_1_1_shader.html#afb85adc42cc225c915b3941a0587cb8e">SetFloat</a>(</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>            <span class="keyword">const</span> std::string&amp; name,</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>            <span class="keywordtype">float</span> value) = 0;</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span> </div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno"><a class="line" href="class_no_job_1_1_shader.html#a9d6ae3dfbbf2f00bcc7d728d1c7bf9b4">   38</a></span>        <span class="keyword">virtual</span> <span class="keywordtype">void</span> <a class="code hl_function" href="class_no_job_1_1_shader.html#a9d6ae3dfbbf2f00bcc7d728d1c7bf9b4">SetFloat3</a>(</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>            <span class="keyword">const</span> std::string&amp; name,</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>            <span class="keyword">const</span> glm::vec3&amp; value) = 0;</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span> </div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno"><a class="line" href="class_no_job_1_1_shader.html#adf2a4ee864ac2ce2aa2fc72788c3a78b">   42</a></span>        <span class="keyword">virtual</span> <span class="keywordtype">void</span> <a class="code hl_function" href="class_no_job_1_1_shader.html#adf2a4ee864ac2ce2aa2fc72788c3a78b">SetFloat4</a>(</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>            <span class="keyword">const</span> std::string&amp; name,</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>            <span class="keyword">const</span> glm::vec4&amp; value) = 0;</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span> </div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>        <span class="keyword">static</span> std::shared_ptr&lt;Shader&gt; <a class="code hl_function" href="class_no_job_1_1_shader.html#aaccd060ebc293c10aa42761345053e16">Create</a>(</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>            <span class="keyword">const</span> std::string&amp; vertexSource,</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>            <span class="keyword">const</span> std::string&amp; fragmentSource);</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>    };</div>
+</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>}</div>
 <div class="ttc" id="aclass_no_job_1_1_shader_html"><div class="ttname"><a href="class_no_job_1_1_shader.html">NoJob::Shader</a></div><div class="ttdef"><b>Definition</b> <a href="#l00013">Shader.h:14</a></div></div>
 <div class="ttc" id="aclass_no_job_1_1_shader_html_a0ab0bc20d1e117a1071a08cfe21b0c5c"><div class="ttname"><a href="class_no_job_1_1_shader.html#a0ab0bc20d1e117a1071a08cfe21b0c5c">NoJob::Shader::Unbind</a></div><div class="ttdeci">virtual void Unbind() const =0</div></div>
 <div class="ttc" id="aclass_no_job_1_1_shader_html_a17387d1f43e172c22b1731bf3e049845"><div class="ttname"><a href="class_no_job_1_1_shader.html#a17387d1f43e172c22b1731bf3e049845">NoJob::Shader::SetMat4</a></div><div class="ttdeci">virtual void SetMat4(const std::string &amp;name, const glm::mat4 &amp;value)=0</div></div>
 <div class="ttc" id="aclass_no_job_1_1_shader_html_a2a3d8921ab8ad640919817a1d2d609e0"><div class="ttname"><a href="class_no_job_1_1_shader.html#a2a3d8921ab8ad640919817a1d2d609e0">NoJob::Shader::~Shader</a></div><div class="ttdeci">virtual ~Shader()=default</div></div>
 <div class="ttc" id="aclass_no_job_1_1_shader_html_a890bb1596473739f39d36ee9b2d60ef4"><div class="ttname"><a href="class_no_job_1_1_shader.html#a890bb1596473739f39d36ee9b2d60ef4">NoJob::Shader::Bind</a></div><div class="ttdeci">virtual void Bind() const =0</div></div>
+<div class="ttc" id="aclass_no_job_1_1_shader_html_a91512c9bc21555e2024d186aa35e6391"><div class="ttname"><a href="class_no_job_1_1_shader.html#a91512c9bc21555e2024d186aa35e6391">NoJob::Shader::SetMatrixArray</a></div><div class="ttdeci">virtual void SetMatrixArray(const std::string &amp;name, const glm::mat4 *values, std::size_t count)</div><div class="ttdoc">Submit a contiguous matrix palette. Backends may batch the entire array.</div><div class="ttdef"><b>Definition</b> <a href="#l00026">Shader.h:26</a></div></div>
 <div class="ttc" id="aclass_no_job_1_1_shader_html_a9d6ae3dfbbf2f00bcc7d728d1c7bf9b4"><div class="ttname"><a href="class_no_job_1_1_shader.html#a9d6ae3dfbbf2f00bcc7d728d1c7bf9b4">NoJob::Shader::SetFloat3</a></div><div class="ttdeci">virtual void SetFloat3(const std::string &amp;name, const glm::vec3 &amp;value)=0</div></div>
 <div class="ttc" id="aclass_no_job_1_1_shader_html_aaccd060ebc293c10aa42761345053e16"><div class="ttname"><a href="class_no_job_1_1_shader.html#aaccd060ebc293c10aa42761345053e16">NoJob::Shader::Create</a></div><div class="ttdeci">static std::shared_ptr&lt; Shader &gt; Create(const std::string &amp;vertexSource, const std::string &amp;fragmentSource)</div><div class="ttdef"><b>Definition</b> <a href="_shader_8cpp_source.html#l00008">Shader.cpp:8</a></div></div>
 <div class="ttc" id="aclass_no_job_1_1_shader_html_ab946f201fbea76e997002efa0a83b2cd"><div class="ttname"><a href="class_no_job_1_1_shader.html#ab946f201fbea76e997002efa0a83b2cd">NoJob::Shader::SetInt</a></div><div class="ttdeci">virtual void SetInt(const std::string &amp;name, int value)=0</div></div>

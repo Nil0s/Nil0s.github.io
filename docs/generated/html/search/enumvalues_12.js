@@ -1,5 +1,4 @@
 var searchData=
 [
-  ['vec3_0',['Vec3',['../namespace_no_job.html#aeaced22f27f1dedcf7f7e22230a8e242a01b2dc1a2922d9be9e12ef0709600977',1,'NoJob']]],
-  ['vulkan_1',['Vulkan',['../namespace_no_job.html#a6632b1591a5770e6eee32e33dad2841ca38625270231b647116c80bcbc4f9d1d8',1,'NoJob']]]
+  ['unknown_0',['Unknown',['../namespace_no_job.html#a6f51823d7a071a8d5f8f43e8c7e4cba4a88183b946cc5f0e8c96b2e66e1c74a7e',1,'NoJob']]]
 ];

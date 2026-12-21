@@ -8,5 +8,6 @@ var class_no_job_1_1_open_g_l_shader =
     [ "SetFloat4", "class_no_job_1_1_open_g_l_shader.html#af7538a63a33f45bf42fac04c8844361c", null ],
     [ "SetInt", "class_no_job_1_1_open_g_l_shader.html#af206a4aca0ad5887c8d9e67d9684843c", null ],
     [ "SetMat4", "class_no_job_1_1_open_g_l_shader.html#aa5530931eba68ce39f32c97ba89f0b9e", null ],
+    [ "SetMatrixArray", "class_no_job_1_1_open_g_l_shader.html#ae3deb9d5422c71515f69770670aa1647", null ],
     [ "Unbind", "class_no_job_1_1_open_g_l_shader.html#a52f1a58402fb1646b4f729d2d22e456e", null ]
 ];

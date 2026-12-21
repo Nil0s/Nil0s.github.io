@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">NoJobEngine<span id="projectnumber">&#160;2.4</span>
+   <div id="projectname">NoJobEngine<span id="projectnumber">&#160;2.12</span>
    </div>
   </td>
  </tr>
@@ -123,15 +123,23 @@ Inheritance diagram for NoJob::ScriptableEntity:</div>
  <div class="center">
   <img src="class_no_job_1_1_scriptable_entity.png" usemap="#NoJob_3A_3AScriptableEntity_map" alt=""/>
   <map id="NoJob_3A_3AScriptableEntity_map" name="NoJob_3A_3AScriptableEntity_map">
-<area href="class_no_job_1_1_b_t_script_controller.html" alt="NoJob::BTScriptController" shape="rect" coords="182,56,354,80"/>
-<area href="class_no_job_1_1_generic_neural_agent.html" alt="NoJob::GenericNeuralAgent" shape="rect" coords="182,112,354,136"/>
-<area href="class_no_job_1_1_neural_training_agent.html" alt="NoJob::NeuralTrainingAgent" shape="rect" coords="182,168,354,192"/>
-<area href="class_no_job_1_1_oscillator.html" alt="NoJob::Oscillator" shape="rect" coords="182,224,354,248"/>
-<area href="class_no_job_1_1_pong_ball_demo.html" alt="NoJob::PongBallDemo" shape="rect" coords="182,280,354,304"/>
-<area href="class_no_job_1_1_r_l_curriculum_race.html" title="Compare two frozen policies on matching courses during Play." alt="NoJob::RLCurriculumRace" shape="rect" coords="182,336,354,360"/>
-<area href="class_no_job_1_1_r_l_team_race.html" alt="NoJob::RLTeamRace" shape="rect" coords="182,392,354,416"/>
-<area href="class_no_job_1_1_r_l_tracking_agent.html" title="Drives a cube along X/Z with a shared axis policy using the same observations and actions as Tracking..." alt="NoJob::RLTrackingAgent" shape="rect" coords="182,448,354,472"/>
-<area href="class_no_job_1_1_rotator.html" alt="NoJob::Rotator" shape="rect" coords="182,504,354,528"/>
+<area href="class_no_job_1_1_arena_example.html" title="Read-only match diagnostics exposed by the example script to its Play test." alt="NoJob::ArenaExample" shape="rect" coords="182,56,354,80"/>
+<area href="class_no_job_1_1_b_t_script_controller.html" alt="NoJob::BTScriptController" shape="rect" coords="182,112,354,136"/>
+<area href="class_no_job_1_1_courier_route.html" title="Supply speed and heading only. The animation root provides all translation." alt="NoJob::CourierRoute" shape="rect" coords="182,168,354,192"/>
+<area href="class_no_job_1_1_director_example.html" title="Read-only example interface used by the automated Play check." alt="NoJob::DirectorExample" shape="rect" coords="182,224,354,248"/>
+<area href="class_no_job_1_1_generic_neural_agent.html" alt="NoJob::GenericNeuralAgent" shape="rect" coords="182,280,354,304"/>
+<area href="class_no_job_1_1_guard_brain.html" title="Feed perception to a private memory and expose its decision to a reactive tree. Add HybridGuard for n..." alt="NoJob::GuardBrain" shape="rect" coords="182,336,354,360"/>
+<area href="class_no_job_1_1_hybrid_guard.html" title="Native actions for a BTAssetAgent with perception and a NavAgent. Each successful action issues one c..." alt="NoJob::HybridGuard" shape="rect" coords="182,392,354,416"/>
+<area href="class_no_job_1_1_hybrid_motion.html" title="Animate local joint pivots independently of navigation and perception." alt="NoJob::HybridMotion" shape="rect" coords="182,448,354,472"/>
+<area href="class_no_job_1_1_infiltrator.html" title="Emit step stimuli from skeletal markers. The player can crouch-walk quietly with Shift or switch back..." alt="NoJob::Infiltrator" shape="rect" coords="182,504,354,528"/>
+<area href="class_no_job_1_1_neural_training_agent.html" alt="NoJob::NeuralTrainingAgent" shape="rect" coords="182,560,354,584"/>
+<area href="class_no_job_1_1_noise_relay.html" title="Trigger a spatial cue once per button press or at a configured demonstration time." alt="NoJob::NoiseRelay" shape="rect" coords="182,616,354,640"/>
+<area href="class_no_job_1_1_oscillator.html" alt="NoJob::Oscillator" shape="rect" coords="182,672,354,696"/>
+<area href="class_no_job_1_1_pong_ball_demo.html" alt="NoJob::PongBallDemo" shape="rect" coords="182,728,354,752"/>
+<area href="class_no_job_1_1_r_l_curriculum_race.html" title="Compare two frozen policies on matching courses during Play." alt="NoJob::RLCurriculumRace" shape="rect" coords="182,784,354,808"/>
+<area href="class_no_job_1_1_r_l_team_race.html" alt="NoJob::RLTeamRace" shape="rect" coords="182,840,354,864"/>
+<area href="class_no_job_1_1_r_l_tracking_agent.html" title="Drives a cube along X/Z with a shared axis policy using the same observations and actions as Tracking..." alt="NoJob::RLTrackingAgent" shape="rect" coords="182,896,354,920"/>
+<area href="class_no_job_1_1_rotator.html" alt="NoJob::Rotator" shape="rect" coords="182,952,354,976"/>
   </map>
 </div></div>
 <table class="memberdecls">
@@ -259,6 +267,8 @@ Friends</h2></td></tr>
 </div><div class="memdoc">
 
 <p class="definition">Definition at line <a class="el" href="_scriptable_entity_8h_source.html#l00055">55</a> of file <a class="el" href="_scriptable_entity_8h_source.html">ScriptableEntity.h</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="_guard_brain_8cpp_source.html#l00030">NoJob::GuardBrain::InspectDecision()</a>.</p>
 
 </div>
 </div>
@@ -403,7 +413,7 @@ template&lt;typename T&gt; </div>
 
 <p class="definition">Definition at line <a class="el" href="_scriptable_entity_8h_source.html#l00059">59</a> of file <a class="el" href="_scriptable_entity_8h_source.html">ScriptableEntity.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_b_t_gameplay_8h_source.html#l00161">NoJob::BTAssetAgent::CreateTree()</a>, <a class="el" href="_native_scripts_8h_source.html#l00033">NoJob::Oscillator::OnCreate()</a>, <a class="el" href="_native_scripts_8h_source.html#l00169">NoJob::GenericNeuralAgent::OnUpdate()</a>, <a class="el" href="_native_scripts_8h_source.html#l00081">NoJob::NeuralTrainingAgent::OnUpdate()</a>, <a class="el" href="_native_scripts_8h_source.html#l00034">NoJob::Oscillator::OnUpdate()</a>, <a class="el" href="_native_scripts_8h_source.html#l00247">NoJob::PongBallDemo::OnUpdate()</a>, and <a class="el" href="_native_scripts_8h_source.html#l00023">NoJob::Rotator::OnUpdate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_b_t_gameplay_8h_source.html#l00163">NoJob::BTAssetAgent::CreateTree()</a>, <a class="el" href="_guard_brain_8cpp_source.html#l00136">NoJob::GuardBrain::Evaluate()</a>, <a class="el" href="_guard_brain_8cpp_source.html#l00061">NoJob::GuardBrain::OnCreate()</a>, <a class="el" href="_hybrid_guard_8cpp_source.html#l00053">NoJob::HybridGuard::OnCreate()</a>, <a class="el" href="_hybrid_motion_8cpp_source.html#l00027">NoJob::HybridMotion::OnCreate()</a>, <a class="el" href="_infiltrator_8cpp_source.html#l00015">NoJob::Infiltrator::OnCreate()</a>, <a class="el" href="_noise_relay_8cpp_source.html#l00015">NoJob::NoiseRelay::OnCreate()</a>, <a class="el" href="_native_scripts_8h_source.html#l00033">NoJob::Oscillator::OnCreate()</a>, <a class="el" href="_courier_route_8cpp_source.html#l00013">NoJob::CourierRoute::OnUpdate()</a>, <a class="el" href="_native_scripts_8h_source.html#l00169">NoJob::GenericNeuralAgent::OnUpdate()</a>, <a class="el" href="_guard_brain_8cpp_source.html#l00073">NoJob::GuardBrain::OnUpdate()</a>, <a class="el" href="_hybrid_guard_8cpp_source.html#l00059">NoJob::HybridGuard::OnUpdate()</a>, <a class="el" href="_hybrid_motion_8cpp_source.html#l00032">NoJob::HybridMotion::OnUpdate()</a>, <a class="el" href="_infiltrator_8cpp_source.html#l00019">NoJob::Infiltrator::OnUpdate()</a>, <a class="el" href="_native_scripts_8h_source.html#l00081">NoJob::NeuralTrainingAgent::OnUpdate()</a>, <a class="el" href="_noise_relay_8cpp_source.html#l00016">NoJob::NoiseRelay::OnUpdate()</a>, <a class="el" href="_native_scripts_8h_source.html#l00034">NoJob::Oscillator::OnUpdate()</a>, <a class="el" href="_native_scripts_8h_source.html#l00247">NoJob::PongBallDemo::OnUpdate()</a>, <a class="el" href="_native_scripts_8h_source.html#l00023">NoJob::Rotator::OnUpdate()</a>, <a class="el" href="_hybrid_guard_8cpp_source.html#l00147">NoJob::HybridGuard::Patrol()</a>, <a class="el" href="_hybrid_guard_8cpp_source.html#l00099">NoJob::HybridGuard::Pursue()</a>, <a class="el" href="_guard_brain_8cpp_source.html#l00168">NoJob::GuardBrain::Respond()</a>, <a class="el" href="_hybrid_guard_8cpp_source.html#l00137">NoJob::HybridGuard::Search()</a>, and <a class="el" href="_hybrid_guard_8cpp_source.html#l00068">NoJob::HybridGuard::Strike()</a>.</p>
 
 </div>
 </div>
@@ -432,7 +442,7 @@ template&lt;typename T&gt; </div>
 
 <p class="definition">Definition at line <a class="el" href="_scriptable_entity_8h_source.html#l00064">64</a> of file <a class="el" href="_scriptable_entity_8h_source.html">ScriptableEntity.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_b_t_gameplay_8h_source.html#l00161">NoJob::BTAssetAgent::CreateTree()</a>, <a class="el" href="_native_scripts_8h_source.html#l00168">NoJob::GenericNeuralAgent::OnDestroy()</a>, <a class="el" href="_native_scripts_8h_source.html#l00080">NoJob::NeuralTrainingAgent::OnDestroy()</a>, <a class="el" href="_b_t_gameplay_8h_source.html#l00271">NoJob::BTAssetAgent::OnTreeStarted()</a>, <a class="el" href="_b_t_gameplay_8h_source.html#l00277">NoJob::BTAssetAgent::OnTreeStopped()</a>, <a class="el" href="_native_scripts_8h_source.html#l00169">NoJob::GenericNeuralAgent::OnUpdate()</a>, and <a class="el" href="_native_scripts_8h_source.html#l00081">NoJob::NeuralTrainingAgent::OnUpdate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_b_t_gameplay_8h_source.html#l00163">NoJob::BTAssetAgent::CreateTree()</a>, <a class="el" href="_guard_brain_8cpp_source.html#l00030">NoJob::GuardBrain::InspectDecision()</a>, <a class="el" href="_battle_director_8cpp_source.html#l00156">NoJob::BattleDirector::OnCreate()</a>, <a class="el" href="_guard_brain_8cpp_source.html#l00061">NoJob::GuardBrain::OnCreate()</a>, <a class="el" href="_hybrid_motion_8cpp_source.html#l00027">NoJob::HybridMotion::OnCreate()</a>, <a class="el" href="_tactical_arena_8cpp_source.html#l00126">NoJob::TacticalArena::OnCreate()</a>, <a class="el" href="_native_scripts_8h_source.html#l00168">NoJob::GenericNeuralAgent::OnDestroy()</a>, <a class="el" href="_native_scripts_8h_source.html#l00080">NoJob::NeuralTrainingAgent::OnDestroy()</a>, <a class="el" href="_b_t_gameplay_8h_source.html#l00273">NoJob::BTAssetAgent::OnTreeStarted()</a>, <a class="el" href="_b_t_gameplay_8h_source.html#l00279">NoJob::BTAssetAgent::OnTreeStopped()</a>, <a class="el" href="_battle_director_8cpp_source.html#l00204">NoJob::BattleDirector::OnUpdate()</a>, <a class="el" href="_b_t_script_bridge_8h_source.html#l00086">NoJob::BTScriptController::OnUpdate()</a>, <a class="el" href="_native_scripts_8h_source.html#l00169">NoJob::GenericNeuralAgent::OnUpdate()</a>, <a class="el" href="_guard_brain_8cpp_source.html#l00073">NoJob::GuardBrain::OnUpdate()</a>, <a class="el" href="_infiltrator_8cpp_source.html#l00019">NoJob::Infiltrator::OnUpdate()</a>, <a class="el" href="_native_scripts_8h_source.html#l00081">NoJob::NeuralTrainingAgent::OnUpdate()</a>, <a class="el" href="_noise_relay_8cpp_source.html#l00016">NoJob::NoiseRelay::OnUpdate()</a>, <a class="el" href="_tactical_arena_8cpp_source.html#l00146">NoJob::TacticalArena::OnUpdate()</a>, and <a class="el" href="_hybrid_guard_8cpp_source.html#l00137">NoJob::HybridGuard::Search()</a>.</p>
 
 </div>
 </div>
@@ -534,7 +544,7 @@ template&lt;typename T&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>True when the script exposes neural diagnostics. </dd></dl>
 
-<p>Reimplemented in <a class="el" href="class_no_job_1_1_r_l_curriculum_race.html#a58d4220b6ef4a00a17aa60083cc0a9ac">NoJob::RLCurriculumRace</a>, <a class="el" href="class_no_job_1_1_r_l_team_race.html#aa068480df8e7f296a52c10b96a3dcd04">NoJob::RLTeamRace</a>, and <a class="el" href="class_no_job_1_1_r_l_tracking_agent.html#a1229cc4942a34f95fe68e6646b624658">NoJob::RLTrackingAgent</a>.</p>
+<p>Reimplemented in <a class="el" href="class_no_job_1_1_hybrid_guard.html#ab2acc89b3231ed8a273ddb66c08fb629">NoJob::HybridGuard</a>, <a class="el" href="class_no_job_1_1_r_l_curriculum_race.html#a58d4220b6ef4a00a17aa60083cc0a9ac">NoJob::RLCurriculumRace</a>, <a class="el" href="class_no_job_1_1_r_l_team_race.html#aa068480df8e7f296a52c10b96a3dcd04">NoJob::RLTeamRace</a>, and <a class="el" href="class_no_job_1_1_r_l_tracking_agent.html#a1229cc4942a34f95fe68e6646b624658">NoJob::RLTrackingAgent</a>.</p>
 
 <p class="definition">Definition at line <a class="el" href="_scriptable_entity_8h_source.html#l00039">39</a> of file <a class="el" href="_scriptable_entity_8h_source.html">ScriptableEntity.h</a>.</p>
 
@@ -600,7 +610,7 @@ template&lt;typename T&gt; </div>
 
 <p class="definition">Definition at line <a class="el" href="_scriptable_entity_8h_source.html#l00062">62</a> of file <a class="el" href="_scriptable_entity_8h_source.html">ScriptableEntity.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_b_t_gameplay_8h_source.html#l00161">NoJob::BTAssetAgent::CreateTree()</a>, <a class="el" href="_native_scripts_8h_source.html#l00169">NoJob::GenericNeuralAgent::OnUpdate()</a>, and <a class="el" href="_native_scripts_8h_source.html#l00081">NoJob::NeuralTrainingAgent::OnUpdate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_b_t_gameplay_8h_source.html#l00163">NoJob::BTAssetAgent::CreateTree()</a>, <a class="el" href="_guard_brain_8cpp_source.html#l00136">NoJob::GuardBrain::Evaluate()</a>, <a class="el" href="_courier_route_8cpp_source.html#l00013">NoJob::CourierRoute::OnUpdate()</a>, <a class="el" href="_native_scripts_8h_source.html#l00169">NoJob::GenericNeuralAgent::OnUpdate()</a>, <a class="el" href="_hybrid_guard_8cpp_source.html#l00059">NoJob::HybridGuard::OnUpdate()</a>, <a class="el" href="_infiltrator_8cpp_source.html#l00019">NoJob::Infiltrator::OnUpdate()</a>, <a class="el" href="_native_scripts_8h_source.html#l00081">NoJob::NeuralTrainingAgent::OnUpdate()</a>, <a class="el" href="_hybrid_guard_8cpp_source.html#l00147">NoJob::HybridGuard::Patrol()</a>, <a class="el" href="_guard_brain_8cpp_source.html#l00168">NoJob::GuardBrain::Respond()</a>, <a class="el" href="_hybrid_guard_8cpp_source.html#l00137">NoJob::HybridGuard::Search()</a>, and <a class="el" href="_hybrid_guard_8cpp_source.html#l00068">NoJob::HybridGuard::Strike()</a>.</p>
 
 </div>
 </div>
@@ -629,7 +639,7 @@ template&lt;typename T&gt; </div>
 
 <p>Called when the runtime script instance is created. </p>
 
-<p>Reimplemented in <a class="el" href="class_no_job_1_1_b_t_script_controller.html#a56edaf1597e9c799d50e8179c2e66cd1">NoJob::BTScriptController</a>, <a class="el" href="class_no_job_1_1_generic_neural_agent.html#a3d2017f81fdacb6b166bcf65f6c67692">NoJob::GenericNeuralAgent</a>, <a class="el" href="class_no_job_1_1_neural_training_agent.html#a30ca64109133099fc53e52aeea9f1ce0">NoJob::NeuralTrainingAgent</a>, <a class="el" href="class_no_job_1_1_oscillator.html#a5da535e2ea44e1d82354a2da258295b1">NoJob::Oscillator</a>, <a class="el" href="class_no_job_1_1_r_l_curriculum_race.html#a4c90d57b2fb0748ffbca7a309cba933c">NoJob::RLCurriculumRace</a>, <a class="el" href="class_no_job_1_1_r_l_team_race.html#a7d8d80ae0c8cb096da1b93bbf8b59baa">NoJob::RLTeamRace</a>, and <a class="el" href="class_no_job_1_1_r_l_tracking_agent.html#a7d3c0c0cdb430770a9635139fa354236">NoJob::RLTrackingAgent</a>.</p>
+<p>Reimplemented in <a class="el" href="class_no_job_1_1_battle_director.html#a6ab3538a45185f25206ac31c4e21bac9">NoJob::BattleDirector</a>, <a class="el" href="class_no_job_1_1_b_t_script_controller.html#a56edaf1597e9c799d50e8179c2e66cd1">NoJob::BTScriptController</a>, <a class="el" href="class_no_job_1_1_generic_neural_agent.html#a3d2017f81fdacb6b166bcf65f6c67692">NoJob::GenericNeuralAgent</a>, <a class="el" href="class_no_job_1_1_guard_brain.html#a276527dbf131ea8d1ea835c61403c854">NoJob::GuardBrain</a>, <a class="el" href="class_no_job_1_1_hybrid_guard.html#a0f61ba5cdd2cebd45c5e608ceda5a61f">NoJob::HybridGuard</a>, <a class="el" href="class_no_job_1_1_hybrid_motion.html#a206aeac462b4f67e375bcdf1d497d9ee">NoJob::HybridMotion</a>, <a class="el" href="class_no_job_1_1_infiltrator.html#a5a03ef6b2f020e605055ee3768f77e64">NoJob::Infiltrator</a>, <a class="el" href="class_no_job_1_1_neural_training_agent.html#a30ca64109133099fc53e52aeea9f1ce0">NoJob::NeuralTrainingAgent</a>, <a class="el" href="class_no_job_1_1_noise_relay.html#a4b82ffbe010d686b760ef41b9889d575">NoJob::NoiseRelay</a>, <a class="el" href="class_no_job_1_1_oscillator.html#a5da535e2ea44e1d82354a2da258295b1">NoJob::Oscillator</a>, <a class="el" href="class_no_job_1_1_r_l_curriculum_race.html#a4c90d57b2fb0748ffbca7a309cba933c">NoJob::RLCurriculumRace</a>, <a class="el" href="class_no_job_1_1_r_l_team_race.html#a7d8d80ae0c8cb096da1b93bbf8b59baa">NoJob::RLTeamRace</a>, <a class="el" href="class_no_job_1_1_r_l_tracking_agent.html#a7d3c0c0cdb430770a9635139fa354236">NoJob::RLTrackingAgent</a>, and <a class="el" href="class_no_job_1_1_tactical_arena.html#a6a8ddb8e821a8be2c9c19122d3b3ba0e">NoJob::TacticalArena</a>.</p>
 
 <p class="definition">Definition at line <a class="el" href="_scriptable_entity_8h_source.html#l00028">28</a> of file <a class="el" href="_scriptable_entity_8h_source.html">ScriptableEntity.h</a>.</p>
 
@@ -697,7 +707,7 @@ template&lt;typename T&gt; </div>
   </dd>
 </dl>
 
-<p>Reimplemented in <a class="el" href="class_no_job_1_1_b_t_script_controller.html#a0de30579a32448cd5cee223757e00c32">NoJob::BTScriptController</a>, <a class="el" href="class_no_job_1_1_generic_neural_agent.html#ad6e6372ca1bc4134a786b74784c9d665">NoJob::GenericNeuralAgent</a>, <a class="el" href="class_no_job_1_1_neural_training_agent.html#a974d2addf039d60cb0e4ce7f2590bced">NoJob::NeuralTrainingAgent</a>, <a class="el" href="class_no_job_1_1_oscillator.html#a1a45d6e3eeba371221ae1572ffcc01be">NoJob::Oscillator</a>, <a class="el" href="class_no_job_1_1_pong_ball_demo.html#a9707f851ae816b96b91772fd90cbb6df">NoJob::PongBallDemo</a>, <a class="el" href="class_no_job_1_1_r_l_curriculum_race.html#a4d10b6b52e92e840a57b9f974f8d1630">NoJob::RLCurriculumRace</a>, <a class="el" href="class_no_job_1_1_r_l_team_race.html#a8be978207114c2f8e3d25d9ee9073edb">NoJob::RLTeamRace</a>, <a class="el" href="class_no_job_1_1_r_l_tracking_agent.html#a4601c46b012ca63748fc5ca7d87fe9e5">NoJob::RLTrackingAgent</a>, and <a class="el" href="class_no_job_1_1_rotator.html#ab0dc1f5ad102c6ec92947a9b80e0f8a0">NoJob::Rotator</a>.</p>
+<p>Reimplemented in <a class="el" href="class_no_job_1_1_battle_director.html#a8a621ebee1d704b2b657020ef48d1810">NoJob::BattleDirector</a>, <a class="el" href="class_no_job_1_1_b_t_script_controller.html#a0de30579a32448cd5cee223757e00c32">NoJob::BTScriptController</a>, <a class="el" href="class_no_job_1_1_courier_route.html#ad4fda94c6a076673bf4fe36bb8684b88">NoJob::CourierRoute</a>, <a class="el" href="class_no_job_1_1_generic_neural_agent.html#ad6e6372ca1bc4134a786b74784c9d665">NoJob::GenericNeuralAgent</a>, <a class="el" href="class_no_job_1_1_guard_brain.html#a173d9d60df03c70174690c11edf8218e">NoJob::GuardBrain</a>, <a class="el" href="class_no_job_1_1_hybrid_guard.html#a556e401629a1b8b1e229260b8ba654eb">NoJob::HybridGuard</a>, <a class="el" href="class_no_job_1_1_hybrid_motion.html#a6179af7e9ee703514f7bcdbf3d77079d">NoJob::HybridMotion</a>, <a class="el" href="class_no_job_1_1_infiltrator.html#a7703e2d0f96a4496a024d7471ec045ee">NoJob::Infiltrator</a>, <a class="el" href="class_no_job_1_1_neural_training_agent.html#a974d2addf039d60cb0e4ce7f2590bced">NoJob::NeuralTrainingAgent</a>, <a class="el" href="class_no_job_1_1_noise_relay.html#ad42cd3bf827455c149de862118a87c85">NoJob::NoiseRelay</a>, <a class="el" href="class_no_job_1_1_oscillator.html#a1a45d6e3eeba371221ae1572ffcc01be">NoJob::Oscillator</a>, <a class="el" href="class_no_job_1_1_pong_ball_demo.html#a9707f851ae816b96b91772fd90cbb6df">NoJob::PongBallDemo</a>, <a class="el" href="class_no_job_1_1_r_l_curriculum_race.html#a4d10b6b52e92e840a57b9f974f8d1630">NoJob::RLCurriculumRace</a>, <a class="el" href="class_no_job_1_1_r_l_team_race.html#a8be978207114c2f8e3d25d9ee9073edb">NoJob::RLTeamRace</a>, <a class="el" href="class_no_job_1_1_r_l_tracking_agent.html#a4601c46b012ca63748fc5ca7d87fe9e5">NoJob::RLTrackingAgent</a>, <a class="el" href="class_no_job_1_1_rotator.html#ab0dc1f5ad102c6ec92947a9b80e0f8a0">NoJob::Rotator</a>, and <a class="el" href="class_no_job_1_1_tactical_arena.html#a8e8398446cde2a0d4c1c05a96d5a2bfe">NoJob::TacticalArena</a>.</p>
 
 <p class="definition">Definition at line <a class="el" href="_scriptable_entity_8h_source.html#l00031">31</a> of file <a class="el" href="_scriptable_entity_8h_source.html">ScriptableEntity.h</a>.</p>
 
@@ -725,6 +735,8 @@ template&lt;typename T&gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>Reimplemented in <a class="el" href="class_no_job_1_1_guard_brain.html#a89be982550f7b689702bc26fb0b86f85">NoJob::GuardBrain</a>, and <a class="el" href="class_no_job_1_1_hybrid_guard.html#a28a3de6c39143736daba280cb2f8719f">NoJob::HybridGuard</a>.</p>
 
 <p class="definition">Definition at line <a class="el" href="_scriptable_entity_8h_source.html#l00043">43</a> of file <a class="el" href="_scriptable_entity_8h_source.html">ScriptableEntity.h</a>.</p>
 
@@ -784,7 +796,7 @@ template&lt;typename T&gt; </div>
 
 <p class="definition">Definition at line <a class="el" href="_scriptable_entity_8h_source.html#l00075">75</a> of file <a class="el" href="_scriptable_entity_8h_source.html">ScriptableEntity.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_native_scripts_8h_source.html#l00150">NoJob::GenericNeuralAgent::OnCreate()</a>, <a class="el" href="_native_scripts_8h_source.html#l00050">NoJob::NeuralTrainingAgent::OnCreate()</a>, <a class="el" href="_r_l_curriculum_race_8cpp_source.html#l00069">NoJob::RLCurriculumRace::OnCreate()</a>, <a class="el" href="_r_l_team_race_8cpp_source.html#l00049">NoJob::RLTeamRace::OnCreate()</a>, <a class="el" href="_native_scripts_8h_source.html#l00169">NoJob::GenericNeuralAgent::OnUpdate()</a>, and <a class="el" href="_native_scripts_8h_source.html#l00081">NoJob::NeuralTrainingAgent::OnUpdate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_native_scripts_8h_source.html#l00150">NoJob::GenericNeuralAgent::OnCreate()</a>, <a class="el" href="_native_scripts_8h_source.html#l00050">NoJob::NeuralTrainingAgent::OnCreate()</a>, <a class="el" href="_r_l_curriculum_race_8cpp_source.html#l00069">NoJob::RLCurriculumRace::OnCreate()</a>, <a class="el" href="_r_l_team_race_8cpp_source.html#l00049">NoJob::RLTeamRace::OnCreate()</a>, <a class="el" href="_native_scripts_8h_source.html#l00169">NoJob::GenericNeuralAgent::OnUpdate()</a>, <a class="el" href="_guard_brain_8cpp_source.html#l00073">NoJob::GuardBrain::OnUpdate()</a>, <a class="el" href="_native_scripts_8h_source.html#l00081">NoJob::NeuralTrainingAgent::OnUpdate()</a>, and <a class="el" href="_hybrid_guard_8cpp_source.html#l00068">NoJob::HybridGuard::Strike()</a>.</p>
 
 </div>
 </div>
@@ -813,7 +825,7 @@ template&lt;typename T&gt; </div>
 
 <p class="definition">Definition at line <a class="el" href="_scriptable_entity_8h_source.html#l00067">67</a> of file <a class="el" href="_scriptable_entity_8h_source.html">ScriptableEntity.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_native_scripts_8h_source.html#l00169">NoJob::GenericNeuralAgent::OnUpdate()</a>, <a class="el" href="_native_scripts_8h_source.html#l00081">NoJob::NeuralTrainingAgent::OnUpdate()</a>, <a class="el" href="_r_l_curriculum_race_8cpp_source.html#l00082">NoJob::RLCurriculumRace::OnUpdate()</a>, and <a class="el" href="_r_l_team_race_8cpp_source.html#l00067">NoJob::RLTeamRace::OnUpdate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_native_scripts_8h_source.html#l00169">NoJob::GenericNeuralAgent::OnUpdate()</a>, <a class="el" href="_guard_brain_8cpp_source.html#l00073">NoJob::GuardBrain::OnUpdate()</a>, <a class="el" href="_hybrid_guard_8cpp_source.html#l00059">NoJob::HybridGuard::OnUpdate()</a>, <a class="el" href="_native_scripts_8h_source.html#l00081">NoJob::NeuralTrainingAgent::OnUpdate()</a>, <a class="el" href="_r_l_curriculum_race_8cpp_source.html#l00082">NoJob::RLCurriculumRace::OnUpdate()</a>, and <a class="el" href="_r_l_team_race_8cpp_source.html#l00067">NoJob::RLTeamRace::OnUpdate()</a>.</p>
 
 </div>
 </div>

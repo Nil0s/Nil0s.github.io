@@ -1,6 +1,8 @@
 var class_no_job_1_1_mesh =
 [
     [ "Mesh", "class_no_job_1_1_mesh.html#a58d7e73c9d49d758f293407a479f0a7e", null ],
+    [ "BoundsMax", "class_no_job_1_1_mesh.html#a2e96687fabb9db1833652fdd9e52a5e3", null ],
+    [ "BoundsMin", "class_no_job_1_1_mesh.html#a674a690297cfb0d1487771a4056e3eca", null ],
     [ "CreateCube", "class_no_job_1_1_mesh.html#a0d4447a4bd82fecadd9fda35fae32639", null ],
     [ "CreatePrimitive", "class_no_job_1_1_mesh.html#ad2f7c15273d19d495b1a0a385c70c0db", null ],
     [ "GetPrimitiveType", "class_no_job_1_1_mesh.html#a3a54658404903133ac288f3b5f5d9469", null ],

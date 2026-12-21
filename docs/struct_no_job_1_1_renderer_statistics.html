@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">NoJobEngine<span id="projectnumber">&#160;2.4</span>
+   <div id="projectname">NoJobEngine<span id="projectnumber">&#160;2.12</span>
    </div>
   </td>
  </tr>
@@ -123,7 +123,17 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:a41b6ffbbaf4398426d57247aa73ac3a4" id="r_a41b6ffbbaf4398426d57247aa73ac3a4"><td class="memItemLeft">std::uint64_t&#160;</td><td class="memItemRight"><a class="el" href="#a41b6ffbbaf4398426d57247aa73ac3a4">Triangles</a> = 0</td></tr>
 <tr class="memitem:a0a67fdde3fda99fe2306f10670fba3b3" id="r_a0a67fdde3fda99fe2306f10670fba3b3"><td class="memItemLeft">std::uint64_t&#160;</td><td class="memItemRight"><a class="el" href="#a0a67fdde3fda99fe2306f10670fba3b3">ShadowTriangles</a> = 0</td></tr>
 <tr class="memitem:ae26a68670d1086ee9f9e76623d04ab7a" id="r_ae26a68670d1086ee9f9e76623d04ab7a"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#ae26a68670d1086ee9f9e76623d04ab7a">CPUTimeMs</a> = 0.0f</td></tr>
+<tr class="memitem:af8487de3730e37b70a2fc141354ea43e" id="r_af8487de3730e37b70a2fc141354ea43e"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#af8487de3730e37b70a2fc141354ea43e">GatherMs</a> =0</td></tr>
+<tr class="memitem:a29ed039720e12fc56162f86308d7f079" id="r_a29ed039720e12fc56162f86308d7f079"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#a29ed039720e12fc56162f86308d7f079">ShadowMs</a> =0</td></tr>
+<tr class="memitem:a19c9f327da86aacdb5526cf8d5225e0f" id="r_a19c9f327da86aacdb5526cf8d5225e0f"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#a19c9f327da86aacdb5526cf8d5225e0f">MainPassMs</a> =0</td></tr>
+<tr class="memitem:a31564ab581e473853e4af232a5cae88c" id="r_a31564ab581e473853e4af232a5cae88c"><td class="memItemLeft">std::uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a31564ab581e473853e4af232a5cae88c">Culled</a> =0</td></tr>
+<tr class="memitem:aea8b444672e13a8f96cb59474bee5bf1" id="r_aea8b444672e13a8f96cb59474bee5bf1"><td class="memItemLeft">std::uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#aea8b444672e13a8f96cb59474bee5bf1">InstanceBatches</a> =0</td></tr>
+<tr class="memitem:a34b7a22636164b6b680679c5861ec9d2" id="r_a34b7a22636164b6b680679c5861ec9d2"><td class="memItemLeft">std::uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a34b7a22636164b6b680679c5861ec9d2">Instances</a> =0</td></tr>
+<tr class="memitem:a5ffde0c052ee108c9cc660b1424c0641" id="r_a5ffde0c052ee108c9cc660b1424c0641"><td class="memItemLeft">std::uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a5ffde0c052ee108c9cc660b1424c0641">SkinnedInstances</a> =0</td></tr>
+<tr class="memdesc:a5ffde0c052ee108c9cc660b1424c0641"><td class="mdescLeft">&#160;</td><td class="mdescRight">Animated actors drawn in shared main-pass submissions.  <br /></td></tr>
 <tr class="memitem:a6187df6d74b7b7f658ca1f20c5ceea8c" id="r_a6187df6d74b7b7f658ca1f20c5ceea8c"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#a6187df6d74b7b7f658ca1f20c5ceea8c">GPUTimeMs</a> = 0.0f</td></tr>
+<tr class="memitem:a41201c2b830b2538c51af2ed08cecb8c" id="r_a41201c2b830b2538c51af2ed08cecb8c"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#a41201c2b830b2538c51af2ed08cecb8c">GPUShadowMs</a> =0</td></tr>
+<tr class="memitem:a5c3722f521d3973942b132127cd61ef1" id="r_a5c3722f521d3973942b132127cd61ef1"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#a5c3722f521d3973942b132127cd61ef1">GPUMainMs</a> =0</td></tr>
 <tr class="memitem:a05ba64b93912c5fc2ff762373460c055" id="r_a05ba64b93912c5fc2ff762373460c055"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a05ba64b93912c5fc2ff762373460c055">GPUTimeValid</a> = false</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
@@ -146,6 +156,22 @@ Public Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="a31564ab581e473853e4af232a5cae88c" name="a31564ab581e473853e4af232a5cae88c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a31564ab581e473853e4af232a5cae88c">&#9670;&#160;</a></span>Culled</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::uint32_t NoJob::RendererStatistics::Culled =0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="_scene_renderer_8h_source.html#l00023">23</a> of file <a class="el" href="_scene_renderer_8h_source.html">SceneRenderer.h</a>.</p>
+
+</div>
+</div>
 <a id="a1fe0d831a0d328b42e4bce936a54ca7b" name="a1fe0d831a0d328b42e4bce936a54ca7b"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a1fe0d831a0d328b42e4bce936a54ca7b">&#9670;&#160;</a></span>DrawCalls</h2>
 
@@ -162,6 +188,54 @@ Public Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="af8487de3730e37b70a2fc141354ea43e" name="af8487de3730e37b70a2fc141354ea43e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af8487de3730e37b70a2fc141354ea43e">&#9670;&#160;</a></span>GatherMs</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">float NoJob::RendererStatistics::GatherMs =0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="_scene_renderer_8h_source.html#l00022">22</a> of file <a class="el" href="_scene_renderer_8h_source.html">SceneRenderer.h</a>.</p>
+
+</div>
+</div>
+<a id="a5c3722f521d3973942b132127cd61ef1" name="a5c3722f521d3973942b132127cd61ef1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5c3722f521d3973942b132127cd61ef1">&#9670;&#160;</a></span>GPUMainMs</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">float NoJob::RendererStatistics::GPUMainMs =0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="_scene_renderer_8h_source.html#l00026">26</a> of file <a class="el" href="_scene_renderer_8h_source.html">SceneRenderer.h</a>.</p>
+
+</div>
+</div>
+<a id="a41201c2b830b2538c51af2ed08cecb8c" name="a41201c2b830b2538c51af2ed08cecb8c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a41201c2b830b2538c51af2ed08cecb8c">&#9670;&#160;</a></span>GPUShadowMs</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">float NoJob::RendererStatistics::GPUShadowMs =0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="_scene_renderer_8h_source.html#l00026">26</a> of file <a class="el" href="_scene_renderer_8h_source.html">SceneRenderer.h</a>.</p>
+
+</div>
+</div>
 <a id="a6187df6d74b7b7f658ca1f20c5ceea8c" name="a6187df6d74b7b7f658ca1f20c5ceea8c"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a6187df6d74b7b7f658ca1f20c5ceea8c">&#9670;&#160;</a></span>GPUTimeMs</h2>
 
@@ -174,7 +248,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_scene_renderer_8h_source.html#l00022">22</a> of file <a class="el" href="_scene_renderer_8h_source.html">SceneRenderer.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_scene_renderer_8h_source.html#l00025">25</a> of file <a class="el" href="_scene_renderer_8h_source.html">SceneRenderer.h</a>.</p>
 
 </div>
 </div>
@@ -190,7 +264,55 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
+<p class="definition">Definition at line <a class="el" href="_scene_renderer_8h_source.html#l00027">27</a> of file <a class="el" href="_scene_renderer_8h_source.html">SceneRenderer.h</a>.</p>
+
+</div>
+</div>
+<a id="aea8b444672e13a8f96cb59474bee5bf1" name="aea8b444672e13a8f96cb59474bee5bf1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aea8b444672e13a8f96cb59474bee5bf1">&#9670;&#160;</a></span>InstanceBatches</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::uint32_t NoJob::RendererStatistics::InstanceBatches =0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
 <p class="definition">Definition at line <a class="el" href="_scene_renderer_8h_source.html#l00023">23</a> of file <a class="el" href="_scene_renderer_8h_source.html">SceneRenderer.h</a>.</p>
+
+</div>
+</div>
+<a id="a34b7a22636164b6b680679c5861ec9d2" name="a34b7a22636164b6b680679c5861ec9d2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a34b7a22636164b6b680679c5861ec9d2">&#9670;&#160;</a></span>Instances</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::uint32_t NoJob::RendererStatistics::Instances =0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="_scene_renderer_8h_source.html#l00023">23</a> of file <a class="el" href="_scene_renderer_8h_source.html">SceneRenderer.h</a>.</p>
+
+</div>
+</div>
+<a id="a19c9f327da86aacdb5526cf8d5225e0f" name="a19c9f327da86aacdb5526cf8d5225e0f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a19c9f327da86aacdb5526cf8d5225e0f">&#9670;&#160;</a></span>MainPassMs</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">float NoJob::RendererStatistics::MainPassMs =0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="_scene_renderer_8h_source.html#l00022">22</a> of file <a class="el" href="_scene_renderer_8h_source.html">SceneRenderer.h</a>.</p>
 
 </div>
 </div>
@@ -207,6 +329,22 @@ Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p class="definition">Definition at line <a class="el" href="_scene_renderer_8h_source.html#l00017">17</a> of file <a class="el" href="_scene_renderer_8h_source.html">SceneRenderer.h</a>.</p>
+
+</div>
+</div>
+<a id="a29ed039720e12fc56162f86308d7f079" name="a29ed039720e12fc56162f86308d7f079"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a29ed039720e12fc56162f86308d7f079">&#9670;&#160;</a></span>ShadowMs</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">float NoJob::RendererStatistics::ShadowMs =0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="_scene_renderer_8h_source.html#l00022">22</a> of file <a class="el" href="_scene_renderer_8h_source.html">SceneRenderer.h</a>.</p>
 
 </div>
 </div>
@@ -239,6 +377,24 @@ Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p class="definition">Definition at line <a class="el" href="_scene_renderer_8h_source.html#l00020">20</a> of file <a class="el" href="_scene_renderer_8h_source.html">SceneRenderer.h</a>.</p>
+
+</div>
+</div>
+<a id="a5ffde0c052ee108c9cc660b1424c0641" name="a5ffde0c052ee108c9cc660b1424c0641"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5ffde0c052ee108c9cc660b1424c0641">&#9670;&#160;</a></span>SkinnedInstances</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::uint32_t NoJob::RendererStatistics::SkinnedInstances =0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Animated actors drawn in shared main-pass submissions. </p>
+
+<p class="definition">Definition at line <a class="el" href="_scene_renderer_8h_source.html#l00024">24</a> of file <a class="el" href="_scene_renderer_8h_source.html">SceneRenderer.h</a>.</p>
 
 </div>
 </div>

@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">NoJobEngine<span id="projectnumber">&#160;2.4</span>
+   <div id="projectname">NoJobEngine<span id="projectnumber">&#160;2.12</span>
    </div>
   </td>
  </tr>
@@ -124,6 +124,9 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:af3b18c34d87dfd9ee7151aa774fa64a6" id="r_af3b18c34d87dfd9ee7151aa774fa64a6"><td class="memItemLeft">const std::vector&lt; <a class="el" href="struct_no_job_1_1_submesh.html">Submesh</a> &gt; &amp;&#160;</td><td class="memItemRight"><a class="el" href="#af3b18c34d87dfd9ee7151aa774fa64a6">GetSubmeshes</a> () const</td></tr>
 <tr class="memitem:aa3fec0741d2471b3ea7f3e794105ed7e" id="r_aa3fec0741d2471b3ea7f3e794105ed7e"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aa3fec0741d2471b3ea7f3e794105ed7e">SetSubmeshes</a> (std::vector&lt; <a class="el" href="struct_no_job_1_1_submesh.html">Submesh</a> &gt; submeshes)</td></tr>
 <tr class="memitem:ac4b58a87cb0312b06e99570f22460d65" id="r_ac4b58a87cb0312b06e99570f22460d65"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ac4b58a87cb0312b06e99570f22460d65">HasSkinning</a> () const</td></tr>
+<tr class="memitem:a674a690297cfb0d1487771a4056e3eca" id="r_a674a690297cfb0d1487771a4056e3eca"><td class="memItemLeft">glm::vec3&#160;</td><td class="memItemRight"><a class="el" href="#a674a690297cfb0d1487771a4056e3eca">BoundsMin</a> () const</td></tr>
+<tr class="memdesc:a674a690297cfb0d1487771a4056e3eca"><td class="mdescLeft">&#160;</td><td class="mdescRight">Local axis-aligned bounds of the source vertices.  <br /></td></tr>
+<tr class="memitem:a2e96687fabb9db1833652fdd9e52a5e3" id="r_a2e96687fabb9db1833652fdd9e52a5e3"><td class="memItemLeft">glm::vec3&#160;</td><td class="memItemRight"><a class="el" href="#a2e96687fabb9db1833652fdd9e52a5e3">BoundsMax</a> () const</td></tr>
 <tr class="memitem:a86c0f0459379bc2e2a476fd488af47eb" id="r_a86c0f0459379bc2e2a476fd488af47eb"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a86c0f0459379bc2e2a476fd488af47eb">SetHasSkinning</a> (bool value)</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
@@ -163,6 +166,62 @@ Static Public Member Functions</h2></td></tr>
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
+<a id="a2e96687fabb9db1833652fdd9e52a5e3" name="a2e96687fabb9db1833652fdd9e52a5e3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2e96687fabb9db1833652fdd9e52a5e3">&#9670;&#160;</a></span>BoundsMax()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">glm::vec3 NoJob::Mesh::BoundsMax </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="_mesh_8h_source.html#l00062">62</a> of file <a class="el" href="_mesh_8h_source.html">Mesh.h</a>.</p>
+
+</div>
+</div>
+<a id="a674a690297cfb0d1487771a4056e3eca" name="a674a690297cfb0d1487771a4056e3eca"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a674a690297cfb0d1487771a4056e3eca">&#9670;&#160;</a></span>BoundsMin()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">glm::vec3 NoJob::Mesh::BoundsMin </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Local axis-aligned bounds of the source vertices. </p>
+
+<p class="definition">Definition at line <a class="el" href="_mesh_8h_source.html#l00061">61</a> of file <a class="el" href="_mesh_8h_source.html">Mesh.h</a>.</p>
+
+</div>
+</div>
 <a id="a0d4447a4bd82fecadd9fda35fae32639" name="a0d4447a4bd82fecadd9fda35fae32639"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a0d4447a4bd82fecadd9fda35fae32639">&#9670;&#160;</a></span>CreateCube()</h2>
 
@@ -186,11 +245,11 @@ Static Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_mesh_8cpp_source.html#l00167">167</a> of file <a class="el" href="_mesh_8cpp_source.html">Mesh.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_mesh_8cpp_source.html#l00170">170</a> of file <a class="el" href="_mesh_8cpp_source.html">Mesh.cpp</a>.</p>
 
 <p class="reference">References <a class="el" href="_mesh_8h_source.html#l00037">NoJob::Cube</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_mesh_8cpp_source.html#l00206">CreatePrimitive()</a>, and <a class="el" href="main_8cpp_source.html#l00061">main()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_mesh_8cpp_source.html#l00209">CreatePrimitive()</a>, and <a class="el" href="main_8cpp_source.html#l00071">main()</a>.</p>
 
 </div>
 </div>
@@ -217,11 +276,11 @@ Static Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_mesh_8cpp_source.html#l00206">206</a> of file <a class="el" href="_mesh_8cpp_source.html">Mesh.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_mesh_8cpp_source.html#l00209">209</a> of file <a class="el" href="_mesh_8cpp_source.html">Mesh.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="_mesh_8h_source.html#l00037">NoJob::Capsule</a>, <a class="el" href="_mesh_8cpp_source.html#l00167">CreateCube()</a>, <a class="el" href="_mesh_8h_source.html#l00037">NoJob::Cube</a>, <a class="el" href="_mesh_8h_source.html#l00037">NoJob::Cylinder</a>, <a class="el" href="_mesh_8h_source.html#l00022">NoJob::MeshVertex::Normal</a>, <a class="el" href="_mesh_8h_source.html#l00037">NoJob::Plane</a>, <a class="el" href="_mesh_8h_source.html#l00021">NoJob::MeshVertex::Position</a>, <a class="el" href="_mesh_8h_source.html#l00037">NoJob::Quad</a>, <a class="el" href="_mesh_8h_source.html#l00037">NoJob::Sphere</a>, and <a class="el" href="_mesh_8h_source.html#l00023">NoJob::MeshVertex::TexCoord</a>.</p>
+<p class="reference">References <a class="el" href="_mesh_8h_source.html#l00037">NoJob::Capsule</a>, <a class="el" href="_mesh_8cpp_source.html#l00170">CreateCube()</a>, <a class="el" href="_mesh_8h_source.html#l00037">NoJob::Cube</a>, <a class="el" href="_mesh_8h_source.html#l00037">NoJob::Cylinder</a>, <a class="el" href="_mesh_8h_source.html#l00022">NoJob::MeshVertex::Normal</a>, <a class="el" href="_mesh_8h_source.html#l00037">NoJob::Plane</a>, <a class="el" href="_mesh_8h_source.html#l00021">NoJob::MeshVertex::Position</a>, <a class="el" href="_mesh_8h_source.html#l00037">NoJob::Quad</a>, <a class="el" href="_mesh_8h_source.html#l00037">NoJob::Sphere</a>, and <a class="el" href="_mesh_8h_source.html#l00023">NoJob::MeshVertex::TexCoord</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_scene_serializer_8cpp_source.html#l00506">NoJob::SceneSerializer::Load()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_scene_serializer_8cpp_source.html#l00507">NoJob::SceneSerializer::Load()</a>.</p>
 
 </div>
 </div>
@@ -383,7 +442,7 @@ Static Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_mesh_8cpp_source.html#l00073">73</a> of file <a class="el" href="_mesh_8cpp_source.html">Mesh.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_mesh_8cpp_source.html#l00076">76</a> of file <a class="el" href="_mesh_8cpp_source.html">Mesh.cpp</a>.</p>
 
 <p class="reference">References <a class="el" href="_mesh_8h_source.html#l00026">NoJob::MeshVertex::BoneIDs</a>, <a class="el" href="_mesh_8h_source.html#l00027">NoJob::MeshVertex::BoneWeights</a>, <a class="el" href="_mesh_8h_source.html#l00022">NoJob::MeshVertex::Normal</a>, <a class="el" href="_mesh_8h_source.html#l00021">NoJob::MeshVertex::Position</a>, and <a class="el" href="_mesh_8h_source.html#l00023">NoJob::MeshVertex::TexCoord</a>.</p>
 
@@ -414,7 +473,7 @@ Static Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_mesh_8cpp_source.html#l00057">57</a> of file <a class="el" href="_mesh_8cpp_source.html">Mesh.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_mesh_8cpp_source.html#l00060">60</a> of file <a class="el" href="_mesh_8cpp_source.html">Mesh.cpp</a>.</p>
 
 <p class="reference">References <a class="el" href="_mesh_8h_source.html#l00022">NoJob::MeshVertex::Normal</a>, <a class="el" href="_mesh_8h_source.html#l00021">NoJob::MeshVertex::Position</a>, and <a class="el" href="_mesh_8h_source.html#l00023">NoJob::MeshVertex::TexCoord</a>.</p>
 
@@ -443,7 +502,7 @@ Static Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_mesh_8h_source.html#l00060">60</a> of file <a class="el" href="_mesh_8h_source.html">Mesh.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_mesh_8h_source.html#l00063">63</a> of file <a class="el" href="_mesh_8h_source.html">Mesh.h</a>.</p>
 
 </div>
 </div>

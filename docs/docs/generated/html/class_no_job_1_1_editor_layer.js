@@ -24,6 +24,7 @@ var class_no_job_1_1_editor_layer =
     [ "IsViewportFocused", "class_no_job_1_1_editor_layer.html#a803f1b1778fa8a2e3070e12528ba606e", null ],
     [ "IsViewportHovered", "class_no_job_1_1_editor_layer.html#a47a82e1a96564e7cf14bf1edc2487814", null ],
     [ "RequestPlay", "class_no_job_1_1_editor_layer.html#a60e91b12996ba358ea0946b66ab757a6", null ],
+    [ "RequestStop", "class_no_job_1_1_editor_layer.html#a8f322443fd006c06318d41a9444e4eff", null ],
     [ "ResetSceneDocument", "class_no_job_1_1_editor_layer.html#a4b25901ae94eaa0b53673c3aa1ca5826", null ],
     [ "ResetSceneOverlays", "class_no_job_1_1_editor_layer.html#acfacc6b345dd4e0f23adc7a693daac15", null ],
     [ "SetCameraPreviewTexture", "class_no_job_1_1_editor_layer.html#af4c7638234eb1bacd2c380dd8dc5fb4e", null ],

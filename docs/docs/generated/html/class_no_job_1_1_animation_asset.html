@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">NoJobEngine<span id="projectnumber">&#160;2.4</span>
+   <div id="projectname">NoJobEngine<span id="projectnumber">&#160;2.12</span>
    </div>
   </td>
  </tr>
@@ -122,6 +122,12 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a82f310f4a11d495775408bddf2978c1a" id="r_a82f310f4a11d495775408bddf2978c1a"><td class="memItemLeft">const std::filesystem::path &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a82f310f4a11d495775408bddf2978c1a">SourcePath</a> () const</td></tr>
 <tr class="memitem:ac1a82f926fcf9a9a224f8fd30643e37d" id="r_ac1a82f926fcf9a9a224f8fd30643e37d"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ac1a82f926fcf9a9a224f8fd30643e37d">HasAnimations</a> () const</td></tr>
 <tr class="memitem:acbb9e68ad9b2b59a2b23af3c85439100" id="r_acbb9e68ad9b2b59a2b23af3c85439100"><td class="memItemLeft">std::vector&lt; glm::mat4 &gt;&#160;</td><td class="memItemRight"><a class="el" href="#acbb9e68ad9b2b59a2b23af3c85439100">EvaluatePose</a> (int clipIndex, float timeSeconds) const</td></tr>
+<tr class="memitem:a445d90a237f490ddc862d73bd381f239" id="r_a445d90a237f490ddc862d73bd381f239"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a445d90a237f490ddc862d73bd381f239">SampleLocal</a> (int clipIndex, float phase, std::vector&lt; <a class="el" href="struct_no_job_1_1_joint_pose.html">JointPose</a> &gt; &amp;pose) const</td></tr>
+<tr class="memdesc:a445d90a237f490ddc862d73bd381f239"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sample a normalized phase, including the exact final key at one.  <br /></td></tr>
+<tr class="memitem:af9554e8a19ea010308b598d8cca45124" id="r_af9554e8a19ea010308b598d8cca45124"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#af9554e8a19ea010308b598d8cca45124">BuildPalette</a> (const std::vector&lt; <a class="el" href="struct_no_job_1_1_joint_pose.html">JointPose</a> &gt; &amp;pose, std::vector&lt; glm::mat4 &gt; &amp;palette) const</td></tr>
+<tr class="memdesc:af9554e8a19ea010308b598d8cca45124"><td class="mdescLeft">&#160;</td><td class="mdescRight">Resolve hierarchy and inverse bind transforms for the GPU.  <br /></td></tr>
+<tr class="memitem:ab4be95521b33372a35f18c269998af50" id="r_ab4be95521b33372a35f18c269998af50"><td class="memItemLeft">glm::vec3&#160;</td><td class="memItemRight"><a class="el" href="#ab4be95521b33372a35f18c269998af50">RootAt</a> (int clipIndex, int bone, float phase) const</td></tr>
+<tr class="memdesc:ab4be95521b33372a35f18c269998af50"><td class="mdescLeft">&#160;</td><td class="mdescRight">Read root position without sampling the entire skeleton.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
@@ -129,7 +135,7 @@ Static Public Member Functions</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock">
-<p class="definition">Definition at line <a class="el" href="_animation_8h_source.html#l00048">48</a> of file <a class="el" href="_animation_8h_source.html">Animation.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_animation_8h_source.html#l00050">50</a> of file <a class="el" href="_animation_8h_source.html">Animation.h</a>.</p>
 </div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
 <a id="a641cbffbdb75376b25f44db3e7a2698d" name="a641cbffbdb75376b25f44db3e7a2698d"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a641cbffbdb75376b25f44db3e7a2698d">&#9670;&#160;</a></span>Bones()</h2>
@@ -154,7 +160,36 @@ Static Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_animation_8h_source.html#l00052">52</a> of file <a class="el" href="_animation_8h_source.html">Animation.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_animation_8h_source.html#l00054">54</a> of file <a class="el" href="_animation_8h_source.html">Animation.h</a>.</p>
+
+</div>
+</div>
+<a id="af9554e8a19ea010308b598d8cca45124" name="af9554e8a19ea010308b598d8cca45124"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af9554e8a19ea010308b598d8cca45124">&#9670;&#160;</a></span>BuildPalette()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void NoJob::AnimationAsset::BuildPalette </td>
+          <td>(</td>
+          <td class="paramtype">const std::vector&lt; <a class="el" href="struct_no_job_1_1_joint_pose.html">JointPose</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>pose</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::vector&lt; glm::mat4 &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>palette</em></span>&#160;) const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Resolve hierarchy and inverse bind transforms for the GPU. </p>
+
+<p class="definition">Definition at line <a class="el" href="_animation_8cpp_source.html#l00183">183</a> of file <a class="el" href="_animation_8cpp_source.html">Animation.cpp</a>.</p>
+
+<p class="reference">References <a class="el" href="_animation_8cpp_source.html#l00183">BuildPalette()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="_animation_controller_8cpp_source.html#l00023">NoJob::AnimationController::Advance()</a>, <a class="el" href="_animation_8cpp_source.html#l00183">BuildPalette()</a>, and <a class="el" href="_animation_8cpp_source.html#l00205">EvaluatePose()</a>.</p>
 
 </div>
 </div>
@@ -181,7 +216,9 @@ Static Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_animation_8h_source.html#l00053">53</a> of file <a class="el" href="_animation_8h_source.html">Animation.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_animation_8h_source.html#l00055">55</a> of file <a class="el" href="_animation_8h_source.html">Animation.h</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="_animation_controller_8cpp_source.html#l00023">NoJob::AnimationController::Advance()</a>.</p>
 
 </div>
 </div>
@@ -204,11 +241,11 @@ Static Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_animation_8cpp_source.html#l00133">133</a> of file <a class="el" href="_animation_8cpp_source.html">Animation.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_animation_8cpp_source.html#l00205">205</a> of file <a class="el" href="_animation_8cpp_source.html">Animation.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="_animation_8h_source.html#l00033">NoJob::AnimationClip::Channels</a>, <a class="el" href="_animation_8h_source.html#l00031">NoJob::AnimationClip::DurationTicks</a>, <a class="el" href="_animation_8cpp_source.html#l00133">EvaluatePose()</a>, and <a class="el" href="_animation_8h_source.html#l00032">NoJob::AnimationClip::TicksPerSecond</a>.</p>
+<p class="reference">References <a class="el" href="_animation_8cpp_source.html#l00183">BuildPalette()</a>, <a class="el" href="_animation_8cpp_source.html#l00205">EvaluatePose()</a>, and <a class="el" href="_animation_8cpp_source.html#l00168">SampleLocal()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_animation_8cpp_source.html#l00133">EvaluatePose()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_animation_8cpp_source.html#l00205">EvaluatePose()</a>.</p>
 
 </div>
 </div>
@@ -235,7 +272,7 @@ Static Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_animation_8h_source.html#l00055">55</a> of file <a class="el" href="_animation_8h_source.html">Animation.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_animation_8h_source.html#l00057">57</a> of file <a class="el" href="_animation_8h_source.html">Animation.h</a>.</p>
 
 </div>
 </div>
@@ -264,9 +301,77 @@ Static Public Member Functions</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="_animation_8cpp_source.html#l00024">24</a> of file <a class="el" href="_animation_8cpp_source.html">Animation.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="_animation_8h_source.html#l00033">NoJob::AnimationClip::Channels</a>, <a class="el" href="_animation_8h_source.html#l00031">NoJob::AnimationClip::DurationTicks</a>, <a class="el" href="_animation_8h_source.html#l00030">NoJob::AnimationClip::Name</a>, <a class="el" href="_animation_8h_source.html#l00042">NoJob::SkeletonBone::Name</a>, <a class="el" href="_animation_8h_source.html#l00022">NoJob::AnimationChannel::NodeName</a>, <a class="el" href="_animation_8h_source.html#l00045">NoJob::SkeletonBone::Offset</a>, <a class="el" href="_animation_8h_source.html#l00023">NoJob::AnimationChannel::Positions</a>, <a class="el" href="_animation_8h_source.html#l00032">NoJob::AnimationClip::TicksPerSecond</a>, and <a class="el" href="_animation_8cpp_source.html#l00014">NoJob::ToGlm()</a>.</p>
+<p class="reference">References <a class="el" href="_animation_8h_source.html#l00035">NoJob::AnimationClip::Channels</a>, <a class="el" href="_animation_8h_source.html#l00033">NoJob::AnimationClip::DurationTicks</a>, <a class="el" href="_animation_8h_source.html#l00032">NoJob::AnimationClip::Name</a>, <a class="el" href="_animation_8h_source.html#l00044">NoJob::SkeletonBone::Name</a>, <a class="el" href="_animation_8h_source.html#l00023">NoJob::AnimationChannel::NodeName</a>, <a class="el" href="_animation_8h_source.html#l00047">NoJob::SkeletonBone::Offset</a>, <a class="el" href="_animation_8h_source.html#l00024">NoJob::AnimationChannel::Positions</a>, <a class="el" href="_animation_8h_source.html#l00034">NoJob::AnimationClip::TicksPerSecond</a>, and <a class="el" href="_animation_8cpp_source.html#l00014">NoJob::ToGlm()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_prefab_serializer_8cpp_source.html#l00134">NoJob::PrefabSerializer::Instantiate()</a>, and <a class="el" href="_scene_serializer_8cpp_source.html#l00506">NoJob::SceneSerializer::Load()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_prefab_serializer_8cpp_source.html#l00135">NoJob::PrefabSerializer::Instantiate()</a>, and <a class="el" href="_scene_serializer_8cpp_source.html#l00507">NoJob::SceneSerializer::Load()</a>.</p>
+
+</div>
+</div>
+<a id="ab4be95521b33372a35f18c269998af50" name="ab4be95521b33372a35f18c269998af50"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab4be95521b33372a35f18c269998af50">&#9670;&#160;</a></span>RootAt()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">glm::vec3 NoJob::AnimationAsset::RootAt </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>clipIndex</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>bone</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>phase</em></span>&#160;) const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Read root position without sampling the entire skeleton. </p>
+
+<p class="definition">Definition at line <a class="el" href="_animation_8cpp_source.html#l00134">134</a> of file <a class="el" href="_animation_8cpp_source.html">Animation.cpp</a>.</p>
+
+<p class="reference">References <a class="el" href="_animation_8cpp_source.html#l00134">RootAt()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="_animation_controller_8cpp_source.html#l00023">NoJob::AnimationController::Advance()</a>, and <a class="el" href="_animation_8cpp_source.html#l00134">RootAt()</a>.</p>
+
+</div>
+</div>
+<a id="a445d90a237f490ddc862d73bd381f239" name="a445d90a237f490ddc862d73bd381f239"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a445d90a237f490ddc862d73bd381f239">&#9670;&#160;</a></span>SampleLocal()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void NoJob::AnimationAsset::SampleLocal </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>clipIndex</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>phase</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::vector&lt; <a class="el" href="struct_no_job_1_1_joint_pose.html">JointPose</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>pose</em></span>&#160;) const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Sample a normalized phase, including the exact final key at one. </p>
+
+<p class="definition">Definition at line <a class="el" href="_animation_8cpp_source.html#l00168">168</a> of file <a class="el" href="_animation_8cpp_source.html">Animation.cpp</a>.</p>
+
+<p class="reference">References <a class="el" href="_animation_8cpp_source.html#l00168">SampleLocal()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="_animation_controller_8cpp_source.html#l00023">NoJob::AnimationController::Advance()</a>, <a class="el" href="_animation_8cpp_source.html#l00205">EvaluatePose()</a>, and <a class="el" href="_animation_8cpp_source.html#l00168">SampleLocal()</a>.</p>
 
 </div>
 </div>
@@ -293,7 +398,7 @@ Static Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_animation_8h_source.html#l00054">54</a> of file <a class="el" href="_animation_8h_source.html">Animation.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_animation_8h_source.html#l00056">56</a> of file <a class="el" href="_animation_8h_source.html">Animation.h</a>.</p>
 
 </div>
 </div>

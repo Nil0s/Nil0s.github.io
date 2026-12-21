@@ -5,12 +5,14 @@ var class_no_job_1_1_scene =
     [ "AIDebugStateInfo", "struct_no_job_1_1_scene_1_1_a_i_debug_state_info.html", "struct_no_job_1_1_scene_1_1_a_i_debug_state_info" ],
     [ "BTDebugInfo", "struct_no_job_1_1_scene_1_1_b_t_debug_info.html", "struct_no_job_1_1_scene_1_1_b_t_debug_info" ],
     [ "RuntimeParticle", "struct_no_job_1_1_scene_1_1_runtime_particle.html", "struct_no_job_1_1_scene_1_1_runtime_particle" ],
+    [ "FrameProfile", "struct_no_job_1_1_scene_1_1_frame_profile.html", "struct_no_job_1_1_scene_1_1_frame_profile" ],
     [ "Scene", "class_no_job_1_1_scene.html#a00bba4cae095c3c14bf5b1f6e374c591", null ],
     [ "Scene", "class_no_job_1_1_scene.html#ac878c343885083c83a9fd4553ce287ba", null ],
     [ "~Scene", "class_no_job_1_1_scene.html#a7231bcdf14f7462b328d18cf16d28518", null ],
     [ "Copy", "class_no_job_1_1_scene.html#a2a52d85c8229d87df22a446815b8d796", null ],
     [ "CreateEntity", "class_no_job_1_1_scene.html#a9d3a877b6bae025fd38bdf90c4ba0bdc", null ],
     [ "DestroyEntity", "class_no_job_1_1_scene.html#acf1395ae57d2b931d3a4e7d9ddeee093", null ],
+    [ "EmitNoise", "class_no_job_1_1_scene.html#adb061983347e6d191de04c6d68bba860", null ],
     [ "FindRuntimeScript", "class_no_job_1_1_scene.html#a0fecb691dc3f7e1604f34f82d489681c", null ],
     [ "GetAdditionalNativeScripts", "class_no_job_1_1_scene.html#aea862116be400b62d58ee0402a16e736", null ],
     [ "GetAdditionalNativeScripts", "class_no_job_1_1_scene.html#a4e6e19f51736525d0bbd151e67d2d724", null ],
@@ -29,6 +31,7 @@ var class_no_job_1_1_scene =
     [ "GetWorldTransform", "class_no_job_1_1_scene.html#a453cedf73b6ebee14a0188b09197b2d1", null ],
     [ "IsDescendant", "class_no_job_1_1_scene.html#a4787a6b67a61c936bb27844c049f3c9b", null ],
     [ "IsValid", "class_no_job_1_1_scene.html#adc5f2372deac0f2cb00e9f950f52db91", null ],
+    [ "Noises", "class_no_job_1_1_scene.html#a14119cb41184924fbc27a46c4d8efc9b", null ],
     [ "OnRuntimeStart", "class_no_job_1_1_scene.html#ae8551551f48018c8e21ddfd0fba513a6", null ],
     [ "OnRuntimeStop", "class_no_job_1_1_scene.html#ae388158991d5fe12f9caaf7aa5a3a590", null ],
     [ "OnUpdate", "class_no_job_1_1_scene.html#acbd75c300e3f5752f81af062fec5b1e4", null ],
@@ -40,5 +43,9 @@ var class_no_job_1_1_scene =
     [ "SetSpatialQuery", "class_no_job_1_1_scene.html#a2a080335e0fe72d22af93c5961bacd5b", null ],
     [ "SetWorldTransform", "class_no_job_1_1_scene.html#a68b07e795c8b85e25dde35d53406b8ab", null ],
     [ "Unparent", "class_no_job_1_1_scene.html#a49fb84ff10b5beb2dc3d016ac2ac252e", null ],
-    [ "Entity", "class_no_job_1_1_scene.html#a614439ccac0344926adc4c0165d64060", null ]
+    [ "Entity", "class_no_job_1_1_scene.html#a614439ccac0344926adc4c0165d64060", null ],
+    [ "input", "class_no_job_1_1_scene.html#ab6909622d5f0b58a074d2b5d315a5e36", null ],
+    [ "overlayText", "class_no_job_1_1_scene.html#a7d5ef9cabf8a765d481cc707655d4cf7", null ],
+    [ "profile", "class_no_job_1_1_scene.html#a5e9a18317bc5b8852d9181b1728dfb0b", null ],
+    [ "squads", "class_no_job_1_1_scene.html#abda5fb93345a7bc4334d024946976765", null ]
 ];

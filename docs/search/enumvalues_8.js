@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['linear_0',['Linear',['../namespace_no_job_1_1_neural.html#abff8ab1455e7af4a39580ece4acc1ec2a32a843da6ea40ab3b17a3421ccdf671b',1,'NoJob::Neural']]]
+  ['kinematic_0',['Kinematic',['../namespace_no_job.html#a72555d43f6f5102ce3818292c812d0f2a40c78b58b86002ee38fad2d3c9dd787e',1,'NoJob']]]
 ];

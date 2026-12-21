@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">NoJobEngine<span id="projectnumber">&#160;2.4</span>
+   <div id="projectname">NoJobEngine<span id="projectnumber">&#160;2.12</span>
    </div>
   </td>
  </tr>
@@ -195,96 +195,106 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('_open_g_l_shad
 <div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>            location, 1, GL_FALSE, glm::value_ptr(value));</div>
 <div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>    }</div>
 </div>
-<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span> </div>
-<div class="foldopen" id="foldopen00075" data-start="{" data-end="}">
-<div class="line"><a id="l00075" name="l00075"></a><span class="lineno"><a class="line" href="class_no_job_1_1_open_g_l_shader.html#af206a4aca0ad5887c8d9e67d9684843c">   75</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_no_job_1_1_open_g_l_shader.html#af206a4aca0ad5887c8d9e67d9684843c">OpenGLShader::SetInt</a>(</div>
-<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>        <span class="keyword">const</span> std::string&amp; name,</div>
-<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>        <span class="keywordtype">int</span> value)</div>
-<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>    {</div>
-<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>        <span class="keyword">const</span> <span class="keywordtype">int</span> location =</div>
-<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>            glGetUniformLocation(m_RendererID, name.c_str());</div>
-<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>        glUniform1i(location, value);</div>
-<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>    }</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span></div>
+<div class="foldopen" id="foldopen00076" data-start="{" data-end="}">
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno"><a class="line" href="class_no_job_1_1_open_g_l_shader.html#ae3deb9d5422c71515f69770670aa1647">   76</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_no_job_1_1_open_g_l_shader.html#ae3deb9d5422c71515f69770670aa1647">OpenGLShader::SetMatrixArray</a>(<span class="keyword">const</span> std::string&amp; name,<span class="keyword">const</span> glm::mat4* values,std::size_t count)</div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>    {</div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>        <span class="keywordflow">if</span>(count &amp;&amp; values)</div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>            glUniformMatrix4fv(glGetUniformLocation(m_RendererID,name.c_str()),</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>                               <span class="keyword">static_cast&lt;</span>GLsizei<span class="keyword">&gt;</span>(count),GL_FALSE,glm::value_ptr(*values));</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>    }</div>
 </div>
-<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span> </div>
-<div class="foldopen" id="foldopen00084" data-start="{" data-end="}">
-<div class="line"><a id="l00084" name="l00084"></a><span class="lineno"><a class="line" href="class_no_job_1_1_open_g_l_shader.html#a561c526621991bba5d8a083f2654a41c">   84</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_no_job_1_1_open_g_l_shader.html#a561c526621991bba5d8a083f2654a41c">OpenGLShader::SetFloat</a>(</div>
-<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span>        <span class="keyword">const</span> std::string&amp; name,</div>
-<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span>        <span class="keywordtype">float</span> value)</div>
-<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span>    {</div>
-<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span>        <span class="keyword">const</span> GLint location =</div>
-<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>            glGetUniformLocation(m_RendererID, name.c_str());</div>
-<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span>        glUniform1f(location, value);</div>
-<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span>    }</div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span> </div>
+<div class="foldopen" id="foldopen00083" data-start="{" data-end="}">
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno"><a class="line" href="class_no_job_1_1_open_g_l_shader.html#af206a4aca0ad5887c8d9e67d9684843c">   83</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_no_job_1_1_open_g_l_shader.html#af206a4aca0ad5887c8d9e67d9684843c">OpenGLShader::SetInt</a>(</div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span>        <span class="keyword">const</span> std::string&amp; name,</div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span>        <span class="keywordtype">int</span> value)</div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span>    {</div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span>        <span class="keyword">const</span> <span class="keywordtype">int</span> location =</div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span>            glGetUniformLocation(m_RendererID, name.c_str());</div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>        glUniform1i(location, value);</div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span>    }</div>
 </div>
-<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span> </div>
-<div class="foldopen" id="foldopen00093" data-start="{" data-end="}">
-<div class="line"><a id="l00093" name="l00093"></a><span class="lineno"><a class="line" href="class_no_job_1_1_open_g_l_shader.html#a31002910f8b4e99c8d30be2dc9fa1957">   93</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_no_job_1_1_open_g_l_shader.html#a31002910f8b4e99c8d30be2dc9fa1957">OpenGLShader::SetFloat3</a>(</div>
-<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span>        <span class="keyword">const</span> std::string&amp; name,</div>
-<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span>        <span class="keyword">const</span> glm::vec3&amp; value)</div>
-<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span>    {</div>
-<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span>        <span class="keyword">const</span> GLint location =</div>
-<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>            glGetUniformLocation(m_RendererID, name.c_str());</div>
-<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span>        glUniform3f(location, value.x, value.y, value.z);</div>
-<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span>    }</div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span> </div>
+<div class="foldopen" id="foldopen00092" data-start="{" data-end="}">
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno"><a class="line" href="class_no_job_1_1_open_g_l_shader.html#a561c526621991bba5d8a083f2654a41c">   92</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_no_job_1_1_open_g_l_shader.html#a561c526621991bba5d8a083f2654a41c">OpenGLShader::SetFloat</a>(</div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span>        <span class="keyword">const</span> std::string&amp; name,</div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span>        <span class="keywordtype">float</span> value)</div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span>    {</div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span>        <span class="keyword">const</span> GLint location =</div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span>            glGetUniformLocation(m_RendererID, name.c_str());</div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>        glUniform1f(location, value);</div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span>    }</div>
 </div>
-<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span> </div>
-<div class="foldopen" id="foldopen00102" data-start="{" data-end="}">
-<div class="line"><a id="l00102" name="l00102"></a><span class="lineno"><a class="line" href="class_no_job_1_1_open_g_l_shader.html#af7538a63a33f45bf42fac04c8844361c">  102</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_no_job_1_1_open_g_l_shader.html#af7538a63a33f45bf42fac04c8844361c">OpenGLShader::SetFloat4</a>(</div>
-<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span>        <span class="keyword">const</span> std::string&amp; name,</div>
-<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span>        <span class="keyword">const</span> glm::vec4&amp; value)</div>
-<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span>    {</div>
-<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span>        <span class="keyword">const</span> GLint location =</div>
-<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span>            glGetUniformLocation(m_RendererID, name.c_str());</div>
-<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span> </div>
-<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span>        glUniform4f(</div>
-<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span>            location,</div>
-<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span>            value.x,</div>
-<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span>            value.y,</div>
-<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span>            value.z,</div>
-<div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span>            value.w);</div>
-<div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span>    }</div>
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span> </div>
+<div class="foldopen" id="foldopen00101" data-start="{" data-end="}">
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno"><a class="line" href="class_no_job_1_1_open_g_l_shader.html#a31002910f8b4e99c8d30be2dc9fa1957">  101</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_no_job_1_1_open_g_l_shader.html#a31002910f8b4e99c8d30be2dc9fa1957">OpenGLShader::SetFloat3</a>(</div>
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span>        <span class="keyword">const</span> std::string&amp; name,</div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span>        <span class="keyword">const</span> glm::vec3&amp; value)</div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span>    {</div>
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span>        <span class="keyword">const</span> GLint location =</div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span>            glGetUniformLocation(m_RendererID, name.c_str());</div>
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span>        glUniform3f(location, value.x, value.y, value.z);</div>
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span>    }</div>
 </div>
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span> </div>
+<div class="foldopen" id="foldopen00110" data-start="{" data-end="}">
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno"><a class="line" href="class_no_job_1_1_open_g_l_shader.html#af7538a63a33f45bf42fac04c8844361c">  110</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_no_job_1_1_open_g_l_shader.html#af7538a63a33f45bf42fac04c8844361c">OpenGLShader::SetFloat4</a>(</div>
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span>        <span class="keyword">const</span> std::string&amp; name,</div>
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span>        <span class="keyword">const</span> glm::vec4&amp; value)</div>
+<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span>    {</div>
+<div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span>        <span class="keyword">const</span> GLint location =</div>
+<div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span>            glGetUniformLocation(m_RendererID, name.c_str());</div>
 <div class="line"><a id="l00116" name="l00116"></a><span class="lineno">  116</span> </div>
-<div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span>    std::uint32_t OpenGLShader::CompileShader(</div>
-<div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span>        std::uint32_t type,</div>
-<div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span>        <span class="keyword">const</span> std::string&amp; source)</div>
-<div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span>    {</div>
-<div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span>        <span class="keyword">const</span> std::uint32_t shader = glCreateShader(type);</div>
-<div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span>        <span class="keyword">const</span> <span class="keywordtype">char</span>* sourcePointer = source.c_str();</div>
-<div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span> </div>
-<div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span>        glShaderSource(shader, 1, &amp;sourcePointer, <span class="keyword">nullptr</span>);</div>
-<div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span>        glCompileShader(shader);</div>
-<div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span> </div>
-<div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span>        GLint compiled = GL_FALSE;</div>
-<div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span>        glGetShaderiv(shader, GL_COMPILE_STATUS, &amp;compiled);</div>
-<div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span> </div>
-<div class="line"><a id="l00130" name="l00130"></a><span class="lineno">  130</span>        <span class="keywordflow">if</span> (compiled != GL_TRUE)</div>
-<div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span>        {</div>
-<div class="line"><a id="l00132" name="l00132"></a><span class="lineno">  132</span>            GLint length = 0;</div>
-<div class="line"><a id="l00133" name="l00133"></a><span class="lineno">  133</span>            glGetShaderiv(shader, GL_INFO_LOG_LENGTH, &amp;length);</div>
-<div class="line"><a id="l00134" name="l00134"></a><span class="lineno">  134</span>            std::string message(<span class="keyword">static_cast&lt;</span>std::size_t<span class="keyword">&gt;</span>(length), <span class="charliteral">&#39;\0&#39;</span>);</div>
-<div class="line"><a id="l00135" name="l00135"></a><span class="lineno">  135</span>            glGetShaderInfoLog(shader, length, <span class="keyword">nullptr</span>, message.data());</div>
-<div class="line"><a id="l00136" name="l00136"></a><span class="lineno">  136</span> </div>
-<div class="line"><a id="l00137" name="l00137"></a><span class="lineno">  137</span>            glDeleteShader(shader);</div>
-<div class="line"><a id="l00138" name="l00138"></a><span class="lineno">  138</span> </div>
-<div class="line"><a id="l00139" name="l00139"></a><span class="lineno">  139</span>            <span class="keywordflow">throw</span> std::runtime_error(</div>
-<div class="line"><a id="l00140" name="l00140"></a><span class="lineno">  140</span>                <span class="stringliteral">&quot;NoJobEngine: shader compilation failed: &quot;</span> + message);</div>
-<div class="line"><a id="l00141" name="l00141"></a><span class="lineno">  141</span>        }</div>
-<div class="line"><a id="l00142" name="l00142"></a><span class="lineno">  142</span> </div>
-<div class="line"><a id="l00143" name="l00143"></a><span class="lineno">  143</span>        <span class="keywordflow">return</span> shader;</div>
-<div class="line"><a id="l00144" name="l00144"></a><span class="lineno">  144</span>    }</div>
-<div class="line"><a id="l00145" name="l00145"></a><span class="lineno">  145</span>}</div>
+<div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span>        glUniform4f(</div>
+<div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span>            location,</div>
+<div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span>            value.x,</div>
+<div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span>            value.y,</div>
+<div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span>            value.z,</div>
+<div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span>            value.w);</div>
+<div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span>    }</div>
+</div>
+<div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span> </div>
+<div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span>    std::uint32_t OpenGLShader::CompileShader(</div>
+<div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span>        std::uint32_t type,</div>
+<div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span>        <span class="keyword">const</span> std::string&amp; source)</div>
+<div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span>    {</div>
+<div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span>        <span class="keyword">const</span> std::uint32_t shader = glCreateShader(type);</div>
+<div class="line"><a id="l00130" name="l00130"></a><span class="lineno">  130</span>        <span class="keyword">const</span> <span class="keywordtype">char</span>* sourcePointer = source.c_str();</div>
+<div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span> </div>
+<div class="line"><a id="l00132" name="l00132"></a><span class="lineno">  132</span>        glShaderSource(shader, 1, &amp;sourcePointer, <span class="keyword">nullptr</span>);</div>
+<div class="line"><a id="l00133" name="l00133"></a><span class="lineno">  133</span>        glCompileShader(shader);</div>
+<div class="line"><a id="l00134" name="l00134"></a><span class="lineno">  134</span> </div>
+<div class="line"><a id="l00135" name="l00135"></a><span class="lineno">  135</span>        GLint compiled = GL_FALSE;</div>
+<div class="line"><a id="l00136" name="l00136"></a><span class="lineno">  136</span>        glGetShaderiv(shader, GL_COMPILE_STATUS, &amp;compiled);</div>
+<div class="line"><a id="l00137" name="l00137"></a><span class="lineno">  137</span> </div>
+<div class="line"><a id="l00138" name="l00138"></a><span class="lineno">  138</span>        <span class="keywordflow">if</span> (compiled != GL_TRUE)</div>
+<div class="line"><a id="l00139" name="l00139"></a><span class="lineno">  139</span>        {</div>
+<div class="line"><a id="l00140" name="l00140"></a><span class="lineno">  140</span>            GLint length = 0;</div>
+<div class="line"><a id="l00141" name="l00141"></a><span class="lineno">  141</span>            glGetShaderiv(shader, GL_INFO_LOG_LENGTH, &amp;length);</div>
+<div class="line"><a id="l00142" name="l00142"></a><span class="lineno">  142</span>            std::string message(<span class="keyword">static_cast&lt;</span>std::size_t<span class="keyword">&gt;</span>(length), <span class="charliteral">&#39;\0&#39;</span>);</div>
+<div class="line"><a id="l00143" name="l00143"></a><span class="lineno">  143</span>            glGetShaderInfoLog(shader, length, <span class="keyword">nullptr</span>, message.data());</div>
+<div class="line"><a id="l00144" name="l00144"></a><span class="lineno">  144</span> </div>
+<div class="line"><a id="l00145" name="l00145"></a><span class="lineno">  145</span>            glDeleteShader(shader);</div>
+<div class="line"><a id="l00146" name="l00146"></a><span class="lineno">  146</span> </div>
+<div class="line"><a id="l00147" name="l00147"></a><span class="lineno">  147</span>            <span class="keywordflow">throw</span> std::runtime_error(</div>
+<div class="line"><a id="l00148" name="l00148"></a><span class="lineno">  148</span>                <span class="stringliteral">&quot;NoJobEngine: shader compilation failed: &quot;</span> + message);</div>
+<div class="line"><a id="l00149" name="l00149"></a><span class="lineno">  149</span>        }</div>
+<div class="line"><a id="l00150" name="l00150"></a><span class="lineno">  150</span> </div>
+<div class="line"><a id="l00151" name="l00151"></a><span class="lineno">  151</span>        <span class="keywordflow">return</span> shader;</div>
+<div class="line"><a id="l00152" name="l00152"></a><span class="lineno">  152</span>    }</div>
+<div class="line"><a id="l00153" name="l00153"></a><span class="lineno">  153</span>}</div>
 <div class="ttc" id="a_open_g_l_shader_8h_html"><div class="ttname"><a href="_open_g_l_shader_8h.html">OpenGLShader.h</a></div><div class="ttdoc">OpenGLShader declarations for the OpenGL Backend subsystem.</div></div>
 <div class="ttc" id="aclass_no_job_1_1_open_g_l_shader_html_a13cb0923e1af2a913389294259b08e02"><div class="ttname"><a href="class_no_job_1_1_open_g_l_shader.html#a13cb0923e1af2a913389294259b08e02">NoJob::OpenGLShader::~OpenGLShader</a></div><div class="ttdeci">~OpenGLShader() override</div><div class="ttdef"><b>Definition</b> <a href="#l00049">OpenGLShader.cpp:49</a></div></div>
-<div class="ttc" id="aclass_no_job_1_1_open_g_l_shader_html_a31002910f8b4e99c8d30be2dc9fa1957"><div class="ttname"><a href="class_no_job_1_1_open_g_l_shader.html#a31002910f8b4e99c8d30be2dc9fa1957">NoJob::OpenGLShader::SetFloat3</a></div><div class="ttdeci">void SetFloat3(const std::string &amp;name, const glm::vec3 &amp;value) override</div><div class="ttdef"><b>Definition</b> <a href="#l00093">OpenGLShader.cpp:93</a></div></div>
+<div class="ttc" id="aclass_no_job_1_1_open_g_l_shader_html_a31002910f8b4e99c8d30be2dc9fa1957"><div class="ttname"><a href="class_no_job_1_1_open_g_l_shader.html#a31002910f8b4e99c8d30be2dc9fa1957">NoJob::OpenGLShader::SetFloat3</a></div><div class="ttdeci">void SetFloat3(const std::string &amp;name, const glm::vec3 &amp;value) override</div><div class="ttdef"><b>Definition</b> <a href="#l00101">OpenGLShader.cpp:101</a></div></div>
 <div class="ttc" id="aclass_no_job_1_1_open_g_l_shader_html_a52f1a58402fb1646b4f729d2d22e456e"><div class="ttname"><a href="class_no_job_1_1_open_g_l_shader.html#a52f1a58402fb1646b4f729d2d22e456e">NoJob::OpenGLShader::Unbind</a></div><div class="ttdeci">void Unbind() const override</div><div class="ttdef"><b>Definition</b> <a href="#l00059">OpenGLShader.cpp:59</a></div></div>
 <div class="ttc" id="aclass_no_job_1_1_open_g_l_shader_html_a55e65a3efb335d681bf3d020f1aafe31"><div class="ttname"><a href="class_no_job_1_1_open_g_l_shader.html#a55e65a3efb335d681bf3d020f1aafe31">NoJob::OpenGLShader::Bind</a></div><div class="ttdeci">void Bind() const override</div><div class="ttdef"><b>Definition</b> <a href="#l00054">OpenGLShader.cpp:54</a></div></div>
-<div class="ttc" id="aclass_no_job_1_1_open_g_l_shader_html_a561c526621991bba5d8a083f2654a41c"><div class="ttname"><a href="class_no_job_1_1_open_g_l_shader.html#a561c526621991bba5d8a083f2654a41c">NoJob::OpenGLShader::SetFloat</a></div><div class="ttdeci">void SetFloat(const std::string &amp;name, float value) override</div><div class="ttdef"><b>Definition</b> <a href="#l00084">OpenGLShader.cpp:84</a></div></div>
+<div class="ttc" id="aclass_no_job_1_1_open_g_l_shader_html_a561c526621991bba5d8a083f2654a41c"><div class="ttname"><a href="class_no_job_1_1_open_g_l_shader.html#a561c526621991bba5d8a083f2654a41c">NoJob::OpenGLShader::SetFloat</a></div><div class="ttdeci">void SetFloat(const std::string &amp;name, float value) override</div><div class="ttdef"><b>Definition</b> <a href="#l00092">OpenGLShader.cpp:92</a></div></div>
 <div class="ttc" id="aclass_no_job_1_1_open_g_l_shader_html_a9fae9be7311c4814857c1e0d7010154f"><div class="ttname"><a href="class_no_job_1_1_open_g_l_shader.html#a9fae9be7311c4814857c1e0d7010154f">NoJob::OpenGLShader::OpenGLShader</a></div><div class="ttdeci">OpenGLShader(const std::string &amp;vertexSource, const std::string &amp;fragmentSource)</div><div class="ttdef"><b>Definition</b> <a href="#l00009">OpenGLShader.cpp:9</a></div></div>
 <div class="ttc" id="aclass_no_job_1_1_open_g_l_shader_html_aa5530931eba68ce39f32c97ba89f0b9e"><div class="ttname"><a href="class_no_job_1_1_open_g_l_shader.html#aa5530931eba68ce39f32c97ba89f0b9e">NoJob::OpenGLShader::SetMat4</a></div><div class="ttdeci">void SetMat4(const std::string &amp;name, const glm::mat4 &amp;value) override</div><div class="ttdef"><b>Definition</b> <a href="#l00064">OpenGLShader.cpp:64</a></div></div>
-<div class="ttc" id="aclass_no_job_1_1_open_g_l_shader_html_af206a4aca0ad5887c8d9e67d9684843c"><div class="ttname"><a href="class_no_job_1_1_open_g_l_shader.html#af206a4aca0ad5887c8d9e67d9684843c">NoJob::OpenGLShader::SetInt</a></div><div class="ttdeci">void SetInt(const std::string &amp;name, int value) override</div><div class="ttdef"><b>Definition</b> <a href="#l00075">OpenGLShader.cpp:75</a></div></div>
-<div class="ttc" id="aclass_no_job_1_1_open_g_l_shader_html_af7538a63a33f45bf42fac04c8844361c"><div class="ttname"><a href="class_no_job_1_1_open_g_l_shader.html#af7538a63a33f45bf42fac04c8844361c">NoJob::OpenGLShader::SetFloat4</a></div><div class="ttdeci">void SetFloat4(const std::string &amp;name, const glm::vec4 &amp;value) override</div><div class="ttdef"><b>Definition</b> <a href="#l00102">OpenGLShader.cpp:102</a></div></div>
+<div class="ttc" id="aclass_no_job_1_1_open_g_l_shader_html_ae3deb9d5422c71515f69770670aa1647"><div class="ttname"><a href="class_no_job_1_1_open_g_l_shader.html#ae3deb9d5422c71515f69770670aa1647">NoJob::OpenGLShader::SetMatrixArray</a></div><div class="ttdeci">void SetMatrixArray(const std::string &amp;name, const glm::mat4 *values, std::size_t count) override</div><div class="ttdoc">Upload all matrices of a skin in one OpenGL call.</div><div class="ttdef"><b>Definition</b> <a href="#l00076">OpenGLShader.cpp:76</a></div></div>
+<div class="ttc" id="aclass_no_job_1_1_open_g_l_shader_html_af206a4aca0ad5887c8d9e67d9684843c"><div class="ttname"><a href="class_no_job_1_1_open_g_l_shader.html#af206a4aca0ad5887c8d9e67d9684843c">NoJob::OpenGLShader::SetInt</a></div><div class="ttdeci">void SetInt(const std::string &amp;name, int value) override</div><div class="ttdef"><b>Definition</b> <a href="#l00083">OpenGLShader.cpp:83</a></div></div>
+<div class="ttc" id="aclass_no_job_1_1_open_g_l_shader_html_af7538a63a33f45bf42fac04c8844361c"><div class="ttname"><a href="class_no_job_1_1_open_g_l_shader.html#af7538a63a33f45bf42fac04c8844361c">NoJob::OpenGLShader::SetFloat4</a></div><div class="ttdeci">void SetFloat4(const std::string &amp;name, const glm::vec4 &amp;value) override</div><div class="ttdef"><b>Definition</b> <a href="#l00110">OpenGLShader.cpp:110</a></div></div>
 <div class="ttc" id="anamespace_no_job_html"><div class="ttname"><a href="namespace_no_job.html">NoJob</a></div><div class="ttdef"><b>Definition</b> <a href="_b_t_action_node_8h_source.html#l00013">BTActionNode.h:13</a></div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->

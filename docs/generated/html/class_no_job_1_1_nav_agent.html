@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">NoJobEngine<span id="projectnumber">&#160;2.4</span>
+   <div id="projectname">NoJobEngine<span id="projectnumber">&#160;2.12</span>
    </div>
   </td>
  </tr>
@@ -117,6 +117,8 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('class_no_job_1
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
+<tr class="memitem:a675ac103f0194c0a241bea51306e8b42" id="r_a675ac103f0194c0a241bea51306e8b42"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a675ac103f0194c0a241bea51306e8b42">ApplyPath</a> (<a class="el" href="struct_no_job_1_1_nav_point_path.html">NavPointPath</a> path, const glm::vec3 &amp;destination)</td></tr>
+<tr class="memdesc:a675ac103f0194c0a241bea51306e8b42"><td class="mdescLeft">&#160;</td><td class="mdescRight">Commit a completed query on the scene thread. Invalid paths stop movement.  <br /></td></tr>
 <tr class="memitem:aa6f6deaa05baf447c3cdd81f54742d86" id="r_aa6f6deaa05baf447c3cdd81f54742d86"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#aa6f6deaa05baf447c3cdd81f54742d86">SetDestination</a> (const <a class="el" href="class_no_job_1_1_navigation_system.html">NavigationSystem</a> &amp;navigationSystem, const glm::vec3 &amp;currentPosition, const glm::vec3 &amp;destination)</td></tr>
 <tr class="memitem:ab2e6c38852cf0b4023cd0b49f31bc444" id="r_ab2e6c38852cf0b4023cd0b49f31bc444"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ab2e6c38852cf0b4023cd0b49f31bc444">RecalculatePath</a> (const <a class="el" href="class_no_job_1_1_navigation_system.html">NavigationSystem</a> &amp;navigationSystem, const glm::vec3 &amp;currentPosition)</td></tr>
 <tr class="memitem:a38a7e8ef33b0bd58e70714a9629ed8ce" id="r_a38a7e8ef33b0bd58e70714a9629ed8ce"><td class="memItemLeft">glm::vec3&#160;</td><td class="memItemRight"><a class="el" href="#a38a7e8ef33b0bd58e70714a9629ed8ce">Update</a> (const glm::vec3 &amp;currentPosition, float deltaTime)</td></tr>
@@ -135,6 +137,35 @@ Public Member Functions</h2></td></tr>
 <div class="textblock">
 <p class="definition">Definition at line <a class="el" href="_nav_agent_8h_source.html#l00018">18</a> of file <a class="el" href="_nav_agent_8h_source.html">NavAgent.h</a>.</p>
 </div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
+<a id="a675ac103f0194c0a241bea51306e8b42" name="a675ac103f0194c0a241bea51306e8b42"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a675ac103f0194c0a241bea51306e8b42">&#9670;&#160;</a></span>ApplyPath()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool NoJob::NavAgent::ApplyPath </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_no_job_1_1_nav_point_path.html">NavPointPath</a></td>          <td class="paramname"><span class="paramname"><em>path</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const glm::vec3 &amp;</td>          <td class="paramname"><span class="paramname"><em>destination</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Commit a completed query on the scene thread. Invalid paths stop movement. </p>
+
+<p class="definition">Definition at line <a class="el" href="_nav_agent_8cpp_source.html#l00018">18</a> of file <a class="el" href="_nav_agent_8cpp_source.html">NavAgent.cpp</a>.</p>
+
+<p class="reference">References <a class="el" href="_nav_mesh_funnel_8h_source.html#l00021">NoJob::NavPointPath::IsValid()</a>, and <a class="el" href="_nav_agent_8cpp_source.html#l00138">Stop()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="_nav_agent_8cpp_source.html#l00010">SetDestination()</a>.</p>
+
+</div>
+</div>
 <a id="a96d54e87a008a93466ff8f019cba5798" name="a96d54e87a008a93466ff8f019cba5798"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a96d54e87a008a93466ff8f019cba5798">&#9670;&#160;</a></span>GetCurrentWaypointIndex()</h2>
 
@@ -158,7 +189,7 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_nav_agent_8h_source.html#l00058">58</a> of file <a class="el" href="_nav_agent_8h_source.html">NavAgent.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_nav_agent_8h_source.html#l00061">61</a> of file <a class="el" href="_nav_agent_8h_source.html">NavAgent.h</a>.</p>
 
 </div>
 </div>
@@ -185,7 +216,7 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_nav_agent_8h_source.html#l00048">48</a> of file <a class="el" href="_nav_agent_8h_source.html">NavAgent.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_nav_agent_8h_source.html#l00051">51</a> of file <a class="el" href="_nav_agent_8h_source.html">NavAgent.h</a>.</p>
 
 </div>
 </div>
@@ -212,7 +243,7 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_nav_agent_8h_source.html#l00053">53</a> of file <a class="el" href="_nav_agent_8h_source.html">NavAgent.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_nav_agent_8h_source.html#l00056">56</a> of file <a class="el" href="_nav_agent_8h_source.html">NavAgent.h</a>.</p>
 
 </div>
 </div>
@@ -239,7 +270,7 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_nav_agent_8h_source.html#l00036">36</a> of file <a class="el" href="_nav_agent_8h_source.html">NavAgent.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_nav_agent_8h_source.html#l00039">39</a> of file <a class="el" href="_nav_agent_8h_source.html">NavAgent.h</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="_nav_agent_8cpp_source.html#l00037">RecalculatePath()</a>, and <a class="el" href="_nav_agent_8cpp_source.html#l00060">Update()</a>.</p>
 
@@ -268,7 +299,7 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_nav_agent_8h_source.html#l00043">43</a> of file <a class="el" href="_nav_agent_8h_source.html">NavAgent.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_nav_agent_8h_source.html#l00046">46</a> of file <a class="el" href="_nav_agent_8h_source.html">NavAgent.h</a>.</p>
 
 </div>
 </div>
@@ -293,7 +324,7 @@ Public Member Functions</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="_nav_agent_8cpp_source.html#l00037">37</a> of file <a class="el" href="_nav_agent_8cpp_source.html">NavAgent.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="_navigation_system_8cpp_source.html#l00096">NoJob::NavigationSystem::CalculatePath()</a>, <a class="el" href="_nav_agent_8h_source.html#l00036">HasPath()</a>, and <a class="el" href="_nav_mesh_funnel_8h_source.html#l00021">NoJob::NavPointPath::IsValid()</a>.</p>
+<p class="reference">References <a class="el" href="_navigation_system_8cpp_source.html#l00136">NoJob::NavigationSystem::CalculatePath()</a>, <a class="el" href="_nav_agent_8h_source.html#l00039">HasPath()</a>, and <a class="el" href="_nav_mesh_funnel_8h_source.html#l00021">NoJob::NavPointPath::IsValid()</a>.</p>
 
 </div>
 </div>
@@ -323,7 +354,7 @@ Public Member Functions</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="_nav_agent_8cpp_source.html#l00010">10</a> of file <a class="el" href="_nav_agent_8cpp_source.html">NavAgent.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="_navigation_system_8cpp_source.html#l00096">NoJob::NavigationSystem::CalculatePath()</a>, <a class="el" href="_nav_mesh_funnel_8h_source.html#l00021">NoJob::NavPointPath::IsValid()</a>, and <a class="el" href="_nav_agent_8cpp_source.html#l00138">Stop()</a>.</p>
+<p class="reference">References <a class="el" href="_nav_agent_8cpp_source.html#l00018">ApplyPath()</a>, and <a class="el" href="_navigation_system_8cpp_source.html#l00136">NoJob::NavigationSystem::CalculatePath()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="_obstacle_nav_baseline_8h_source.html#l00033">NoJob::RL::ObstacleNavBaseline::Run()</a>.</p>
 
@@ -352,9 +383,9 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_nav_agent_8h_source.html#l00063">63</a> of file <a class="el" href="_nav_agent_8h_source.html">NavAgent.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_nav_agent_8h_source.html#l00066">66</a> of file <a class="el" href="_nav_agent_8h_source.html">NavAgent.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_scene_8cpp_source.html#l00427">NoJob::Scene::OnRuntimeStart()</a>, and <a class="el" href="_obstacle_nav_baseline_8h_source.html#l00033">NoJob::RL::ObstacleNavBaseline::Run()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_scene_8cpp_source.html#l00432">NoJob::Scene::OnRuntimeStart()</a>, and <a class="el" href="_obstacle_nav_baseline_8h_source.html#l00033">NoJob::RL::ObstacleNavBaseline::Run()</a>.</p>
 
 </div>
 </div>
@@ -381,7 +412,7 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_nav_agent_8h_source.html#l00068">68</a> of file <a class="el" href="_nav_agent_8h_source.html">NavAgent.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_nav_agent_8h_source.html#l00071">71</a> of file <a class="el" href="_nav_agent_8h_source.html">NavAgent.h</a>.</p>
 
 </div>
 </div>
@@ -402,7 +433,7 @@ Public Member Functions</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="_nav_agent_8cpp_source.html#l00138">138</a> of file <a class="el" href="_nav_agent_8cpp_source.html">NavAgent.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_nav_agent_8cpp_source.html#l00010">SetDestination()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_nav_agent_8cpp_source.html#l00018">ApplyPath()</a>.</p>
 
 </div>
 </div>
@@ -429,9 +460,9 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_nav_agent_8h_source.html#l00073">73</a> of file <a class="el" href="_nav_agent_8h_source.html">NavAgent.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_nav_agent_8h_source.html#l00076">76</a> of file <a class="el" href="_nav_agent_8h_source.html">NavAgent.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_scene_8cpp_source.html#l00427">NoJob::Scene::OnRuntimeStart()</a>, and <a class="el" href="_obstacle_nav_baseline_8h_source.html#l00033">NoJob::RL::ObstacleNavBaseline::Run()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_scene_8cpp_source.html#l00432">NoJob::Scene::OnRuntimeStart()</a>, and <a class="el" href="_obstacle_nav_baseline_8h_source.html#l00033">NoJob::RL::ObstacleNavBaseline::Run()</a>.</p>
 
 </div>
 </div>
@@ -458,7 +489,7 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_nav_agent_8h_source.html#l00078">78</a> of file <a class="el" href="_nav_agent_8h_source.html">NavAgent.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_nav_agent_8h_source.html#l00081">81</a> of file <a class="el" href="_nav_agent_8h_source.html">NavAgent.h</a>.</p>
 
 </div>
 </div>
@@ -483,7 +514,7 @@ Public Member Functions</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="_nav_agent_8cpp_source.html#l00060">60</a> of file <a class="el" href="_nav_agent_8cpp_source.html">NavAgent.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="_nav_agent_8h_source.html#l00036">HasPath()</a>.</p>
+<p class="reference">References <a class="el" href="_nav_agent_8h_source.html#l00039">HasPath()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="_obstacle_nav_baseline_8h_source.html#l00033">NoJob::RL::ObstacleNavBaseline::Run()</a>.</p>
 

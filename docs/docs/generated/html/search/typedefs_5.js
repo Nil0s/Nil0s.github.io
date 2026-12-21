@@ -1,4 +1,5 @@
 var searchData=
 [
-  ['observerid_0',['ObserverID',['../class_no_job_1_1_b_t_blackboard.html#a36aaf803f60685d62f62917a6647c9a5',1,'NoJob::BTBlackboard']]]
+  ['navpolygonid_0',['NavPolygonID',['../namespace_no_job.html#a7e8864e4091c523df8b7e9d1a06a4921',1,'NoJob']]],
+  ['navvertexid_1',['NavVertexID',['../namespace_no_job.html#a722a372ccb4b4a675f8e2b94bd95c865',1,'NoJob']]]
 ];

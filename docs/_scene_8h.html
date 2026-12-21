@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">NoJobEngine<span id="projectnumber">&#160;2.4</span>
+   <div id="projectname">NoJobEngine<span id="projectnumber">&#160;2.12</span>
    </div>
   </td>
  </tr>
@@ -116,6 +116,9 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('_scene_8h.html
 <p>Scene declarations for the Scenes and Native Scripting subsystem.  
 <a href="#details">More...</a></p>
 <div class="textblock"><code>#include &quot;<a class="el" href="_components_8h_source.html">Engine/Scene/Components.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="_gameplay_input_8h_source.html">Engine/Core/GameplayInput.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="_noise_8h_source.html">Engine/AI/Perception/Noise.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="_squad_board_8h_source.html">Engine/AI/Perception/SquadBoard.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="_entity_8h_source.html">Engine/Scene/Entity.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="_nav_agent_8h_source.html">Engine/AI/Navigation/NavAgent.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="_b_t_blackboard_8h_source.html">Engine/AI/BehaviorTree/BTBlackboard.h</a>&quot;</code><br />
@@ -141,6 +144,10 @@ Classes</h2></td></tr>
 <tr class="memitem:NoJob_3A_3AScene_3A_3ABTDebugInfo_3A_3ANode" id="r_NoJob_3A_3AScene_3A_3ABTDebugInfo_3A_3ANode"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_no_job_1_1_scene_1_1_b_t_debug_info_1_1_node.html">NoJob::Scene::BTDebugInfo::Node</a></td></tr>
 <tr class="memitem:NoJob_3A_3AScene_3A_3ABTDebugInfo_3A_3AEvent" id="r_NoJob_3A_3AScene_3A_3ABTDebugInfo_3A_3AEvent"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_no_job_1_1_scene_1_1_b_t_debug_info_1_1_event.html">NoJob::Scene::BTDebugInfo::Event</a></td></tr>
 <tr class="memitem:NoJob_3A_3AScene_3A_3ARuntimeParticle" id="r_NoJob_3A_3AScene_3A_3ARuntimeParticle"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_no_job_1_1_scene_1_1_runtime_particle.html">NoJob::Scene::RuntimeParticle</a></td></tr>
+<tr class="memitem:NoJob_3A_3AScene_3A_3AFrameProfile" id="r_NoJob_3A_3AScene_3A_3AFrameProfile"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_no_job_1_1_scene_1_1_frame_profile.html">NoJob::Scene::FrameProfile</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">CPU timings in milliseconds for the last runtime update.  <a href="struct_no_job_1_1_scene_1_1_frame_profile.html#details">More...</a><br /></td></tr>
+<tr class="memitem:NoJob_3A_3AScene_3A_3AEntityData_3A_3ATransformCache" id="r_NoJob_3A_3AScene_3A_3AEntityData_3A_3ATransformCache"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_no_job_1_1_scene_1_1_entity_data_1_1_transform_cache.html">NoJob::Scene::EntityData::TransformCache</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lazy invalidation also catches direct component writes by scripts.  <a href="struct_no_job_1_1_scene_1_1_entity_data_1_1_transform_cache.html#details">More...</a><br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
 Namespaces</h2></td></tr>

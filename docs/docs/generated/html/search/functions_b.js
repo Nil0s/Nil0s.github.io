@@ -14,9 +14,10 @@ var searchData=
   ['meanarrivalsteps_11',['MeanArrivalSteps',['../struct_no_job_1_1_r_l_1_1_tracking_metrics.html#af5568c3f6f7285f1eccea8fee24cf837',1,'NoJob::RL::TrackingMetrics']]],
   ['meandistance_12',['MeanDistance',['../struct_no_job_1_1_r_l_1_1_tracking_metrics.html#a8254ee3396e08af63005935b82e6e5e1',1,'NoJob::RL::TrackingMetrics']]],
   ['meansquarederror_13',['MeanSquaredError',['../class_no_job_1_1_neural_1_1_neural_network.html#aca1ab4535e07a6b41ac7fbca49aee654',1,'NoJob::Neural::NeuralNetwork']]],
-  ['mesh_14',['Mesh',['../class_no_job_1_1_mesh.html#a58d7e73c9d49d758f293407a479f0a7e',1,'NoJob::Mesh']]],
-  ['metallic_15',['Metallic',['../class_no_job_1_1_material.html#a16934f0e0a74a6112993f0acab270e32',1,'NoJob::Material::Metallic()'],['../class_no_job_1_1_material.html#a90a063c89971c0fa6558c253246aad16',1,'NoJob::Material::Metallic() const']]],
-  ['move_16',['Move',['../struct_no_job_1_1_r_l_1_1_course.html#a10fb6dbd4e9d2336575b7264be9d1cb2',1,'NoJob::RL::Course']]],
-  ['multiply_17',['Multiply',['../class_no_job_1_1_neural_1_1_matrix.html#aa9081bac3d7d7dc08e4e9924e036212c',1,'NoJob::Neural::Matrix']]],
-  ['mutex_18',['Mutex',['../namespace_no_job_1_1_neural_agent.html#a4d7c14e5240b8d345d565c4c29e18aac',1,'NoJob::NeuralAgent']]]
+  ['memories_14',['Memories',['../class_no_job_1_1_utility_mind.html#a548d7bbbd6941716945c04048dcc5a95',1,'NoJob::UtilityMind']]],
+  ['mesh_15',['Mesh',['../class_no_job_1_1_mesh.html#a58d7e73c9d49d758f293407a479f0a7e',1,'NoJob::Mesh']]],
+  ['metallic_16',['Metallic',['../class_no_job_1_1_material.html#a16934f0e0a74a6112993f0acab270e32',1,'NoJob::Material::Metallic()'],['../class_no_job_1_1_material.html#a90a063c89971c0fa6558c253246aad16',1,'NoJob::Material::Metallic() const']]],
+  ['move_17',['Move',['../struct_no_job_1_1_r_l_1_1_course.html#a10fb6dbd4e9d2336575b7264be9d1cb2',1,'NoJob::RL::Course']]],
+  ['multiply_18',['Multiply',['../class_no_job_1_1_neural_1_1_matrix.html#aa9081bac3d7d7dc08e4e9924e036212c',1,'NoJob::Neural::Matrix']]],
+  ['mutex_19',['Mutex',['../namespace_no_job_1_1_neural_agent.html#a4d7c14e5240b8d345d565c4c29e18aac',1,'NoJob::NeuralAgent']]]
 ];

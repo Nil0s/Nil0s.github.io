@@ -7,5 +7,6 @@ var class_no_job_1_1_visual_a_i =
     [ "linkedTree", "class_no_job_1_1_visual_a_i.html#a00e043f642aada3913b49d3053c61fcb", null ],
     [ "open", "class_no_job_1_1_visual_a_i.html#a0b199b3037ba4d2927b4836646c8e7e9", null ],
     [ "rendered", "class_no_job_1_1_visual_a_i.html#aa1fec96368a0846d0a85dfb402174612", null ],
-    [ "requestedTree", "class_no_job_1_1_visual_a_i.html#a3f0b99f29988ded62fc7fa21721762b0", null ]
+    [ "requestedTree", "class_no_job_1_1_visual_a_i.html#a3f0b99f29988ded62fc7fa21721762b0", null ],
+    [ "workbench", "class_no_job_1_1_visual_a_i.html#a699aeede47908ca02652f13011af658f", null ]
 ];

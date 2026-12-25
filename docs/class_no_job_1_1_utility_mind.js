@@ -18,6 +18,7 @@ var class_no_job_1_1_utility_mind =
     [ "Decide", "class_no_job_1_1_utility_mind.html#a9c1dd6a3e5d5c6444f313d8afa79b9ab", null ],
     [ "Hear", "class_no_job_1_1_utility_mind.html#a9a775f7fbcdc6c3fe875e24fb4873c0d", null ],
     [ "Memories", "class_no_job_1_1_utility_mind.html#a548d7bbbd6941716945c04048dcc5a95", null ],
+    [ "Recall", "class_no_job_1_1_utility_mind.html#a71d57f656c8cbb30b3fdff0cc63e32b1", null ],
     [ "See", "class_no_job_1_1_utility_mind.html#ab7c4d2689256142f97ddb39296bf6fad", null ],
     [ "Size", "class_no_job_1_1_utility_mind.html#a20dda790e31415fd56b90f1d2836eb91", null ],
     [ "Utilities", "class_no_job_1_1_utility_mind.html#a931f7e08c3f391166d4df3c3fad5b203", null ],

@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">NoJobEngine<span id="projectnumber">&#160;2.12</span>
+   <div id="projectname">NoJobEngine<span id="projectnumber">&#160;2.20</span>
    </div>
   </td>
  </tr>
@@ -148,6 +148,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:ad836a6eaa4e2b278a3281896d3dfbeed"><td class="mdescLeft">&#160;</td><td class="mdescRight">Age observations in simulation time and forget deleted or expired sources.  <br /></td></tr>
 <tr class="memitem:a9a775f7fbcdc6c3fe875e24fb4873c0d" id="r_a9a775f7fbcdc6c3fe875e24fb4873c0d"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a9a775f7fbcdc6c3fe875e24fb4873c0d">Hear</a> (const <a class="el" href="struct_no_job_1_1_noise.html">Noise</a> &amp;n, float strength)</td></tr>
 <tr class="memdesc:a9a775f7fbcdc6c3fe875e24fb4873c0d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sound raises suspicion but can never authorize a visual attack.  <br /></td></tr>
+<tr class="memitem:a71d57f656c8cbb30b3fdff0cc63e32b1" id="r_a71d57f656c8cbb30b3fdff0cc63e32b1"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a71d57f656c8cbb30b3fdff0cc63e32b1">Recall</a> (std::uint32_t id, glm::vec3 point, float age, float confidence)</td></tr>
+<tr class="memdesc:a71d57f656c8cbb30b3fdff0cc63e32b1"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="class_no_job_1_1_project.html">Project</a> remembered evidence into utility scoring. Reports cannot authorize an attack.  <br /></td></tr>
 <tr class="memitem:ab7c4d2689256142f97ddb39296bf6fad" id="r_ab7c4d2689256142f97ddb39296bf6fad"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ab7c4d2689256142f97ddb39296bf6fad">See</a> (std::uint32_t id, glm::vec3 point, float dt, float vigilance)</td></tr>
 <tr class="memdesc:ab7c4d2689256142f97ddb39296bf6fad"><td class="mdescLeft">&#160;</td><td class="mdescRight">Accumulate evidence from actual sight, faster for vigilant guards.  <br /></td></tr>
 <tr class="memitem:a9c1dd6a3e5d5c6444f313d8afa79b9ab" id="r_a9c1dd6a3e5d5c6444f313d8afa79b9ab"><td class="memItemLeft"><a class="el" href="struct_no_job_1_1_utility_mind_1_1_choice.html">Choice</a>&#160;</td><td class="memItemRight"><a class="el" href="#a9c1dd6a3e5d5c6444f313d8afa79b9ab">Decide</a> (glm::vec3 self, glm::vec3 refuge, const <a class="el" href="struct_no_job_1_1_utility_mind_1_1_trait.html">Trait</a> &amp;trait, const <a class="el" href="#ac7ddf97371141a9539f815c7ba9a12ff">Scores</a> &amp;weights={1, 1, 1, 1, 1, 1})</td></tr>
@@ -337,7 +339,7 @@ template&lt;typename Valid&gt; </div>
 
 <p>Compare action/target pairs against a baseline patrol utility. </p>
 
-<p class="definition">Definition at line <a class="el" href="_utility_mind_8h_source.html#l00079">79</a> of file <a class="el" href="_utility_mind_8h_source.html">UtilityMind.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_utility_mind_8h_source.html#l00086">86</a> of file <a class="el" href="_utility_mind_8h_source.html">UtilityMind.h</a>.</p>
 
 </div>
 </div>
@@ -401,7 +403,50 @@ template&lt;typename Valid&gt; </div>
 
 <p>Borrow the memory for the duration of a read-only inspection. </p>
 
-<p class="definition">Definition at line <a class="el" href="_utility_mind_8h_source.html#l00110">110</a> of file <a class="el" href="_utility_mind_8h_source.html">UtilityMind.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_utility_mind_8h_source.html#l00117">117</a> of file <a class="el" href="_utility_mind_8h_source.html">UtilityMind.h</a>.</p>
+
+</div>
+</div>
+<a id="a71d57f656c8cbb30b3fdff0cc63e32b1" name="a71d57f656c8cbb30b3fdff0cc63e32b1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a71d57f656c8cbb30b3fdff0cc63e32b1">&#9670;&#160;</a></span>Recall()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void NoJob::UtilityMind::Recall </td>
+          <td>(</td>
+          <td class="paramtype">std::uint32_t</td>          <td class="paramname"><span class="paramname"><em>id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">glm::vec3</td>          <td class="paramname"><span class="paramname"><em>point</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>age</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>confidence</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><a class="el" href="class_no_job_1_1_project.html">Project</a> remembered evidence into utility scoring. Reports cannot authorize an attack. </p>
+
+<p class="definition">Definition at line <a class="el" href="_utility_mind_8h_source.html#l00070">70</a> of file <a class="el" href="_utility_mind_8h_source.html">UtilityMind.h</a>.</p>
 
 </div>
 </div>
@@ -444,7 +489,7 @@ template&lt;typename Valid&gt; </div>
 
 <p>Accumulate evidence from actual sight, faster for vigilant guards. </p>
 
-<p class="definition">Definition at line <a class="el" href="_utility_mind_8h_source.html#l00070">70</a> of file <a class="el" href="_utility_mind_8h_source.html">UtilityMind.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_utility_mind_8h_source.html#l00077">77</a> of file <a class="el" href="_utility_mind_8h_source.html">UtilityMind.h</a>.</p>
 
 </div>
 </div>
@@ -471,7 +516,7 @@ template&lt;typename Valid&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_utility_mind_8h_source.html#l00111">111</a> of file <a class="el" href="_utility_mind_8h_source.html">UtilityMind.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_utility_mind_8h_source.html#l00118">118</a> of file <a class="el" href="_utility_mind_8h_source.html">UtilityMind.h</a>.</p>
 
 </div>
 </div>

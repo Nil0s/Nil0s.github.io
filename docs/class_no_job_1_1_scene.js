@@ -44,8 +44,11 @@ var class_no_job_1_1_scene =
     [ "SetWorldTransform", "class_no_job_1_1_scene.html#a68b07e795c8b85e25dde35d53406b8ab", null ],
     [ "Unparent", "class_no_job_1_1_scene.html#a49fb84ff10b5beb2dc3d016ac2ac252e", null ],
     [ "Entity", "class_no_job_1_1_scene.html#a614439ccac0344926adc4c0165d64060", null ],
+    [ "SceneRenderer", "class_no_job_1_1_scene.html#aae6efa51fde36cf2c0759009ba7b19c0", null ],
+    [ "flocking", "class_no_job_1_1_scene.html#a2273db2436ffaba97934cec798560d11", null ],
     [ "input", "class_no_job_1_1_scene.html#ab6909622d5f0b58a074d2b5d315a5e36", null ],
     [ "overlayText", "class_no_job_1_1_scene.html#a7d5ef9cabf8a765d481cc707655d4cf7", null ],
     [ "profile", "class_no_job_1_1_scene.html#a5e9a18317bc5b8852d9181b1728dfb0b", null ],
+    [ "smartObjects", "class_no_job_1_1_scene.html#aa4d326a1be69fdbbcaa459d6a4f1fd9a", null ],
     [ "squads", "class_no_job_1_1_scene.html#abda5fb93345a7bc4334d024946976765", null ]
 ];

@@ -11,5 +11,7 @@ var searchData=
   ['hasreacheddestination_8',['HasReachedDestination',['../class_no_job_1_1_nav_agent.html#a155eed8ab6a691d2124e6f2501e40326',1,'NoJob::NavAgent']]],
   ['hasskinning_9',['HasSkinning',['../class_no_job_1_1_mesh.html#ac4b58a87cb0312b06e99570f22460d65',1,'NoJob::Mesh']]],
   ['hassourcetools_10',['HasSourceTools',['../namespace_no_job_1_1_paths.html#a1308d888c8f78a1251a4748a26275107',1,'NoJob::Paths']]],
-  ['hear_11',['Hear',['../class_no_job_1_1_utility_mind.html#a9a775f7fbcdc6c3fe875e24fb4873c0d',1,'NoJob::UtilityMind']]]
+  ['hear_11',['Hear',['../class_no_job_1_1_utility_mind.html#a9a775f7fbcdc6c3fe875e24fb4873c0d',1,'NoJob::UtilityMind']]],
+  ['hide_12',['Hide',['../namespace_no_job_1_1_steering.html#a381cb8487ae69258906f769adfeddd1e',1,'NoJob::Steering']]],
+  ['history_13',['History',['../class_no_job_1_1_episodic_memory.html#a274415bf16bff27e2b4e3781173855f8',1,'NoJob::EpisodicMemory::History()'],['../class_no_job_1_1_plan_draft.html#a8d379a6cf0a066a5c10359dfa75dab77',1,'NoJob::PlanDraft::History()']]]
 ];

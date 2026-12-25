@@ -1,10 +1,15 @@
 var struct_no_job_1_1_animation_controller_1_1_runtime =
 [
     [ "accumulated", "struct_no_job_1_1_animation_controller_1_1_runtime.html#accfb050b8a04fbd7b8b78bc2132ecb5d", null ],
+    [ "active", "struct_no_job_1_1_animation_controller_1_1_runtime.html#a77a3e676a656ac34409340fbbc88c175", null ],
+    [ "assigned", "struct_no_job_1_1_animation_controller_1_1_runtime.html#a4f8146094f6a3ca192ce5f8569d453ac", null ],
     [ "attack", "struct_no_job_1_1_animation_controller_1_1_runtime.html#afdb2583557a1726a02fa6fb72cd17069", null ],
+    [ "dominant", "struct_no_job_1_1_animation_controller_1_1_runtime.html#a438fe48f831c0d37508828471e15337f", null ],
+    [ "elapsedCycles", "struct_no_job_1_1_animation_controller_1_1_runtime.html#a3b10cf1c1bebbe787d2fc241c2f12fcb", null ],
     [ "eventCount", "struct_no_job_1_1_animation_controller_1_1_runtime.html#a5a746c5cf602d6e82738c6af5dea3a42", null ],
     [ "events", "struct_no_job_1_1_animation_controller_1_1_runtime.html#a49380e30302397cd56e783d86db66f19", null ],
     [ "fade", "struct_no_job_1_1_animation_controller_1_1_runtime.html#a298ec9c2db25ffda2df1ba629acd3b21", null ],
+    [ "fadeSeconds", "struct_no_job_1_1_animation_controller_1_1_runtime.html#a913328048f7fcdb67e77aa6c55cb1b24", null ],
     [ "initialized", "struct_no_job_1_1_animation_controller_1_1_runtime.html#a9ee38020089a8506ba111195e7a87d7a", null ],
     [ "lastEvent", "struct_no_job_1_1_animation_controller_1_1_runtime.html#a9f82f2812bc96acb21c614a2e837d5c9", null ],
     [ "lastPosition", "struct_no_job_1_1_animation_controller_1_1_runtime.html#ada28468bf3d72159bad36a5869a4773b", null ],
@@ -15,8 +20,12 @@ var struct_no_job_1_1_animation_controller_1_1_runtime =
     [ "previous", "struct_no_job_1_1_animation_controller_1_1_runtime.html#a1e299e518e413d06dfba5a1ae2262637", null ],
     [ "previousPhase", "struct_no_job_1_1_animation_controller_1_1_runtime.html#adcdadc7ccd1660fbf0f6781d4a767dea", null ],
     [ "sampleInterval", "struct_no_job_1_1_animation_controller_1_1_runtime.html#adc9deb2560490562fffbb2647c3f2f08", null ],
+    [ "scratch", "struct_no_job_1_1_animation_controller_1_1_runtime.html#aaa485212ecea9fe5f975be08899f2b38", null ],
     [ "search", "struct_no_job_1_1_animation_controller_1_1_runtime.html#a67eabc2b97ddc7aa4731c2cf3dcc374a", null ],
     [ "speed", "struct_no_job_1_1_animation_controller_1_1_runtime.html#a9a358be7092e57328f5737dd93a1c68a", null ],
     [ "state", "struct_no_job_1_1_animation_controller_1_1_runtime.html#a4fbd0fa83c906c651f2871a63dc68e66", null ],
-    [ "weight", "struct_no_job_1_1_animation_controller_1_1_runtime.html#ad305f43cc53cc7da8fc2fa90470778a2", null ]
+    [ "transitions", "struct_no_job_1_1_animation_controller_1_1_runtime.html#ad3356d9905c43e746db2031900722f39", null ],
+    [ "values", "struct_no_job_1_1_animation_controller_1_1_runtime.html#aec43b276752e14ddd03189d4d7e1fef0", null ],
+    [ "weight", "struct_no_job_1_1_animation_controller_1_1_runtime.html#ad305f43cc53cc7da8fc2fa90470778a2", null ],
+    [ "weights", "struct_no_job_1_1_animation_controller_1_1_runtime.html#a7ba01d495e12736f0f045acbcb99f183", null ]
 ];

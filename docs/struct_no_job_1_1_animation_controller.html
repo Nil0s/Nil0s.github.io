@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">NoJobEngine<span id="projectnumber">&#160;2.12</span>
+   <div id="projectname">NoJobEngine<span id="projectnumber">&#160;2.20</span>
    </div>
   </td>
  </tr>
@@ -139,10 +139,17 @@ Public Types</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
+<tr class="memitem:a086c84d673093e8a3d4e3e026da411b6" id="r_a086c84d673093e8a3d4e3e026da411b6"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a086c84d673093e8a3d4e3e026da411b6">SetInput</a> (std::string_view name, float value)</td></tr>
+<tr class="memdesc:a086c84d673093e8a3d4e3e026da411b6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Write a named numeric or boolean input, or latch a trigger until its edge fires.  <br /></td></tr>
+<tr class="memitem:aeeb00c4ecb2c0413ca4a27c6fbfc1827" id="r_aeeb00c4ecb2c0413ca4a27c6fbfc1827"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#aeeb00c4ecb2c0413ca4a27c6fbfc1827">Input</a> (int index) const</td></tr>
+<tr class="memitem:a47b4adbb815dbbcffb5ac0304609a438" id="r_a47b4adbb815dbbcffb5ac0304609a438"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a47b4adbb815dbbcffb5ac0304609a438">LoadMachine</a> (std::istream &amp;in)</td></tr>
+<tr class="memitem:ab947177acd5b29c4f6ae0832b26e6e15" id="r_ab947177acd5b29c4f6ae0832b26e6e15"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#ab947177acd5b29c4f6ae0832b26e6e15">CurrentClip</a> () const</td></tr>
 <tr class="memitem:a0ed8907b0c8495f6e916b18068c3b754" id="r_a0ed8907b0c8495f6e916b18068c3b754"><td class="memItemLeft">glm::vec3&#160;</td><td class="memItemRight"><a class="el" href="#a0ed8907b0c8495f6e916b18068c3b754">Advance</a> (const <a class="el" href="class_no_job_1_1_animation_asset.html">AnimationAsset</a> &amp;asset, float seconds)</td></tr>
 <tr class="memdesc:a0ed8907b0c8495f6e916b18068c3b754"><td class="mdescLeft">&#160;</td><td class="mdescRight">Advance the graph and return local root displacement for this step.  <br /></td></tr>
 <tr class="memitem:a7ce4fe142e36c8fb86e9e1d156e7951b" id="r_a7ce4fe142e36c8fb86e9e1d156e7951b"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a7ce4fe142e36c8fb86e9e1d156e7951b">Save</a> (std::ostream &amp;out) const</td></tr>
 <tr class="memdesc:a7ce4fe142e36c8fb86e9e1d156e7951b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Persist graph configuration without live pose or transient commands.  <br /></td></tr>
+<tr class="memitem:a3684a5d7e031b529e1c810ff0ee3d9b3" id="r_a3684a5d7e031b529e1c810ff0ee3d9b3"><td class="memItemLeft">glm::vec3&#160;</td><td class="memItemRight"><a class="el" href="#a3684a5d7e031b529e1c810ff0ee3d9b3">AdvanceMachine</a> (const <a class="el" href="class_no_job_1_1_animation_asset.html">AnimationAsset</a> &amp;asset, float seconds)</td></tr>
+<tr class="memdesc:a3684a5d7e031b529e1c810ff0ee3d9b3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Evaluate the authored graph, sharing skeletal sampling with the legacy controller.  <br /></td></tr>
 <tr class="memitem:a4d4556384ba63df2c45d60d8befccdac" id="r_a4d4556384ba63df2c45d60d8befccdac"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a4d4556384ba63df2c45d60d8befccdac">Load</a> (std::istream &amp;in)</td></tr>
 <tr class="memdesc:a4d4556384ba63df2c45d60d8befccdac"><td class="mdescLeft">&#160;</td><td class="mdescRight">Validate and load a graph after the ANIM_CONTROLLER_V1 token.  <br /></td></tr>
 </table><table class="memberdecls">
@@ -154,6 +161,7 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:a184b856c68614a85d72f629864edf54c" id="r_a184b856c68614a85d72f629864edf54c"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#a184b856c68614a85d72f629864edf54c">walkSpeed</a> =1.4f</td></tr>
 <tr class="memitem:a935fd0eca0972b9033ae62ad9f947f71" id="r_a935fd0eca0972b9033ae62ad9f947f71"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#a935fd0eca0972b9033ae62ad9f947f71">runSpeed</a> =3.8f</td></tr>
 <tr class="memitem:abe3364a4c478963c7a439f9bbe5f81fb" id="r_abe3364a4c478963c7a439f9bbe5f81fb"><td class="memItemLeft">std::array&lt; <a class="el" href="struct_no_job_1_1_animation_controller_1_1_node.html">Node</a>, <a class="el" href="#a8a489db780aa3d41fdb63e2359c0ab1bac8903f08cafd3b236d527e7dd45ab1ad">Count</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#abe3364a4c478963c7a439f9bbe5f81fb">nodes</a></td></tr>
+<tr class="memitem:ab9b8028c562365076d67bb89cd56ebee" id="r_ab9b8028c562365076d67bb89cd56ebee"><td class="memItemLeft"><a class="el" href="struct_no_job_1_1_animation_machine.html">AnimationMachine</a>&#160;</td><td class="memItemRight"><a class="el" href="#ab9b8028c562365076d67bb89cd56ebee">machine</a></td></tr>
 <tr class="memitem:aaaad007153d4643e34a440e75965e8f3" id="r_aaaad007153d4643e34a440e75965e8f3"><td class="memItemLeft">struct <a class="el" href="struct_no_job_1_1_animation_controller_1_1_runtime.html">NoJob::AnimationController::Runtime</a>&#160;</td><td class="memItemRight"><a class="el" href="#aaaad007153d4643e34a440e75965e8f3">runtime</a></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-attribs" class="groupheader"><a id="pub-static-attribs" name="pub-static-attribs"></a>
@@ -163,7 +171,7 @@ Static Public Attributes</h2></td></tr>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Five-state humanoid graph. Inputs may be driven by scripts or navigation. </p>
 
-<p class="definition">Definition at line <a class="el" href="_animation_controller_8h_source.html#l00020">20</a> of file <a class="el" href="_animation_controller_8h_source.html">AnimationController.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_animation_controller_8h_source.html#l00021">21</a> of file <a class="el" href="_animation_controller_8h_source.html">AnimationController.h</a>.</p>
 </div><a name="doc-enum-members" id="doc-enum-members"></a><h2 id="header-doc-enum-members" class="groupheader">Member Enumeration Documentation</h2>
 <a id="a8a489db780aa3d41fdb63e2359c0ab1b" name="a8a489db780aa3d41fdb63e2359c0ab1b"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a8a489db780aa3d41fdb63e2359c0ab1b">&#9670;&#160;</a></span>State</h2>
@@ -185,7 +193,7 @@ Static Public Attributes</h2></td></tr>
 <tr><td class="fieldname"><a id="a8a489db780aa3d41fdb63e2359c0ab1bac8903f08cafd3b236d527e7dd45ab1ad" name="a8a489db780aa3d41fdb63e2359c0ab1bac8903f08cafd3b236d527e7dd45ab1ad"></a>Count&#160;</td><td class="fielddoc"></td></tr>
 </table>
 
-<p class="definition">Definition at line <a class="el" href="_animation_controller_8h_source.html#l00021">21</a> of file <a class="el" href="_animation_controller_8h_source.html">AnimationController.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_animation_controller_8h_source.html#l00022">22</a> of file <a class="el" href="_animation_controller_8h_source.html">AnimationController.h</a>.</p>
 
 </div>
 </div>
@@ -213,7 +221,80 @@ Static Public Attributes</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="_animation_controller_8cpp_source.html#l00023">23</a> of file <a class="el" href="_animation_controller_8cpp_source.html">AnimationController.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="_animation_controller_8h_source.html#l00021">Attack</a>, <a class="el" href="_animation_8cpp_source.html#l00183">NoJob::AnimationAsset::BuildPalette()</a>, <a class="el" href="_animation_8h_source.html#l00055">NoJob::AnimationAsset::Clips()</a>, <a class="el" href="_animation_controller_8h_source.html#l00048">NoJob::AnimationController::Runtime::events</a>, <a class="el" href="_animation_controller_8h_source.html#l00021">Idle</a>, <a class="el" href="_animation_controller_8h_source.html#l00032">nodes</a>, <a class="el" href="_animation_8cpp_source.html#l00134">NoJob::AnimationAsset::RootAt()</a>, <a class="el" href="_animation_controller_8h_source.html#l00030">rootBone</a>, <a class="el" href="_animation_controller_8h_source.html#l00029">rootMotion</a>, <a class="el" href="_animation_controller_8h_source.html#l00021">Run</a>, <a class="el" href="_animation_controller_8h_source.html#l00031">runSpeed</a>, <a class="el" href="#aaaad007153d4643e34a440e75965e8f3">runtime</a>, <a class="el" href="_animation_8cpp_source.html#l00168">NoJob::AnimationAsset::SampleLocal()</a>, <a class="el" href="_animation_controller_8h_source.html#l00021">Search</a>, <a class="el" href="_animation_controller_8h_source.html#l00021">Walk</a>, and <a class="el" href="_animation_controller_8h_source.html#l00031">walkSpeed</a>.</p>
+<p class="reference">References <a class="el" href="_animation_controller_8cpp_source.html#l00132">AdvanceMachine()</a>, <a class="el" href="_animation_controller_8h_source.html#l00022">Attack</a>, <a class="el" href="_animation_8cpp_source.html#l00183">NoJob::AnimationAsset::BuildPalette()</a>, <a class="el" href="_animation_8h_source.html#l00055">NoJob::AnimationAsset::Clips()</a>, <a class="el" href="_animation_controller_8h_source.html#l00060">NoJob::AnimationController::Runtime::events</a>, <a class="el" href="_animation_controller_8h_source.html#l00022">Idle</a>, <a class="el" href="_animation_controller_8h_source.html#l00037">machine</a>, <a class="el" href="_animation_controller_8h_source.html#l00033">nodes</a>, <a class="el" href="_animation_8cpp_source.html#l00134">NoJob::AnimationAsset::RootAt()</a>, <a class="el" href="_animation_controller_8h_source.html#l00031">rootBone</a>, <a class="el" href="_animation_controller_8h_source.html#l00030">rootMotion</a>, <a class="el" href="_animation_controller_8h_source.html#l00022">Run</a>, <a class="el" href="_animation_controller_8h_source.html#l00032">runSpeed</a>, <a class="el" href="#aaaad007153d4643e34a440e75965e8f3">runtime</a>, <a class="el" href="_animation_8cpp_source.html#l00168">NoJob::AnimationAsset::SampleLocal()</a>, <a class="el" href="_animation_controller_8h_source.html#l00022">Search</a>, <a class="el" href="_animation_machine_8h_source.html#l00034">NoJob::AnimationMachine::states</a>, <a class="el" href="_animation_controller_8h_source.html#l00022">Walk</a>, and <a class="el" href="_animation_controller_8h_source.html#l00032">walkSpeed</a>.</p>
+
+</div>
+</div>
+<a id="a3684a5d7e031b529e1c810ff0ee3d9b3" name="a3684a5d7e031b529e1c810ff0ee3d9b3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3684a5d7e031b529e1c810ff0ee3d9b3">&#9670;&#160;</a></span>AdvanceMachine()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">glm::vec3 NoJob::AnimationController::AdvanceMachine </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_no_job_1_1_animation_asset.html">AnimationAsset</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>asset</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>seconds</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Evaluate the authored graph, sharing skeletal sampling with the legacy controller. </p>
+
+<p class="definition">Definition at line <a class="el" href="_animation_controller_8cpp_source.html#l00132">132</a> of file <a class="el" href="_animation_controller_8cpp_source.html">AnimationController.cpp</a>.</p>
+
+<p class="reference">References <a class="el" href="_animation_machine_8h_source.html#l00035">NoJob::AnimationMachine::edges</a>, <a class="el" href="_animation_controller_8h_source.html#l00037">machine</a>, <a class="el" href="_animation_machine_8h_source.html#l00033">NoJob::AnimationMachine::parameters</a>, <a class="el" href="#aaaad007153d4643e34a440e75965e8f3">runtime</a>, <a class="el" href="_animation_controller_8cpp_source.html#l00111">SetInput()</a>, and <a class="el" href="_animation_machine_8h_source.html#l00034">NoJob::AnimationMachine::states</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="_animation_controller_8cpp_source.html#l00023">Advance()</a>.</p>
+
+</div>
+</div>
+<a id="ab947177acd5b29c4f6ae0832b26e6e15" name="ab947177acd5b29c4f6ae0832b26e6e15"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab947177acd5b29c4f6ae0832b26e6e15">&#9670;&#160;</a></span>CurrentClip()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int NoJob::AnimationController::CurrentClip </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="_animation_controller_8cpp_source.html#l00122">122</a> of file <a class="el" href="_animation_controller_8cpp_source.html">AnimationController.cpp</a>.</p>
+
+<p class="reference">References <a class="el" href="_animation_controller_8h_source.html#l00047">NoJob::AnimationController::Runtime::dominant</a>, <a class="el" href="_animation_controller_8h_source.html#l00037">machine</a>, <a class="el" href="_animation_controller_8h_source.html#l00033">nodes</a>, <a class="el" href="#aaaad007153d4643e34a440e75965e8f3">runtime</a>, <a class="el" href="_animation_controller_8h_source.html#l00054">NoJob::AnimationController::Runtime::state</a>, and <a class="el" href="_animation_machine_8h_source.html#l00034">NoJob::AnimationMachine::states</a>.</p>
+
+</div>
+</div>
+<a id="aeeb00c4ecb2c0413ca4a27c6fbfc1827" name="aeeb00c4ecb2c0413ca4a27c6fbfc1827"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aeeb00c4ecb2c0413ca4a27c6fbfc1827">&#9670;&#160;</a></span>Input()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">float NoJob::AnimationController::Input </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>index</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="_animation_controller_8cpp_source.html#l00118">118</a> of file <a class="el" href="_animation_controller_8cpp_source.html">AnimationController.cpp</a>.</p>
+
+<p class="reference">References <a class="el" href="_animation_controller_8h_source.html#l00046">NoJob::AnimationController::Runtime::assigned</a>, <a class="el" href="_animation_machine_8h_source.html#l00012">NoJob::AnimationMachine::Limit</a>, <a class="el" href="_animation_controller_8h_source.html#l00037">machine</a>, <a class="el" href="_animation_machine_8h_source.html#l00033">NoJob::AnimationMachine::parameters</a>, <a class="el" href="#aaaad007153d4643e34a440e75965e8f3">runtime</a>, and <a class="el" href="_animation_controller_8h_source.html#l00045">NoJob::AnimationController::Runtime::values</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="_machine_inspector_8h_source.html#l00011">NoJob::DrawMachineInspector()</a>.</p>
 
 </div>
 </div>
@@ -234,11 +315,34 @@ Static Public Attributes</h2></td></tr>
 
 <p>Validate and load a graph after the ANIM_CONTROLLER_V1 token. </p>
 
-<p class="definition">Definition at line <a class="el" href="_animation_controller_8cpp_source.html#l00116">116</a> of file <a class="el" href="_animation_controller_8cpp_source.html">AnimationController.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_animation_controller_8cpp_source.html#l00224">224</a> of file <a class="el" href="_animation_controller_8cpp_source.html">AnimationController.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="_animation_controller_8h_source.html#l00029">enabled</a>, <a class="el" href="_animation_controller_8h_source.html#l00032">nodes</a>, <a class="el" href="_animation_controller_8h_source.html#l00030">rootBone</a>, <a class="el" href="_animation_controller_8h_source.html#l00029">rootMotion</a>, <a class="el" href="_animation_controller_8h_source.html#l00031">runSpeed</a>, and <a class="el" href="_animation_controller_8h_source.html#l00031">walkSpeed</a>.</p>
+<p class="reference">References <a class="el" href="_animation_controller_8h_source.html#l00030">enabled</a>, <a class="el" href="_animation_controller_8cpp_source.html#l00224">Load()</a>, <a class="el" href="_animation_controller_8h_source.html#l00033">nodes</a>, <a class="el" href="_animation_controller_8h_source.html#l00031">rootBone</a>, <a class="el" href="_animation_controller_8h_source.html#l00030">rootMotion</a>, <a class="el" href="_animation_controller_8h_source.html#l00032">runSpeed</a>, and <a class="el" href="_animation_controller_8h_source.html#l00032">walkSpeed</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_prefab_serializer_8cpp_source.html#l00135">NoJob::PrefabSerializer::Instantiate()</a>, and <a class="el" href="_scene_serializer_8cpp_source.html#l00507">NoJob::SceneSerializer::Load()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_prefab_serializer_8cpp_source.html#l00141">NoJob::PrefabSerializer::Instantiate()</a>, <a class="el" href="_animation_controller_8cpp_source.html#l00224">Load()</a>, and <a class="el" href="_scene_serializer_8cpp_source.html#l00515">NoJob::SceneSerializer::Load()</a>.</p>
+
+</div>
+</div>
+<a id="a47b4adbb815dbbcffb5ac0304609a438" name="a47b4adbb815dbbcffb5ac0304609a438"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a47b4adbb815dbbcffb5ac0304609a438">&#9670;&#160;</a></span>LoadMachine()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool NoJob::AnimationController::LoadMachine </td>
+          <td>(</td>
+          <td class="paramtype">std::istream &amp;</td>          <td class="paramname"><span class="paramname"><em>in</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="_animation_controller_8cpp_source.html#l00125">125</a> of file <a class="el" href="_animation_controller_8cpp_source.html">AnimationController.cpp</a>.</p>
+
+<p class="reference">References <a class="el" href="_animation_controller_8h_source.html#l00030">enabled</a>, <a class="el" href="_animation_controller_8h_source.html#l00037">machine</a>, <a class="el" href="_animation_machine_8cpp_source.html#l00090">NoJob::AnimationMachine::Read()</a>, <a class="el" href="_animation_controller_8h_source.html#l00031">rootBone</a>, and <a class="el" href="_animation_controller_8h_source.html#l00030">rootMotion</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="_prefab_serializer_8cpp_source.html#l00141">NoJob::PrefabSerializer::Instantiate()</a>, and <a class="el" href="_scene_serializer_8cpp_source.html#l00515">NoJob::SceneSerializer::Load()</a>.</p>
 
 </div>
 </div>
@@ -259,9 +363,40 @@ Static Public Attributes</h2></td></tr>
 
 <p>Persist graph configuration without live pose or transient commands. </p>
 
-<p class="definition">Definition at line <a class="el" href="_animation_controller_8cpp_source.html#l00110">110</a> of file <a class="el" href="_animation_controller_8cpp_source.html">AnimationController.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_animation_controller_8cpp_source.html#l00213">213</a> of file <a class="el" href="_animation_controller_8cpp_source.html">AnimationController.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="_animation_controller_8h_source.html#l00029">enabled</a>, <a class="el" href="_animation_controller_8h_source.html#l00032">nodes</a>, <a class="el" href="_animation_controller_8h_source.html#l00030">rootBone</a>, <a class="el" href="_animation_controller_8h_source.html#l00029">rootMotion</a>, <a class="el" href="_animation_controller_8h_source.html#l00031">runSpeed</a>, and <a class="el" href="_animation_controller_8h_source.html#l00031">walkSpeed</a>.</p>
+<p class="reference">References <a class="el" href="_animation_controller_8h_source.html#l00030">enabled</a>, <a class="el" href="_animation_controller_8h_source.html#l00037">machine</a>, <a class="el" href="_animation_controller_8h_source.html#l00033">nodes</a>, <a class="el" href="_animation_controller_8h_source.html#l00031">rootBone</a>, <a class="el" href="_animation_controller_8h_source.html#l00030">rootMotion</a>, <a class="el" href="_animation_controller_8h_source.html#l00032">runSpeed</a>, <a class="el" href="_animation_controller_8cpp_source.html#l00213">Save()</a>, and <a class="el" href="_animation_controller_8h_source.html#l00032">walkSpeed</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="_animation_controller_8cpp_source.html#l00213">Save()</a>.</p>
+
+</div>
+</div>
+<a id="a086c84d673093e8a3d4e3e026da411b6" name="a086c84d673093e8a3d4e3e026da411b6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a086c84d673093e8a3d4e3e026da411b6">&#9670;&#160;</a></span>SetInput()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool NoJob::AnimationController::SetInput </td>
+          <td>(</td>
+          <td class="paramtype">std::string_view</td>          <td class="paramname"><span class="paramname"><em>name</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>value</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Write a named numeric or boolean input, or latch a trigger until its edge fires. </p>
+
+<p class="definition">Definition at line <a class="el" href="_animation_controller_8cpp_source.html#l00111">111</a> of file <a class="el" href="_animation_controller_8cpp_source.html">AnimationController.cpp</a>.</p>
+
+<p class="reference">References <a class="el" href="_animation_controller_8h_source.html#l00046">NoJob::AnimationController::Runtime::assigned</a>, <a class="el" href="_animation_machine_8cpp_source.html#l00010">NoJob::AnimationMachine::Find()</a>, <a class="el" href="_animation_machine_8h_source.html#l00012">NoJob::AnimationMachine::Limit</a>, <a class="el" href="_animation_controller_8h_source.html#l00037">machine</a>, <a class="el" href="_animation_machine_8h_source.html#l00013">NoJob::AnimationMachine::Number</a>, <a class="el" href="_animation_machine_8h_source.html#l00033">NoJob::AnimationMachine::parameters</a>, <a class="el" href="#aaaad007153d4643e34a440e75965e8f3">runtime</a>, and <a class="el" href="_animation_controller_8h_source.html#l00045">NoJob::AnimationController::Runtime::values</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="_animation_controller_8cpp_source.html#l00132">AdvanceMachine()</a>, and <a class="el" href="_machine_inspector_8h_source.html#l00011">NoJob::DrawMachineInspector()</a>.</p>
 
 </div>
 </div>
@@ -278,9 +413,28 @@ Static Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_animation_controller_8h_source.html#l00029">29</a> of file <a class="el" href="_animation_controller_8h_source.html">AnimationController.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_animation_controller_8h_source.html#l00030">30</a> of file <a class="el" href="_animation_controller_8h_source.html">AnimationController.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_animation_controller_8cpp_source.html#l00116">Load()</a>, and <a class="el" href="_animation_controller_8cpp_source.html#l00110">Save()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_animation_controller_8cpp_source.html#l00224">Load()</a>, <a class="el" href="_animation_controller_8cpp_source.html#l00125">LoadMachine()</a>, and <a class="el" href="_animation_controller_8cpp_source.html#l00213">Save()</a>.</p>
+
+</div>
+</div>
+<a id="ab9b8028c562365076d67bb89cd56ebee" name="ab9b8028c562365076d67bb89cd56ebee"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab9b8028c562365076d67bb89cd56ebee">&#9670;&#160;</a></span>machine</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_no_job_1_1_animation_machine.html">AnimationMachine</a> NoJob::AnimationController::machine</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Empty means the original five-state controller. </p>
+
+<p class="definition">Definition at line <a class="el" href="_animation_controller_8h_source.html#l00037">37</a> of file <a class="el" href="_animation_controller_8h_source.html">AnimationController.h</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="_animation_controller_8cpp_source.html#l00023">Advance()</a>, <a class="el" href="_animation_controller_8cpp_source.html#l00132">AdvanceMachine()</a>, <a class="el" href="_animation_controller_8cpp_source.html#l00122">CurrentClip()</a>, <a class="el" href="_machine_inspector_8h_source.html#l00011">NoJob::DrawMachineInspector()</a>, <a class="el" href="_animation_controller_8cpp_source.html#l00118">Input()</a>, <a class="el" href="_animation_controller_8cpp_source.html#l00125">LoadMachine()</a>, <a class="el" href="_animation_controller_8cpp_source.html#l00213">Save()</a>, and <a class="el" href="_animation_controller_8cpp_source.html#l00111">SetInput()</a>.</p>
 
 </div>
 </div>
@@ -304,7 +458,7 @@ Static Public Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_animation_controller_8h_source.html#l00022">22</a> of file <a class="el" href="_animation_controller_8h_source.html">AnimationController.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_animation_controller_8h_source.html#l00023">23</a> of file <a class="el" href="_animation_controller_8h_source.html">AnimationController.h</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="_humanoid_smoke_8h_source.html#l00019">NoJob::HumanoidSmoke::Check()</a>.</p>
 
@@ -325,9 +479,9 @@ Static Public Attributes</h2></td></tr>
 <div class="line">        {0,.2f,.5f,<span class="stringliteral">&quot;&quot;</span>},{1,.16f,.25f,<span class="stringliteral">&quot;Footstep&quot;</span>},{2,.12f,.25f,<span class="stringliteral">&quot;Footstep&quot;</span>},</div>
 <div class="line">        {3,.24f,.5f,<span class="stringliteral">&quot;Scan&quot;</span>},{4,.1f,.45f,<span class="stringliteral">&quot;Impact&quot;</span>}}}</div>
 </div><!-- fragment -->
-<p class="definition">Definition at line <a class="el" href="_animation_controller_8h_source.html#l00032">32</a> of file <a class="el" href="_animation_controller_8h_source.html">AnimationController.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_animation_controller_8h_source.html#l00033">33</a> of file <a class="el" href="_animation_controller_8h_source.html">AnimationController.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_animation_controller_8cpp_source.html#l00023">Advance()</a>, <a class="el" href="_animation_controller_8cpp_source.html#l00116">Load()</a>, and <a class="el" href="_animation_controller_8cpp_source.html#l00110">Save()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_animation_controller_8cpp_source.html#l00023">Advance()</a>, <a class="el" href="_animation_controller_8cpp_source.html#l00122">CurrentClip()</a>, <a class="el" href="_animation_controller_8cpp_source.html#l00224">Load()</a>, and <a class="el" href="_animation_controller_8cpp_source.html#l00213">Save()</a>.</p>
 
 </div>
 </div>
@@ -343,9 +497,9 @@ Static Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_animation_controller_8h_source.html#l00030">30</a> of file <a class="el" href="_animation_controller_8h_source.html">AnimationController.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_animation_controller_8h_source.html#l00031">31</a> of file <a class="el" href="_animation_controller_8h_source.html">AnimationController.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_animation_controller_8cpp_source.html#l00023">Advance()</a>, <a class="el" href="_animation_controller_8cpp_source.html#l00116">Load()</a>, and <a class="el" href="_animation_controller_8cpp_source.html#l00110">Save()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_animation_controller_8cpp_source.html#l00023">Advance()</a>, <a class="el" href="_machine_inspector_8h_source.html#l00011">NoJob::DrawMachineInspector()</a>, <a class="el" href="_animation_controller_8cpp_source.html#l00224">Load()</a>, <a class="el" href="_animation_controller_8cpp_source.html#l00125">LoadMachine()</a>, and <a class="el" href="_animation_controller_8cpp_source.html#l00213">Save()</a>.</p>
 
 </div>
 </div>
@@ -361,9 +515,9 @@ Static Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_animation_controller_8h_source.html#l00029">29</a> of file <a class="el" href="_animation_controller_8h_source.html">AnimationController.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_animation_controller_8h_source.html#l00030">30</a> of file <a class="el" href="_animation_controller_8h_source.html">AnimationController.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_animation_controller_8cpp_source.html#l00023">Advance()</a>, <a class="el" href="_animation_controller_8cpp_source.html#l00116">Load()</a>, and <a class="el" href="_animation_controller_8cpp_source.html#l00110">Save()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_animation_controller_8cpp_source.html#l00023">Advance()</a>, <a class="el" href="_machine_inspector_8h_source.html#l00011">NoJob::DrawMachineInspector()</a>, <a class="el" href="_animation_controller_8cpp_source.html#l00224">Load()</a>, <a class="el" href="_animation_controller_8cpp_source.html#l00125">LoadMachine()</a>, and <a class="el" href="_animation_controller_8cpp_source.html#l00213">Save()</a>.</p>
 
 </div>
 </div>
@@ -379,9 +533,9 @@ Static Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_animation_controller_8h_source.html#l00031">31</a> of file <a class="el" href="_animation_controller_8h_source.html">AnimationController.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_animation_controller_8h_source.html#l00032">32</a> of file <a class="el" href="_animation_controller_8h_source.html">AnimationController.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_animation_controller_8cpp_source.html#l00023">Advance()</a>, <a class="el" href="_animation_controller_8cpp_source.html#l00116">Load()</a>, and <a class="el" href="_animation_controller_8cpp_source.html#l00110">Save()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_animation_controller_8cpp_source.html#l00023">Advance()</a>, <a class="el" href="_animation_controller_8cpp_source.html#l00224">Load()</a>, and <a class="el" href="_animation_controller_8cpp_source.html#l00213">Save()</a>.</p>
 
 </div>
 </div>
@@ -397,7 +551,7 @@ Static Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="_animation_controller_8cpp_source.html#l00023">Advance()</a>, <a class="el" href="_animation_graph_8h_source.html#l00013">NoJob::DrawAnimationGraph()</a>, and <a class="el" href="_director_smoke_8h_source.html#l00025">NoJob::DirectorSmoke::Observe()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_animation_controller_8cpp_source.html#l00023">Advance()</a>, <a class="el" href="_animation_controller_8cpp_source.html#l00132">AdvanceMachine()</a>, <a class="el" href="_animation_controller_8cpp_source.html#l00122">CurrentClip()</a>, <a class="el" href="_animation_graph_8h_source.html#l00014">NoJob::DrawAnimationGraph()</a>, <a class="el" href="_machine_inspector_8h_source.html#l00011">NoJob::DrawMachineInspector()</a>, <a class="el" href="_animation_controller_8cpp_source.html#l00118">Input()</a>, <a class="el" href="_g_o_a_p_smoke_8h_source.html#l00025">NoJob::GOAPSmoke::Inspect()</a>, <a class="el" href="_memory_smoke_8h_source.html#l00010">NoJob::MemorySmoke::Inspect()</a>, <a class="el" href="_smart_smoke_8h_source.html#l00010">NoJob::SmartSmoke::Inspect()</a>, <a class="el" href="_director_smoke_8h_source.html#l00025">NoJob::DirectorSmoke::Observe()</a>, <a class="el" href="_flock_smoke_8h_source.html#l00010">NoJob::FlockSmoke::Record()</a>, <a class="el" href="_formation_smoke_8h_source.html#l00010">NoJob::FormationSmoke::Record()</a>, and <a class="el" href="_animation_controller_8cpp_source.html#l00111">SetInput()</a>.</p>
 
 </div>
 </div>
@@ -413,9 +567,9 @@ Static Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_animation_controller_8h_source.html#l00031">31</a> of file <a class="el" href="_animation_controller_8h_source.html">AnimationController.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_animation_controller_8h_source.html#l00032">32</a> of file <a class="el" href="_animation_controller_8h_source.html">AnimationController.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_animation_controller_8cpp_source.html#l00023">Advance()</a>, <a class="el" href="_animation_controller_8cpp_source.html#l00116">Load()</a>, and <a class="el" href="_animation_controller_8cpp_source.html#l00110">Save()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_animation_controller_8cpp_source.html#l00023">Advance()</a>, <a class="el" href="_animation_controller_8cpp_source.html#l00224">Load()</a>, and <a class="el" href="_animation_controller_8cpp_source.html#l00213">Save()</a>.</p>
 
 </div>
 </div>

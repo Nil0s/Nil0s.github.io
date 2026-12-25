@@ -1,5 +1,15 @@
 var index =
 [
+    [ "Integrated AI Showcase (V2.20, Alpha 0.4)", "index.html#beaconrun", null ],
+    [ "Advanced Visual AI Editor (V2.19)", "index.html#advancedplanner", null ],
+    [ "Animation State Machine and Blend Trees (V2.18)", "index.html#animationmachines", null ],
+    [ "Formations and Crowd Systems (V2.17)", "index.html#formations", null ],
+    [ "Shared mesh swarms (V2.16.1)", "index.html#flockinstances", null ],
+    [ "Steering Behaviors and Flocking (V2.16)", "index.html#flocking", null ],
+    [ "Smart Objects (V2.15)", "index.html#smartobjects", null ],
+    [ "Advanced AI Memory (V2.14)", "index.html#memory", null ],
+    [ "Planning and rendering crowds (V2.13.1)", "index.html#planningperf", null ],
+    [ "Goal-oriented action planning (V2.13)", "index.html#planning", null ],
     [ "Alpha 0.3 release checks (V2.12)", "index.html#alpha03", null ],
     [ "Visual AI Editor (V2.11)", "index.html#visualai", null ],
     [ "Crowd performance (V2.10.1)", "index.html#crowd", null ],

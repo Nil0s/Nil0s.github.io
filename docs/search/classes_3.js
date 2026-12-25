@@ -8,5 +8,6 @@ var searchData=
   ['directorexample_5',['DirectorExample',['../class_no_job_1_1_director_example.html',1,'NoJob']]],
   ['directorsmoke_6',['DirectorSmoke',['../struct_no_job_1_1_director_smoke.html',1,'NoJob']]],
   ['directorstats_7',['DirectorStats',['../struct_no_job_1_1_director_stats.html',1,'NoJob']]],
-  ['dqnagent_8',['DQNAgent',['../class_no_job_1_1_r_l_1_1_d_q_n_agent.html',1,'NoJob::RL']]]
+  ['domain_8',['Domain',['../struct_no_job_1_1_g_o_a_p_1_1_domain.html',1,'NoJob::GOAP']]],
+  ['dqnagent_9',['DQNAgent',['../class_no_job_1_1_r_l_1_1_d_q_n_agent.html',1,'NoJob::RL']]]
 ];

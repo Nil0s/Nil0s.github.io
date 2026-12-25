@@ -1,13 +1,7 @@
-# NoJobEngine v2.4 API reference
+# NoJobEngine v2.20 API reference
 
-[Browse the API](https://nil0s.github.io/docs/) · [Download NJE Alpha 0.2 for Windows x64](https://github.com/Nil0s/NJE-Releases/releases/download/alpha-0.2/NJE_Alpha_0.2_Setup.exe)
+[Browse the API](https://nil0s.github.io/docs/) · [Alpha 0.4 release notes](https://nil0s.github.io/NJE-Releases/release-notes-alpha-0.4.html)
 
-The API reference covers the engine, editor and reinforcement learning demo scripts.
-Start with the three learning demos on the front page to find the trainer, editor panel
-and runtime controller for each workflow.
+Open Examples → Integrated AI - Beacon Run and press Play. Follow the captain in AI → Advanced Visual AI Editor. To trigger the fault yourself, disable AutoFault on Mission Control before Play and press E during the approach.
 
-## Generate the reference
-
-Run `doxygen docs/Doxyfile` from the root of the NoJobEngine source repository.
-Open `docs/generated/html/index.html` and check `docs/doxygen-warnings.log`.
-The generated HTML is tracked alongside the source.
+Generate the reference with Doxygen using docs/Doxyfile in the [engine repository](https://github.com/Nil0s/NoJobEngine).
